@@ -1,0 +1,981 @@
+brand_name,model,price,avg_rating,5G_or_not,processor_brand,num_cores,processor_speed,battery_capacity,fast_charging_available,fast_charging,ram_capacity,internal_memory,screen_size,refresh_rate,num_rear_cameras,os,primary_camera_rear,primary_camera_front,extended_memory_available,resolution_height,resolution_width,price_idr
+apple,Apple iPhone 11,38999,7.3,0,bionic,6,2.65,3110,0,,4,64,6.1,60,2,ios,12,12,0,1792,828,Rp7.399.994
+apple,Apple iPhone 11 (128GB),46999,7.5,0,bionic,6,2.65,3110,0,,4,128,6.1,60,2,ios,12,12,0,1792,828,Rp8.917.980
+apple,Apple iPhone 11 Pro Max,109900,7.7,0,bionic,6,2.65,3500,1,18,4,64,6.5,60,3,ios,12,12,0,2688,1242,Rp20.853.338
+apple,Apple iPhone 12,51999,7.4,1,bionic,6,3.1,,0,,4,64,6.1,60,2,ios,12,12,0,2532,1170,Rp9.866.722
+apple,Apple iPhone 12 (128GB),55999,7.5,1,bionic,6,3.1,,0,,4,128,6.1,60,2,ios,12,12,0,2532,1170,Rp10.625.715
+apple,Apple iPhone 12 (256GB),67999,7.6,1,bionic,6,3.1,,0,,4,256,6.1,60,2,ios,12,12,0,2532,1170,Rp12.902.695
+apple,Apple iPhone 12 Mini,40999,7.4,1,bionic,6,3.1,,0,,4,64,5.4,60,2,ios,12,12,0,2340,1080,Rp7.779.491
+apple,Apple iPhone 12 Mini (128GB),45999,7.5,1,bionic,6,3.1,,0,,4,128,5.4,60,2,ios,12,12,0,2340,1080,Rp8.728.232
+apple,Apple iPhone 12 Mini (256GB),55999,7.5,1,bionic,6,3.1,,0,,4,256,5.4,60,2,ios,12,12,0,2340,1080,Rp10.625.715
+apple,Apple iPhone 12 Pro (256GB),119900,8,1,bionic,6,3.1,,0,,6,256,6.1,60,3,ios,12,12,0,2532,1170,Rp22.750.821
+apple,Apple iPhone 12 Pro (512GB),139900,8,1,bionic,6,3.1,,0,,6,512,6.1,60,3,ios,12,12,0,2532,1170,Rp26.545.787
+apple,Apple iPhone 13,62999,7.9,1,bionic,6,3.22,3240,1,,4,128,6.1,60,2,ios,12,12,0,2532,1170,Rp11.953.953
+apple,Apple iPhone 13 (256GB),72999,7.9,1,bionic,6,3.22,3240,1,,4,256,6.1,60,2,ios,12,12,0,2532,1170,Rp13.851.436
+apple,Apple iPhone 13 (512GB),91999,8,1,bionic,6,3.22,3240,1,,4,512,6.1,60,2,ios,12,12,0,2532,1170,Rp17.456.654
+apple,Apple iPhone 13 Mini,64900,7.9,1,bionic,6,3.22,2438,1,,4,128,5.4,60,2,ios,12,12,0,2340,1080,Rp12.314.665
+apple,Apple iPhone 13 Pro,119900,8.3,1,bionic,6,3.22,3095,1,,6,128,6.1,120,3,ios,12,12,0,2532,1170,Rp22.750.821
+apple,Apple iPhone 13 Pro (1TB),147900,8.4,1,bionic,6,3.22,3095,1,,6,1024,6.1,120,3,ios,12,12,0,2532,1170,Rp28.063.774
+apple,Apple iPhone 13 Pro (256GB),129900,8.3,1,bionic,6,3.22,3095,1,,6,256,6.1,120,3,ios,12,12,0,2532,1170,Rp24.648.304
+apple,Apple iPhone 13 Pro Max,129900,8.4,1,bionic,6,3.22,4352,1,,6,128,6.7,120,3,ios,12,12,0,2778,1284,Rp24.648.304
+apple,Apple iPhone 13 Pro Max (1TB),179900,8.6,1,bionic,6,3.22,4352,1,,6,1024,6.7,120,3,ios,12,12,0,2778,1284,Rp34.135.719
+apple,Apple iPhone 13 Pro Max (256GB),139900,8.4,1,bionic,6,3.22,4352,1,,6,256,6.7,120,3,ios,12,12,0,2778,1284,Rp26.545.787
+apple,Apple iPhone 14,65999,8.1,1,bionic,6,3.22,3279,1,,6,128,6.1,60,2,ios,12,12,0,2532,1170,Rp12.523.198
+apple,Apple iPhone 14 (256GB),75999,8.2,1,bionic,6,3.22,3279,1,,6,256,6.1,60,2,ios,12,12,0,2532,1170,Rp14.420.681
+apple,Apple iPhone 14 (512GB),95999,8.2,1,bionic,6,3.22,3279,1,,6,512,6.1,60,2,ios,12,12,0,2532,1170,Rp18.215.647
+apple,Apple iPhone 14 Mini,69990,7,0,bionic,,,3500,1,,6,128,5.42,60,2,ios,12,12,0,2340,1080,Rp13.280.484
+apple,Apple iPhone 14 Plus,74999,8.2,1,bionic,6,3.22,4325,1,,6,128,6.7,60,2,ios,12,12,0,2778,1284,Rp14.230.933
+apple,Apple iPhone 14 Plus (256GB),84999,8.3,1,bionic,6,3.22,4325,1,,6,256,6.7,60,2,ios,12,12,0,2778,1284,Rp16.128.416
+apple,Apple iPhone 14 Plus (512GB),104999,8.3,1,bionic,6,3.22,4325,1,,6,512,6.7,60,2,ios,12,12,0,2778,1284,Rp19.923.382
+apple,Apple iPhone 14 Pro,119990,7.5,1,bionic,6,,3200,1,,6,128,6.1,120,3,ios,48,12,0,2556,1179,Rp22.767.899
+apple,Apple iPhone 14 Pro (1TB),172999,7.7,1,bionic,6,,3200,1,,6,1024,6.1,120,3,ios,48,12,0,2556,1179,Rp32.826.266
+apple,Apple iPhone 14 Pro (256GB),129990,7.6,1,bionic,6,,3200,1,,6,256,6.1,120,3,ios,48,12,0,2556,1179,Rp24.665.382
+apple,Apple iPhone 14 Pro Max,129990,7.6,1,bionic,6,,4323,1,,6,128,6.7,120,3,ios,48,12,0,2796,1290,Rp24.665.382
+apple,Apple iPhone 14 Pro Max (1TB),182999,7.8,1,bionic,6,,4323,1,,6,1024,6.7,120,3,ios,48,12,0,2796,1290,Rp34.723.749
+apple,Apple iPhone 14 Pro Max (256GB),139990,7.7,1,bionic,6,,4323,1,,6,256,6.7,120,3,ios,48,12,0,2796,1290,Rp26.562.865
+apple,Apple iPhone 14 Pro Max (512GB),169900,7.8,1,bionic,6,,4323,1,,6,512,6.7,120,3,ios,48,12,0,2796,1290,Rp32.238.236
+apple,Apple iPhone 15,82990,7.2,0,bionic,,,3285,1,,6,128,06.06,60,2,ios,50,13,0,2532,1170,Rp15.747.211
+apple,Apple iPhone 15 Plus,84990,7.5,1,bionic,6,,4532,1,,8,128,6.71,120,2,ios,12,12,0,2778,1284,Rp16.126.708
+apple,Apple iPhone 15 Pro,130990,7.5,1,bionic,,,,0,,8,128,06.06,120,3,ios,50,12,0,2532,1170,Rp24.855.130
+apple,Apple iPhone 15 Pro Max,142990,7.9,1,bionic,,,4352,1,25,8,256,6.68,120,3,ios,50,12,0,2778,1284,Rp27.132.109
+apple,Apple iPhone 15 Ultra,149900,7.9,1,bionic,8,,4700,1,,8,128,6.73,120,3,ios,48,12,0,2796,1290,Rp28.443.270
+apple,Apple iPhone 7s,52990,,0,fusion,4,2.37,2230,0,,3,32,4.7,60,1,ios,13,7,0,1334,750,Rp10.054.762
+apple,Apple iPhone 9,29990,6.1,0,bionic,6,2.65,2050,1,,3,64,4.7,60,1,ios,12,7,0,1334,750,Rp5.690.552
+apple,Apple iPhone SE 2020,39900,6.3,0,bionic,6,2.65,1821,1,18,3,64,4.7,60,1,ios,12,7,0,1334,750,Rp7.570.957
+apple,Apple iPhone SE 3 2022,43900,,1,bionic,6,3.22,,0,,4,64,4.7,60,1,ios,12,7,0,1334,750,Rp8.329.950
+apple,Apple iPhone SE 4,49990,6,1,bionic,6,3.22,,0,,4,64,6.1,60,1,ios,12,11,0,1580,750,Rp9.485.518
+apple,Apple iPhone XR2,71999,6,0,bionic,,,3060,1,,4,64,6.1,60,2,ios,12,7,0,1792,828,Rp13.661.688
+asus,Asus ROG Phone 5s 5G,39999,8.7,1,snapdragon,8,2.9,6000,1,65,8,128,6.78,144,3,android,64,24,0,2448,1080,Rp7.589.742
+asus,Asus ROG Phone 6,71999,8.6,1,snapdragon,8,3.2,6000,1,65,12,256,6.78,165,3,android,50,12,0,2448,1080,Rp13.661.688
+asus,Asus ROG Phone 6 Batman Edition,72999,8.8,1,dimensity,8,3.2,6000,1,65,16,256,6.78,165,3,android,50,12,0,2448,1080,Rp13.851.436
+asus,Asus ROG Phone 6 Pro 5G,89999,8.8,1,snapdragon,8,3.2,6000,1,65,18,512,6.78,165,3,android,50,12,0,2448,1080,Rp17.077.157
+asus,Asus ROG Phone 6D Ultimate,107990,,1,dimensity,8,3.2,6000,1,65,16,512,6.78,165,3,,50,12,0,2448,1080,Rp20.490.919
+asus,Asus ROG Phone 7,75990,8.7,1,snapdragon,8,3.2,6000,1,120,18,256,6.8,165,3,android,64,32,0,2448,1080,Rp14.418.973
+asus,Asus ZenFone 9,63990,8.6,1,snapdragon,8,3.2,4300,1,30,8,128,5.9,120,2,android,50,12,0,2400,1080,Rp12.141.994
+blackview,Blackview BV5200 Pro,8990,6.7,1,helio,8,2.3,5180,1,10,4,64,6.1,60,2,android,13,8,1,1560,720,Rp1.705.837
+blu,BLU F91 5G,14990,8.5,1,dimensity,8,2.4,5000,1,,8,128,6.8,60,4,android,48,16,1,2460,1080,Rp2.844.327
+cat,CAT S22 Flip,14999,,0,snapdragon,4,1.3,2000,0,,2,16,4,60,1,,5,2,0,640,480,Rp2.846.035
+cola,Cola Phone,14999,7.4,0,helio,8,2.2,5000,1,33,4,64,6.4,90,2,android,50,16,1,2400,1080,Rp2.846.035
+doogee,Doogee S99,14999,8.4,0,helio,8,02.05,6000,1,33,8,128,6.3,60,3,android,108,32,1,2340,1080,Rp2.846.035
+doogee,Doogee V Max,45999,8.8,1,dimensity,8,2.6,22000,1,33,12,256,6.58,120,3,android,108,32,1,2408,1080,Rp8.728.232
+duoqin,Duoqin F22 Pro,9990,,0,helio,8,2,2150,0,,4,64,3.54,60,1,android,8,2,1,960,640,Rp1.895.586
+gionee,Gionee G13 Pro,6190,,0,tiger,4,2,3500,0,,4,32,6.26,60,2,other,13,5,1,1600,720,Rp1.174.542
+gionee,Gionee K10,6999,,0,tiger,4,2,4800,0,,3,32,6.8,60,1,android,13,5,1,1600,720,Rp1.328.048
+gionee,Gionee M12 Pro,7499,6.7,0,helio,8,1.99,4000,0,,6,128,6.2,60,1,android,16,13,1,1520,720,Rp1.422.923
+google,Google Pixel 2 XL,15990,6.9,0,snapdragon,8,2.35,3520,1,,4,128,6,60,1,android,12.2,8,0,2880,1440,Rp3.034.075
+google,Google Pixel 3a XL,15999,6.7,0,snapdragon,8,2,3700,1,18,4,64,6,60,1,android,12.2,8,0,2160,1080,Rp3.035.783
+google,Google Pixel 4,20120,7.8,0,snapdragon,8,2.8,2800,1,,6,64,5.7,60,2,android,16,8,0,2280,1080,Rp3.817.736
+google,Google Pixel 5,36000,8.2,1,snapdragon,8,2.4,4080,1,18,8,128,6,90,2,android,16,8,0,2340,1080,Rp6.830.939
+google,Google Pixel 5A,32999,7.8,1,snapdragon,8,2.4,4620,1,18,6,128,6.34,60,2,android,16,8,0,2400,1080,Rp6.261.504
+google,Google Pixel 6,40480,8.4,1,google,8,2.8,4614,1,30,8,128,6.4,90,2,android,50,8,0,2400,1080,Rp7.681.011
+google,Google Pixel 6 Pro,54300,8.9,1,google,8,2.8,5003,1,30,12,128,6.71,120,3,android,50,11,0,3120,1440,Rp10.303.333
+google,Google Pixel 6 Pro (12GB RAM + 256GB),79700,,1,google,8,2.8,5003,1,30,12,256,6.71,120,3,android,50,11,0,3120,1440,Rp15.122.940
+google,Google Pixel 6A,29999,7.1,1,google,8,,4410,1,,6,128,6.14,60,2,android,12.2,8,0,2400,1080,Rp5.692.259
+google,Google Pixel 7 5G,53100,8.6,1,google,8,2.85,4355,1,30,8,128,6.3,90,2,android,50,11,0,2400,1080,Rp10.075.635
+google,Google Pixel 7 Pro 5G,81999,,1,google,8,2.85,5000,1,30,12,128,6.7,120,3,android,50,11,0,3120,1440,Rp15.559.171
+google,Google Pixel 7A,34990,6.9,1,google,8,,4410,1,,6,128,6.1,90,2,android,12.2,8,0,2400,1080,Rp6.639.293
+google,Google Pixel 8,53990,7.5,1,google,8,,4830,1,67,8,128,6.6,120,2,android,50,10,0,2400,1080,Rp10.244.511
+google,Google Pixel 8 Pro,70990,8,1,google,8,,5000,1,67,12,256,6.73,120,3,android,50,12,0,3120,1440,Rp13.470.232
+honor,Honor 50,32990,8.5,1,snapdragon,8,2.4,4300,1,66,6,128,6.57,120,4,android,108,32,0,2340,1080,Rp6.259.796
+honor,Honor 60 SE 5G,24990,7.5,1,dimensity,8,2,4300,1,66,8,128,6.67,120,3,android,64,16,0,2340,1080,Rp4.741.810
+honor,Honor 70 5G,39990,8.8,1,snapdragon,8,2.5,4800,1,66,12,512,6.67,120,3,android,54,32,0,2400,1080,Rp7.588.035
+honor,Honor 70 5G (8GB RAM + 256GB),30990,8.6,1,snapdragon,8,2.5,4800,1,66,8,256,6.67,120,3,android,54,32,0,2400,1080,Rp5.880.300
+honor,Honor 80 Pro Plus,54990,,1,snapdragon,8,3,4500,1,100,12,256,6.78,120,3,android,200,50,0,2652,1200,Rp10.434.259
+honor,Honor Magic 4 Pro Plus 5G,94990,,1,snapdragon,8,3,4600,1,120,12,512,6.76,120,4,android,50,13,0,2772,1344,Rp18.024.191
+honor,Honor Play 30,9999,6.8,1,snapdragon,8,2.2,5000,0,,4,128,6.5,60,1,android,13,5,1,1600,720,Rp1.897.293
+honor,Honor X6,13999,7.1,0,helio,8,2,5000,1,10,4,64,6.5,60,3,android,50,5,1,1600,720,Rp2.656.286
+honor,Honor X7a,13999,7.5,0,helio,8,2.3,5000,1,22,6,128,6.75,90,4,android,50,8,1,1600,720,Rp2.656.286
+honor,Honor X8,16999,7.6,0,snapdragon,8,2.4,4000,1,22,6,128,6.7,90,4,android,64,16,0,2388,1080,Rp3.225.531
+honor,Honor X8 5G,14990,7.5,1,snapdragon,8,2.2,5000,1,22,6,128,6.5,60,3,android,48,8,1,1600,720,Rp2.844.327
+honor,Honor X9 5G,16999,8,1,snapdragon,8,2.2,4800,1,66,8,128,6.81,60,3,android,48,16,0,2388,1080,Rp3.225.531
+honor,Honor X9a,27999,8.1,1,snapdragon,8,2.2,5100,1,40,8,256,6.67,120,3,android,64,16,0,2400,1080,Rp5.312.763
+huawei,Huawei Honor 9N,10949,6.6,0,kirin,8,2.36,3000,0,,4,64,5.84,60,2,android,13,16,1,2280,1080,Rp2.077.554
+huawei,Huawei Mate 30 RS Porsche Design,214990,,1,kirin,8,2.86,4500,1,,12,512,6.53,60,4,android,40,32,1,2400,1176,Rp40.793.987
+huawei,Huawei Mate 40 Pro 4G,69990,,0,kirin,8,3.13,4400,1,66,8,128,6.76,90,3,other,50,13,1,2772,1344,Rp13.280.484
+huawei,Huawei Mate 50 Pro 5G,99990,8.5,1,kirin,8,3.13,4500,1,66,8,256,6.76,120,3,other,64,13,0,3200,1440,Rp18.972.933
+huawei,Huawei Mate 50 RS Porsche Design,239999,8.1,0,snapdragon,8,3.2,4700,1,66,12,512,6.74,120,3,other,50,13,1,2616,1212,Rp45.539.402
+huawei,Huawei Mate X,169000,,1,kirin,8,2.86,4500,1,55,8,512,8,60,4,,48,,0,2480,2200,Rp32.067.463
+huawei,Huawei Mate Xs 2,162990,8.9,0,snapdragon,8,2.84,4600,1,66,8,512,7.8,120,3,,50,11,0,2480,2200,Rp30.927.075
+huawei,Huawei Nova 10,29990,8.2,0,snapdragon,8,2.4,4000,1,66,8,128,6.67,120,3,other,50,60,0,2400,1080,Rp5.690.552
+huawei,Huawei Nova 10 SE,23999,8.4,0,snapdragon,8,2.4,4500,1,66,8,256,6.67,90,3,android,108,16,1,2160,1080,Rp4.553.769
+huawei,Huawei Nova 7i,21990,8.1,0,kirin,8,2.2,4200,1,40,8,128,6.4,60,4,android,48,16,1,2340,1080,Rp4.172.565
+huawei,Huawei Nova 9,29990,8.3,0,snapdragon,8,2.4,4300,1,66,8,128,6.57,120,4,other,50,32,0,2340,1080,Rp5.690.552
+huawei,Huawei Nova 9 SE,19990,8.4,0,snapdragon,8,2.4,4000,1,66,8,128,6.78,90,4,android,108,16,1,2388,1080,Rp3.793.069
+huawei,Huawei Nova Y61,21990,6.3,0,,8,,5000,1,22,4,64,6.52,60,3,other,50,5,1,1600,720,Rp4.172.565
+huawei,Huawei Nova Y90,22990,8.2,0,snapdragon,8,2.4,5000,1,40,8,128,6.7,90,4,other,50,8,1,2388,1080,Rp4.362.313
+huawei,Huawei P40 Pro,82990,,1,kirin,8,2.86,4200,1,40,8,256,6.58,90,4,android,50,32,1,2640,1200,Rp15.747.211
+huawei,Huawei P50 Pro 4G,60999,,0,snapdragon,8,2.84,4360,1,66,8,256,6.6,120,4,other,50,13,1,2700,1288,Rp11.574.457
+ikall,iKall Z18,6799,6.1,0,,4,1.3,5000,0,,4,64,6.82,60,1,android,20,13,1,1560,720,Rp1.290.099
+ikall,iKall Z19,7999,6.1,0,,4,1.6,5000,0,,4,32,6.5,60,1,android,20,13,1,1600,720,Rp1.517.797
+ikall,iKall Z19 Pro,8099,6,0,,4,1.6,5000,0,,4,64,6.5,60,1,android,13,8,1,1600,720,Rp1.536.771
+infinix,Infinix Hot 11S,9690,7.1,0,helio,8,2,5000,0,,4,64,6.78,90,3,android,50,8,1,2480,1080,Rp1.838.661
+infinix,Infinix Hot 12,9999,7.2,0,helio,8,2.3,6000,1,18,4,64,6.82,90,3,android,50,8,1,1640,720,Rp1.897.293
+infinix,Infinix Hot 12 Play,8910,6.6,0,tiger,8,1.82,6000,1,18,4,64,6.82,90,2,android,13,8,1,720,1640,Rp1.690.657
+infinix,Infinix Hot 12 Pro,10850,7.4,0,tiger,8,2,5000,1,18,6,64,6.6,90,2,android,50,8,1,1612,720,Rp2.058.769
+infinix,Infinix Hot 12 Pro (8GB RAM+ 128GB),12340,7.6,0,tiger,8,2,5000,1,18,8,128,6.6,90,2,android,50,8,1,1612,720,Rp2.341.494
+infinix,Infinix Hot 20,17999,7.5,1,dimensity,8,2.4,5000,1,18,4,64,6.6,120,2,android,50,8,1,2408,1080,Rp3.415.280
+infinix,Infinix Hot 20 (6GB RAM+ 128GB),19999,7.8,1,dimensity,8,2.4,5000,1,18,6,128,6.6,120,2,android,50,8,1,2408,1080,Rp3.794.776
+infinix,Infinix Hot 20 Play,8999,6.7,0,helio,8,2.3,6000,1,18,4,64,6.82,90,2,android,13,8,1,1640,720,Rp1.707.545
+infinix,Infinix Hot 20i,9999,6.4,0,helio,8,2,5000,0,,3,64,6.6,60,2,android,13,8,1,1612,720,Rp1.897.293
+infinix,Infinix Hot 20S,12999,7.7,0,helio,8,02.05,5000,1,18,8,128,6.78,60,2,android,50,8,1,2460,1080,Rp2.466.538
+infinix,Infinix Note 11 (6GB RAM + 128GB),12799,7.7,0,helio,8,2,5000,1,33,6,128,6.7,60,3,android,50,16,1,2400,1080,Rp2.428.588
+infinix,Infinix Note 11S (8GB RAM + 128GB),15999,7.9,0,helio,8,02.05,5000,1,33,8,128,6.95,120,3,android,50,16,1,2460,1080,Rp3.035.783
+infinix,Infinix Note 12,11700,7.4,0,helio,8,2,5000,1,33,4,64,6.7,60,3,android,50,16,1,1080,2400,Rp2.220.055
+infinix,Infinix Note 12 (6GB RAM + 128GB),12999,7.7,0,helio,8,2,5000,1,33,6,128,6.7,60,3,android,50,16,1,1080,2400,Rp2.466.538
+infinix,Infinix Note 12 (G96),16999,7.9,0,helio,8,02.05,5000,1,33,8,128,6.7,60,3,android,50,16,1,2400,1080,Rp3.225.531
+infinix,Infinix Note 12 5G,15999,7.8,1,dimensity,8,2.4,5000,1,33,6,64,6.7,60,3,android,50,16,1,2400,1080,Rp3.035.783
+infinix,Infinix Note 12 Pro,16900,8.3,0,helio,8,2.2,5000,1,33,8,256,6.7,60,3,android,108,16,1,2400,1080,Rp3.206.746
+infinix,Infinix Note 12 Pro 5G,18999,8.4,1,dimensity,8,2.4,5000,1,33,8,128,6.7,60,3,android,108,16,1,2400,1080,Rp3.605.028
+infinix,Infinix Note 12 Turbo,14999,7.9,0,helio,8,2,5000,1,33,8,128,6.7,60,3,android,50,16,1,1080,2400,Rp2.846.035
+infinix,Infinix Note 12 VIP,19999,8.4,0,helio,8,02.05,4500,1,120,8,128,6.7,120,3,android,108,16,1,2400,1080,Rp3.794.776
+infinix,Infinix Note 12i (2022),9999,7.3,0,helio,8,2,5000,1,33,4,64,6.7,60,3,android,50,8,1,2400,1080,Rp1.897.293
+infinix,Infinix Note 13 Pro,16999,8,0,helio,8,2.2,5000,1,120,6,128,6.91,60,4,android,108,16,1,2460,1080,Rp3.225.531
+infinix,Infinix Smart 6,7320,6,0,helio,4,2,5000,0,,2,64,6.6,60,2,android,8,5,1,1600,720,Rp1.388.958
+infinix,Infinix Smart 6 HD,6999,,0,helio,4,2,5000,0,,2,32,6.6,60,2,android,8,5,1,1600,720,Rp1.328.048
+infinix,Infinix Smart 6 Plus,8299,6.3,0,helio,8,2,5000,0,,3,64,6.82,60,2,android,8,5,1,1600,720,Rp1.574.721
+infinix,Infinix Zero 20,17999,8.7,0,helio,8,2.2,4500,1,45,8,128,6.7,90,3,android,108,60,1,2400,1080,Rp3.415.280
+infinix,Infinix Zero 5G 2023,19499,8.5,1,dimensity,8,2.6,5000,1,33,8,256,6.78,120,3,android,50,16,1,2460,1080,Rp3.699.902
+infinix,Infinix Zero Ultra,36999,8.9,1,dimensity,8,2.5,4500,1,180,8,256,6.8,120,3,android,200,32,1,2400,1080,Rp7.020.497
+infinix,Infinix Zero X Pro,21990,8.5,1,helio,8,02.05,4500,1,45,8,128,6.67,120,3,android,108,16,1,2400,1080,Rp4.172.565
+iqoo,iQOO 11 (16GB RAM + 256GB),64999,8.9,1,snapdragon,8,3.2,5000,1,120,16,256,6.78,144,3,android,50,16,0,3200,1440,Rp12.333.450
+iqoo,iQOO 11 5G,59999,8.8,1,snapdragon,8,3.2,5000,1,120,8,256,6.78,144,3,android,50,16,0,3200,1440,Rp11.384.708
+iqoo,iQOO 11 Pro 5G,58990,8.9,1,snapdragon,8,3.2,4700,1,200,8,256,6.78,144,3,android,50,16,0,3200,1440,Rp11.193.252
+iqoo,iQOO 7,24990,8.3,1,snapdragon,8,3.2,4400,1,66,8,128,6.62,120,3,android,48,16,0,2400,1080,Rp4.741.810
+iqoo,iQOO 7 (12GB RAM + 256GB),35990,8.5,1,snapdragon,8,3.2,4400,1,66,12,256,6.62,120,3,android,48,16,0,2400,1080,Rp6.829.041
+iqoo,iQOO 7 Legend,39990,8.4,1,snapdragon,8,2.84,4000,1,66,8,128,6.62,120,3,android,48,16,0,2400,1080,Rp7.588.035
+iqoo,iQOO 9 5G,34990,8.4,1,snapdragon,8,2.9,4350,1,120,8,128,6.56,120,3,android,48,16,0,2376,1080,Rp6.639.293
+iqoo,iQOO 9 5G (12GB RAM + 256GB),39990,8.5,1,snapdragon,8,2.9,4350,1,120,12,256,6.56,120,3,android,48,16,0,2376,1080,Rp7.588.035
+iqoo,iQOO 9 Pro 5G,59990,8.8,1,snapdragon,8,3,4700,1,120,8,256,6.78,120,3,android,50,16,0,3200,1440,Rp11.383.001
+iqoo,iQOO 9 SE 5G,30990,8.3,1,snapdragon,8,2.84,4500,1,66,8,128,6.62,120,3,android,48,16,0,2400,1080,Rp5.880.300
+iqoo,iQOO 9 SE 5G (12GB RAM + 256GB),34949,8.5,1,snapdragon,8,2.84,4500,1,66,12,256,6.62,120,3,android,48,16,0,2400,1080,Rp6.631.513
+iqoo,iQOO 9T 5G,47990,8.5,1,snapdragon,8,3.2,4700,1,120,8,128,6.78,120,3,android,50,16,0,2400,1080,Rp9.106.021
+iqoo,iQOO Neo 6 5G,28999,8.2,1,snapdragon,8,3.2,4700,1,80,8,128,6.62,120,3,android,64,16,0,2400,1080,Rp5.502.511
+iqoo,iQOO Neo 6 5G (12GB RAM + 256GB),33749,8.4,1,snapdragon,8,3.2,4700,1,80,12,256,6.62,120,3,android,64,16,0,2400,1080,Rp6.403.815
+iqoo,iQOO Neo 6 SE 5G,22990,8.3,1,snapdragon,8,3.2,4700,1,80,8,128,6.62,120,3,android,64,16,0,2400,1080,Rp4.362.313
+iqoo,iQOO Neo 7 5G,29999,8.2,1,dimensity,8,3.1,5000,1,120,8,128,6.78,120,3,android,64,16,0,2400,1080,Rp5.692.259
+iqoo,iQOO Neo 7 Racing Edition,32990,8.4,1,snapdragon,8,3.2,5000,1,120,8,256,6.78,120,3,android,50,16,0,2400,1080,Rp6.259.796
+iqoo,iQOO Neo 7 SE 5G,24990,8.3,1,dimensity,8,3.1,5000,1,120,8,128,6.78,120,3,android,64,16,0,2400,1080,Rp4.741.810
+iqoo,iQOO Z6 4G,14489,7.7,0,snapdragon,8,2.4,5000,1,44,4,128,6.44,120,3,android,50,16,1,2400,1080,Rp2.749.263
+iqoo,iQOO Z6 4G (6GB RAM + 128GB),15999,8,0,snapdragon,8,2.4,5000,1,44,6,128,6.44,120,3,android,50,16,1,2400,1080,Rp3.035.783
+iqoo,iQOO Z6 5G,15499,7.8,1,snapdragon,8,2.2,5000,1,18,4,128,6.58,120,3,android,50,16,1,2408,1080,Rp2.940.909
+iqoo,iQOO Z6 5G (6GB RAM + 128GB),16940,8,1,snapdragon,8,2.2,5000,1,18,6,128,6.58,120,3,android,50,16,1,2408,1080,Rp3.214.336
+iqoo,iQOO Z6 5G (8GB RAM + 128GB),18498,8.2,1,snapdragon,8,2.2,5000,1,18,8,128,6.58,120,3,android,50,16,1,2408,1080,Rp3.509.964
+iqoo,iQOO Z6 Lite (6GB RAM + 128GB),15499,7.9,1,snapdragon,8,2,5000,1,18,6,128,6.58,120,2,android,50,8,1,2408,1080,Rp2.940.909
+iqoo,iQOO Z6 Lite 5G,13989,7.5,1,snapdragon,8,2,5000,1,18,4,64,6.58,120,2,android,50,8,1,2408,1080,Rp2.654.389
+iqoo,iQOO Z6 Pro 5G,21788,7.8,1,snapdragon,8,2.4,4700,1,66,6,128,6.44,90,3,android,64,16,0,2404,1080,Rp4.134.236
+iqoo,iQOO Z6 Pro 5G (12GB RAM + 256GB),27999,8.2,1,snapdragon,8,2.4,4700,1,66,12,256,6.44,90,3,android,64,16,0,2404,1080,Rp5.312.763
+iqoo,iQOO Z6 Pro 5G (8GB RAM + 128GB),23399,8,1,snapdragon,8,2.4,4700,1,66,8,128,6.44,90,3,android,64,16,0,2404,1080,Rp4.439.920
+iqoo,iQOO Z7 5G,17999,8,1,snapdragon,8,2.2,4200,1,55,8,128,6.67,120,3,android,50,16,0,2400,1080,Rp3.415.280
+iqoo,iQOO Z7 Pro 5G,24999,8,1,snapdragon,8,2.36,5000,1,67,6,128,6.62,144,3,android,50,16,1,2412,1080,Rp4.743.518
+iqoo,iQOO Z8 5G,14999,7.8,1,snapdragon,8,2.2,5000,1,18,4,128,6.58,120,3,android,50,16,1,2412,1080,Rp2.846.035
+iqoo,iQOO Z9,19990,7.6,1,snapdragon,8,,5000,1,45,8,128,6.67,120,3,android,64,16,1,2412,1080,Rp3.793.069
+itel,Itel A23 Pro,3999,,0,spreadtrum,4,1.4,2400,0,,1,8,5,60,1,android,5,2,0,480,854,Rp758.803
+itel,itel A23s,4787,,0,spreadtrum,4,1.4,3020,0,,2,32,5,60,1,android,2,,0,480,854,Rp908.325
+itel,Itel A24 Pro,5990,,0,unisoc,4,1.4,3020,0,,2,32,5,60,1,android,2,0,1,480,854,Rp1.136.592
+itel,itel A56,5490,,0,,4,1.3,4000,0,,1,16,6,60,2,android,8,5,1,1600,720,Rp1.041.718
+itel,itel P36,6490,,0,spreadtrum,4,1.3,5000,0,,1,16,6.5,60,2,android,8,8,0,720,1600,Rp1.231.466
+itel,itel S16,5990,,0,unisoc,4,1.3,4000,0,,1,16,6.5,60,3,android,8,8,1,720,1600,Rp1.136.592
+itel,itel S16 Pro,6990,,0,,4,1.3,4000,0,,2,32,6.6,60,3,android,8,8,1,720,1600,Rp1.326.341
+itel,itel Vision 1 (3GB RAM + 32GB),5890,,0,unisoc,8,1.6,4000,0,,3,32,06.09,60,2,android,8,5,1,720,1520,Rp1.117.617
+itel,itel Vision 3,6699,6.1,0,unisoc,8,1.6,5000,1,18,3,64,6.6,60,2,android,8,5,1,720,1612,Rp1.271.124
+itel,itel Vision 3 (2GB RAM + 32GB),5785,,0,unisoc,8,1.6,5000,1,18,2,32,6.6,60,2,android,8,5,1,720,1612,Rp1.097.694
+jio,Jio JioPhone 5G,11990,6.4,1,snapdragon,8,2.2,5000,1,18,4,32,6.5,90,1,android,13,8,1,1600,720,Rp2.275.082
+jio,Jio JioPhone Next,4649,,0,snapdragon,4,1.3,3500,0,,2,32,5.45,60,1,android,13,8,1,1440,720,Rp882.140
+jio,Jio JioPhone Next (3GB RAM + 32GB),7499,,0,snapdragon,4,1.3,3000,0,,3,32,5.5,60,1,android,13,8,1,1440,720,Rp1.422.923
+jio,Jio Phone 3,4499,,0,,4,1.4,2800,0,,2,64,5,60,1,android,5,2,1,1280,720,Rp853.678
+lava,Lava Agni 5G,17990,8.4,1,dimensity,8,2.4,5000,1,30,8,128,6.78,90,4,android,64,16,1,2460,1080,Rp3.413.572
+lava,Lava Blaze 5G,10999,7.3,1,dimensity,8,2.2,5000,0,,4,128,6.5,90,3,android,50,8,1,720,1600,Rp2.087.042
+lava,Lava Blaze NXT,8999,6.6,0,helio,8,2.3,5000,0,,4,64,6.5,60,3,android,13,8,1,1600,720,Rp1.707.545
+lava,Lava X3,6999,,0,helio,4,2,4000,0,,3,32,6.5,60,2,android,8,5,1,720,1600,Rp1.328.048
+leeco,LeEco S1 Pro,10999,6.5,0,tiger,4,1.8,5000,1,10,8,128,6.5,60,2,android,13,5,0,1600,720,Rp2.087.042
+leitz,Leitz Phone 2,124990,8.9,1,snapdragon,8,3,5000,1,,12,256,6.6,240,2,android,47.2,13,1,2730,1260,Rp23.716.640
+lenovo,Lenovo Legion Pro 2,59999,8.9,1,snapdragon,8,2.84,5000,1,120,16,512,6.5,144,2,android,64,20,0,2400,1080,Rp11.384.708
+lenovo,Lenovo Legion Y90,46990,8.7,1,snapdragon,8,3,5600,1,68,12,256,6.92,144,2,android,64,16,0,2460,1080,Rp8.916.273
+letv,Letv Y1 Pro,5499,,0,tiger,4,2,4000,0,,4,32,6.54,60,2,android,8,5,0,1560,720,Rp1.043.426
+letv,Letv Y1 Pro Plus,5999,6,0,tiger,4,1.8,4000,1,10,6,64,6.5,60,2,android,8,5,0,1560,720,Rp1.138.300
+letv,Letv Y2 Pro,6999,,0,unisoc,8,,4000,0,,4,32,6.5,60,3,android,13,8,0,1560,720,Rp1.328.048
+lg,LG V60 ThinQ,79990,,1,snapdragon,8,2.84,5000,1,,8,128,6.8,60,3,,64,10,0,2460,1080,Rp15.177.967
+lg,LG Velvet 5G,54999,8.5,1,snapdragon,8,2.4,4300,1,25,6,128,6.8,60,3,android,48,16,1,2460,1080,Rp10.435.967
+lg,LG Wing 5G,54999,8.9,1,snapdragon,8,2.4,4000,1,,8,128,6.8,60,3,,64,32,0,2460,1080,Rp10.435.967
+lyf,Lyf Earth 1,3990,6,0,snapdragon,8,1.5,3500,0,,3,32,5.5,60,2,android,13,5,1,1920,1080,Rp757.096
+lyf,Lyf Earth 2,3890,,0,snapdragon,8,1.5,2500,0,,3,32,5,60,1,android,13,13,1,1920,1080,Rp738.121
+micromax,Micromax IN 2B,6999,6.6,0,unisoc,8,1.8,5000,0,,4,64,6.52,60,2,android,13,5,1,1600,720,Rp1.328.048
+micromax,Micromax IN 2B (6GB RAM + 64GB),7790,6.8,0,unisoc,8,1.8,5000,0,,6,64,6.52,60,2,android,13,5,1,1600,720,Rp1.478.139
+micromax,Micromax IN 2C,5999,6,0,tiger,8,1.8,5000,0,,3,32,6.52,60,1,android,8,5,1,1600,720,Rp1.138.300
+motorola,Motorola Edge 20 Fusion 5G,18999,8.7,1,dimensity,8,2.4,5000,1,30,6,128,6.67,90,3,android,108,32,1,2400,1080,Rp3.605.028
+motorola,Motorola Edge 30 5G,22999,8.3,1,snapdragon,8,2.5,4020,1,33,6,128,6.5,144,3,android,50,32,0,2400,1080,Rp4.364.021
+motorola,Motorola Edge 30 5G (8GB RAM + 128GB),24999,8.5,1,snapdragon,8,2.5,4020,1,33,8,128,6.5,144,3,android,50,32,0,2400,1080,Rp4.743.518
+motorola,Motorola Edge 30 Fusion 5G,39999,8.8,1,snapdragon,8,2.9,4400,1,68,8,128,6.55,144,3,android,50,32,0,2400,1080,Rp7.589.742
+motorola,Motorola Edge 30 Pro 5G,34999,8.9,1,snapdragon,8,3,4800,1,68,8,128,6.7,144,3,android,50,60,0,2400,1080,Rp6.641.001
+motorola,Motorola Edge 30 Ultra,54999,,1,snapdragon,8,3.2,4610,1,125,8,128,6.67,144,3,android,200,60,0,2400,1080,Rp10.435.967
+motorola,Motorola Edge 30 Ultra (12GB RAM + 256GB),59999,,1,snapdragon,8,3.2,4610,1,125,12,256,6.67,144,3,android,200,60,0,2400,1080,Rp11.384.708
+motorola,Motorola Edge 40 5G,34999,8.6,1,snapdragon,8,2.36,4200,1,67,8,128,6.5,144,3,android,50,32,0,2412,1080,Rp6.641.001
+motorola,Motorola Edge 40 Fusion,42990,8.7,1,snapdragon,8,3.2,4500,1,68,8,128,6.67,144,3,android,50,32,0,2400,1080,Rp8.157.279
+motorola,Motorola Edge 40 Pro 5G,59990,8.9,1,snapdragon,8,3.2,4800,1,125,8,128,6.7,165,3,android,50,60,0,2460,1080,Rp11.383.001
+motorola,Motorola Edge Plus,57999,8.9,1,snapdragon,8,2.84,5000,1,18,12,256,6.7,90,3,android,108,25,0,2340,1080,Rp11.005.212
+motorola,Motorola Edge S,22490,8.7,1,snapdragon,8,3.2,5000,1,20,6,128,6.7,90,4,android,64,16,1,2520,1080,Rp4.267.439
+motorola,Motorola Moto E13,10499,6.5,0,tiger,8,2,5000,1,10,2,64,6.5,60,1,android,13,5,1,1600,720,Rp1.992.167
+motorola,Motorola Moto E22s,9022,7,0,helio,8,2.3,5000,1,10,4,64,6.5,90,2,android,16,8,1,1600,720,Rp1.711.909
+motorola,Motorola Moto E32,8999,7.1,0,helio,8,2.3,5000,1,10,4,64,6.5,90,2,android,50,8,1,1600,720,Rp1.707.545
+motorola,Motorola Moto E32s,7990,6.5,0,helio,8,1.8,5000,1,18,3,32,6.5,90,3,android,16,8,1,1600,720,Rp1.516.089
+motorola,Motorola Moto E32s (4GB RAM + 64GB),8859,6.7,0,helio,8,1.8,5000,1,18,4,64,6.5,90,3,android,16,8,1,1600,720,Rp1.680.980
+motorola,Motorola Moto E40,7999,7.1,0,tiger,8,1.8,5000,0,,4,64,6.5,90,3,android,48,8,1,1600,720,Rp1.517.797
+motorola,Motorola Moto Edge 30 Neo,31990,8.4,1,snapdragon,8,2.2,4020,1,68,8,128,6.28,120,2,android,64,32,0,2400,1080,Rp6.070.048
+motorola,Motorola Moto Edge S30 5G,23990,8.5,1,snapdragon,8,2.9,5000,1,33,6,128,6.8,144,3,android,108,16,0,2460,1080,Rp4.552.062
+motorola,Motorola Moto Edge S30 Pro,34990,8.3,1,snapdragon,8,3,5000,1,68,8,128,6.67,120,3,android,64,16,0,2460,1080,Rp6.639.293
+motorola,Motorola Moto Edge X30 Pro,59990,,1,snapdragon,8,3.2,4450,1,125,8,128,6.67,144,3,android,200,60,0,2340,1080,Rp11.383.001
+motorola,Motorola Moto G 5G,19990,8.2,1,snapdragon,8,2.2,5000,1,20,6,128,6.67,60,3,android,48,16,1,2400,1080,Rp3.793.069
+motorola,Motorola Moto G13,15999,7.5,0,helio,8,2,5000,1,10,4,128,6.5,90,3,android,50,8,1,1600,720,Rp3.035.783
+motorola,Motorola Moto G22,9499,7.5,0,helio,8,2.3,5000,1,20,4,64,6.53,90,4,android,50,16,1,1600,720,Rp1.802.419
+motorola,Motorola Moto G23,19999,7.7,0,helio,8,2,5000,1,30,4,128,6.5,90,3,android,50,16,1,1600,720,Rp3.794.776
+motorola,Motorola Moto G31,9999,7.5,0,helio,8,2,5000,1,20,4,64,6.47,60,3,android,50,13,1,2400,1080,Rp1.897.293
+motorola,Motorola Moto G31 (6GB RAM+ 128GB),11999,7.8,0,helio,8,2,5000,1,20,6,128,6.47,60,3,android,50,13,1,2400,1080,Rp2.276.790
+motorola,Motorola Moto G32,10499,7.5,0,snapdragon,8,2.4,5000,1,33,4,64,6.55,90,3,android,50,16,1,2400,1080,Rp1.992.167
+motorola,Motorola Moto G40 Fusion,14499,7.7,0,snapdragon,8,2.3,6000,1,20,4,64,6.78,120,3,android,64,16,1,2460,1080,Rp2.751.161
+motorola,Motorola Moto G42,10999,7.8,0,snapdragon,8,2.4,5000,1,20,4,64,6.47,60,3,android,50,16,1,2400,1080,Rp2.087.042
+motorola,Motorola Moto G51 5G,12999,7.7,1,snapdragon,8,2.2,5000,0,,4,64,6.8,120,3,android,50,13,1,2400,1080,Rp2.466.538
+motorola,Motorola Moto G52,11999,7.5,0,snapdragon,8,2.4,5000,1,33,4,64,6.6,90,3,android,50,16,1,1080,2460,Rp2.276.790
+motorola,Motorola Moto G52 (6GB RAM + 128GB),12999,7.9,0,snapdragon,8,2.4,5000,1,33,6,128,6.6,90,3,android,50,16,1,1080,2460,Rp2.466.538
+motorola,Motorola Moto G52 5G,16999,7.6,1,snapdragon,8,2.2,5000,1,33,4,64,6.6,90,3,android,50,16,1,1080,2460,Rp3.225.531
+motorola,Motorola Moto G53,21999,7.9,1,snapdragon,8,2.2,5000,1,10,4,128,6.5,120,2,android,50,16,1,1600,720,Rp4.174.273
+motorola,Motorola Moto G60,15999,8.4,0,snapdragon,8,2.3,6000,1,20,6,128,6.78,120,3,android,108,32,1,2460,1080,Rp3.035.783
+motorola,Motorola Moto G62 (8GB RAM + 128GB),16499,8.4,1,snapdragon,8,2.2,5000,1,,8,128,6.55,120,3,android,50,16,1,2400,1080,Rp3.130.657
+motorola,Motorola Moto G62 5G,14999,8.1,1,snapdragon,8,2.2,5000,1,,6,128,6.55,120,3,android,50,16,1,2400,1080,Rp2.846.035
+motorola,Motorola Moto G71 5G,16999,8,1,snapdragon,8,2.2,5000,1,33,6,128,6.4,60,3,android,50,16,0,2400,1080,Rp3.225.531
+motorola,Motorola Moto G72,19990,8.1,1,snapdragon,8,2.2,5000,1,33,6,128,6.5,120,3,android,108,16,0,2400,1080,Rp3.793.069
+motorola,Motorola Moto G72 4G,15999,8.3,0,helio,8,2.2,5000,1,33,6,128,6.55,120,3,android,108,16,1,2400,1080,Rp3.035.783
+motorola,Motorola Moto G73,25999,8.5,1,dimensity,8,2.2,5000,1,30,8,256,6.5,120,2,android,50,16,1,2400,1080,Rp4.933.266
+motorola,Motorola Moto G82 (8GB RAM + 128GB),20499,8.6,1,snapdragon,8,2.2,5000,1,30,8,128,6.6,120,3,android,50,16,1,2400,1080,Rp3.889.650
+motorola,Motorola Moto G82 5G,18999,8.3,1,snapdragon,8,2.2,5000,1,30,6,128,6.6,120,3,android,50,16,1,2400,1080,Rp3.605.028
+motorola,Motorola Moto G91 5G,19990,8,1,snapdragon,8,2.2,5000,1,,6,128,6.8,60,3,android,108,32,1,2400,1080,Rp3.793.069
+motorola,Motorola Moto S30 Pro,23990,8.3,1,snapdragon,8,2.9,4400,1,68,8,128,6.55,144,3,android,50,32,0,2460,1080,Rp4.552.062
+motorola,Motorola Moto X30 Pro,41990,,1,snapdragon,8,3.2,4450,1,125,8,128,6.67,144,3,android,200,60,0,2400,1080,Rp7.967.531
+motorola,Motorola Moto X40,39999,8.9,1,snapdragon,8,3.2,4600,1,125,8,128,6.7,165,3,android,50,60,0,2400,1080,Rp7.589.742
+motorola,Motorola One Fusion Plus,19499,8,0,snapdragon,8,2.2,5000,1,18,6,128,6.5,60,4,android,64,16,1,2340,1080,Rp3.699.902
+motorola,Motorola One Macro,11490,6.8,0,helio,8,2,4000,1,10,4,64,6.2,60,3,android,13,8,1,1520,720,Rp2.180.208
+motorola,Motorola ThinkPhone,49990,8.9,1,snapdragon,8,3.2,5000,1,68,8,128,6.6,144,3,android,50,32,0,2400,1080,Rp9.485.518
+nokia,Nokia C01 Plus,5249,,0,unisoc,8,1.6,3000,0,,2,16,5.45,60,1,android,5,5,1,1440,720,Rp995.989
+nokia,Nokia C21 Plus (4GB RAM + 64GB),8999,6.4,0,unisoc,8,1.6,5050,0,,4,64,6.52,60,2,android,13,5,1,1600,720,Rp1.707.545
+nokia,Nokia C31,9499,6.2,0,unisoc,8,1.6,5050,1,10,3,32,6.74,60,3,android,13,5,1,1600,720,Rp1.802.419
+nokia,Nokia G11 Plus,10499,7,0,unisoc,8,1.6,5000,1,10,4,64,6.52,90,2,android,50,8,1,1600,720,Rp1.992.167
+nokia,Nokia G21,11999,7.1,0,unisoc,8,1.6,5050,1,18,4,64,6.5,90,3,android,50,8,1,1600,720,Rp2.276.790
+nokia,Nokia G21 (6GB RAM + 128GB),13499,7.5,0,unisoc,8,1.6,5050,1,18,6,128,6.5,90,3,android,50,8,1,1600,720,Rp2.561.412
+nokia,Nokia G60,28498,8.1,1,snapdragon,8,2.2,4500,1,20,6,128,6.58,120,3,android,50,8,1,2400,1080,Rp5.407.447
+nokia,Nokia N73 5G,46999,,1,snapdragon,8,3,6000,1,65,12,256,6.9,120,1,android,200,32,1,3200,1400,Rp8.917.980
+nokia,Nokia X100 5G,17990,8.2,1,snapdragon,8,2,4470,1,18,6,128,6.67,60,4,android,48,16,1,2400,1080,Rp3.413.572
+nokia,Nokia X30,41990,8.5,1,snapdragon,8,2.2,4200,1,33,6,128,6.43,90,2,android,50,16,1,2400,1080,Rp7.967.531
+nokia,Nokia X50 5G,34999,7.6,1,snapdragon,,,6000,1,33,6,64,6.81,60,4,android,108,32,1,2400,1080,Rp6.641.001
+nokia,Nokia X60 5G,39990,8.7,1,snapdragon,8,3.2,6000,1,33,6,128,6.51,144,4,other,200,16,1,2400,1080,Rp7.588.035
+nokia,Nokia X60 Pro 5G,49990,,1,snapdragon,8,3.2,6000,1,44,8,128,6.51,144,4,android,200,32,1,2408,1080,Rp9.485.518
+nothing,Nothing Phone 1,26749,8.5,1,snapdragon,8,2.5,4500,1,33,8,128,6.55,120,2,android,50,16,0,2400,1080,Rp5.075.577
+nothing,Nothing Phone 1 (12GB RAM + 256GB),35999,8.7,1,snapdragon,8,2.5,4500,1,33,12,256,6.55,120,2,android,50,16,0,2400,1080,Rp6.830.749
+nothing,Nothing Phone 1 (8GB RAM + 256GB),28249,8.6,1,snapdragon,8,2.5,4500,1,33,8,256,6.55,120,2,android,50,16,0,2400,1080,Rp5.360.200
+nothing,Nothing Phone 1 Lite,24990,8,1,snapdragon,8,2.5,5000,1,33,6,128,6.55,120,2,android,50,16,0,2400,1080,Rp4.741.810
+nothing,Nothing Phone 2,39990,8.8,1,snapdragon,8,3.2,4700,1,66,8,128,6.67,120,3,android,50,32,0,2400,1080,Rp7.588.035
+nubia,Nubia Red Magic 6S 5G,44999,8.4,1,snapdragon,8,2.9,5050,1,30,8,128,6.8,165,3,android,64,8,0,2400,1080,Rp8.538.484
+nubia,Nubia Red Magic 7S Pro,60990,8.6,1,snapdragon,8,3.2,5000,1,135,12,256,6.8,120,3,android,64,8,0,2400,1080,Rp11.572.749
+nubia,Nubia Red Magic 8 Pro 5G,46990,8.4,1,snapdragon,8,3.2,6000,1,80,8,128,6.8,120,3,android,50,16,0,2480,1116,Rp8.916.273
+nubia,Nubia Red Magic 8 Pro Plus,60999,8.6,1,snapdragon,8,3.2,5000,1,165,12,256,6.8,120,3,android,50,16,0,2480,1116,Rp11.574.457
+nubia,Nubia Z40 Pro 5G,49990,8.4,1,snapdragon,8,3,5000,1,80,8,128,6.67,144,3,android,64,16,0,2400,1080,Rp9.485.518
+nubia,Nubia Z50,34999,8.2,1,snapdragon,8,3.2,5000,1,80,8,128,6.67,144,3,android,64,16,0,2400,1080,Rp6.641.001
+oneplus,OnePlus 10 Pro 5G,60999,8.9,1,snapdragon,8,3,5000,1,80,8,128,6.7,120,3,android,50,32,0,3216,1440,Rp11.574.457
+oneplus,OnePlus 10 Pro 5G (12GB RAM + 256GB),65499,,1,snapdragon,8,3,5000,1,80,12,256,6.7,120,3,android,50,32,0,3216,1440,Rp12.428.324
+oneplus,OnePlus 10 Pro 5G (12GB RAM + 512GB),74999,,1,snapdragon,8,3,5000,1,80,12,512,6.7,120,3,android,50,32,0,3216,1440,Rp14.230.933
+oneplus,OnePlus 10R 5G,32999,8.6,1,dimensity,8,2.85,5000,1,80,8,128,6.7,120,3,android,50,16,0,2412,1080,Rp6.261.504
+oneplus,OnePlus 10R 5G (12GB RAM + 256GB),36999,8.7,1,dimensity,8,2.85,5000,1,80,12,256,6.7,120,3,android,50,16,0,2412,1080,Rp7.020.497
+oneplus,OnePlus 10R Prime Edition,35389,8.5,1,dimensity,8,2.85,5000,1,80,8,128,6.7,120,3,android,50,16,0,2412,1080,Rp6.715.003
+oneplus,OnePlus 10T,44999,8.5,1,snapdragon,8,3.2,4800,1,150,8,128,6.7,120,3,android,50,16,0,2412,1080,Rp8.538.484
+oneplus,OnePlus 10T (12GB RAM + 256GB),50999,8.7,1,snapdragon,8,3.2,4800,1,150,12,256,6.7,120,3,android,50,16,0,2412,1080,Rp9.676.974
+oneplus,OnePlus 10T (16GB RAM + 256GB),55999,8.7,1,snapdragon,8,3.2,4800,1,150,16,256,6.7,120,3,android,50,16,0,2412,1080,Rp10.625.715
+oneplus,OnePlus 11 5G,54999,8.9,1,snapdragon,8,3.2,5000,1,100,12,256,6.7,120,3,android,50,16,0,3216,1440,Rp10.435.967
+oneplus,OnePlus 11 Pro,69999,,1,snapdragon,8,3.2,4500,1,100,8,128,6.7,120,3,android,50,16,0,3216,1440,Rp13.282.191
+oneplus,OnePlus 11R,39999,8.5,1,snapdragon,8,3.2,5000,1,100,8,128,6.7,120,3,android,50,16,0,2412,1080,Rp7.589.742
+oneplus,OnePlus 12 Pro,69999,,1,snapdragon,8,3.2,4800,1,150,12,256,6.73,144,3,android,108,32,0,3412,1440,Rp13.282.191
+oneplus,OnePlus 6 (8GB RAM + 128GB),27999,7.7,0,snapdragon,8,2.8,3300,0,,8,128,6.28,60,2,android,20,16,0,2280,1080,Rp5.312.763
+oneplus,OnePlus 9 Pro,64800,8.9,1,snapdragon,8,2.84,4500,1,65,8,128,6.7,120,4,android,48,16,0,3216,1440,Rp12.295.690
+oneplus,OnePlus 9RT 5G,42999,8.5,1,snapdragon,8,2.84,4500,1,,8,128,6.62,120,3,android,50,16,0,2400,1080,Rp8.158.987
+oneplus,OnePlus 9T,44999,8.6,1,snapdragon,8,2.84,4500,1,65,8,128,6.55,120,4,android,108,16,0,2400,1080,Rp8.538.484
+oneplus,OnePlus Ace 2,34999,8.4,1,snapdragon,8,3.2,5000,1,100,8,128,6.7,120,3,android,50,16,0,2412,1080,Rp6.641.001
+oneplus,OnePlus Ace 5G,28990,8.4,1,dimensity,8,2.85,4500,1,150,8,128,6.7,120,3,android,50,16,0,2412,1080,Rp5.500.803
+oneplus,OnePlus Ace Pro,47990,8.6,1,snapdragon,8,3.2,4800,1,150,12,256,6.7,120,3,android,50,16,0,2412,1080,Rp9.106.021
+oneplus,OnePlus Ace Racing Edition 5G,22990,8.3,1,dimensity,8,2.85,5000,1,,8,128,6.59,120,3,android,64,16,0,2412,1080,Rp4.362.313
+oneplus,OnePlus Clover,14999,6.9,0,snapdragon,8,1.8,6000,1,18,4,64,6.52,60,3,android,13,8,1,1560,720,Rp2.846.035
+oneplus,OnePlus Nord 2 Lite 5G,22999,8.3,1,snapdragon,8,2.2,5000,1,33,8,128,6.59,120,3,android,64,16,1,2412,1080,Rp4.364.021
+oneplus,OnePlus Nord 2T (12GB RAM + 256GB),33900,8.5,1,dimensity,8,3,4500,1,80,12,256,6.43,90,3,android,50,32,0,2400,1080,Rp6.432.467
+oneplus,OnePlus Nord 2T 5G,28999,8.4,1,dimensity,8,3,4500,1,80,8,128,6.43,90,3,android,50,32,0,2400,1080,Rp5.502.511
+oneplus,OnePlus Nord 3 5G,27999,8.4,1,dimensity,8,3.1,4200,1,120,8,128,6.43,90,3,android,50,32,0,2400,1080,Rp5.312.763
+oneplus,OnePlus Nord 3T 5G,29990,8.4,1,dimensity,8,3,4500,1,80,8,128,6.43,90,3,android,50,32,0,2400,1080,Rp5.690.552
+oneplus,OnePlus Nord 4 5G,29999,8.3,1,snapdragon,8,2.36,4500,1,80,8,128,6.43,120,3,android,50,32,0,2412,1080,Rp5.692.259
+oneplus,OnePlus Nord 5,34999,7.6,1,dimensity,8,,5000,1,120,8,128,6.57,120,3,android,64,32,0,2400,1080,Rp6.641.001
+oneplus,OnePlus Nord CE 2 Lite 5G,19989,8.1,1,snapdragon,8,2.2,5000,1,33,6,128,6.59,120,3,android,64,16,1,2412,1080,Rp3.792.879
+oneplus,OnePlus Nord CE 2 Lite 5G (8GB RAM + 128GB),21995,8.4,1,snapdragon,8,2.2,5000,1,33,8,128,6.59,120,3,android,64,16,1,2412,1080,Rp4.173.514
+oneplus,OnePlus Nord CE 2 Lite 5G (8GB RAM + 256GB),24999,8.5,1,snapdragon,8,2.2,5000,1,33,8,256,6.59,120,3,android,64,16,1,2412,1080,Rp4.743.518
+oneplus,OnePlus Nord CE 3 5G,21999,8.3,1,snapdragon,8,2.2,5000,1,67,6,128,6.7,120,3,android,108,16,1,2412,1080,Rp4.174.273
+oneplus,OnePlus Nord CE 3 Lite 5G,18999,8.1,1,snapdragon,8,2.2,5000,1,33,6,128,6.59,120,3,android,50,16,1,2412,1080,Rp3.605.028
+oneplus,OnePlus Nord Lite,19999,7.7,0,snapdragon,8,2,4300,1,30,8,128,6.55,90,3,android,48,16,0,2400,1080,Rp3.794.776
+oneplus,OnePlus Nord N10,25595,8.1,1,snapdragon,8,2,4300,1,30,6,128,6.49,90,4,android,64,16,1,2400,1080,Rp4.856.608
+oneplus,OnePlus Nord N100,16990,6.8,0,snapdragon,8,1.8,5000,1,18,4,64,6.52,90,3,android,13,8,1,1600,720,Rp3.223.824
+oneplus,OnePlus Nord N20 5G,20990,8.1,1,snapdragon,8,2.2,4500,1,33,6,128,6.43,60,3,android,64,16,1,2400,1080,Rp3.982.817
+oneplus,OnePlus Nord N200,16990,7.5,1,snapdragon,8,2,5000,1,18,4,64,6.49,90,3,android,13,16,1,2400,1080,Rp3.223.824
+oneplus,OnePlus Nord N300,18990,7.5,1,dimensity,8,2.4,5000,1,33,4,64,6.56,90,2,android,48,16,1,1612,720,Rp3.603.320
+oneplus,OnePlus Nord SE,19999,7.3,0,snapdragon,8,2,4500,1,65,4,64,6.3,60,4,android,48,13,1,2400,1080,Rp3.794.776
+oneplus,OnePlus Z,24999,7.9,0,snapdragon,8,2.4,4300,1,30,8,128,6.55,90,3,android,64,16,0,2400,1080,Rp4.743.518
+oppo,OPPO A1 Pro,20990,8.4,1,snapdragon,8,2.2,4800,1,67,8,128,6.7,120,2,android,108,16,1,2412,1080,Rp3.982.817
+oppo,Oppo A12,9990,6.4,0,helio,8,1.8,4230,0,,3,32,6.22,60,2,android,13,5,1,720,1520,Rp1.895.586
+oppo,OPPO A15,9999,6.6,0,helio,8,2.3,4230,0,,3,32,6.52,60,3,android,13,5,1,1600,720,Rp1.897.293
+oppo,Oppo A15s (4GB RAM + 128GB),11490,7.2,0,helio,8,2.3,4230,0,,4,128,6.52,60,3,android,13,8,1,1600,720,Rp2.180.208
+oppo,OPPO A16,11999,6.9,0,helio,8,2.3,5000,0,,4,64,6.52,60,3,android,13,8,1,1600,720,Rp2.276.790
+oppo,OPPO A16e,8999,6.5,0,helio,8,2,4230,0,,3,32,6.52,60,1,android,13,5,1,1600,720,Rp1.707.545
+oppo,OPPO A16e (4GB RAM + 64GB),8999,6.8,0,helio,8,2,4230,0,,4,64,6.52,60,1,android,13,5,1,1600,720,Rp1.707.545
+oppo,OPPO A16K (4GB RAM + 64GB),10999,6.6,0,helio,8,2.3,4230,0,,4,64,6.52,60,1,android,13,5,1,1600,720,Rp2.087.042
+oppo,OPPO A17,12499,7.2,0,helio,8,2.3,5000,1,,4,64,6.56,60,2,android,50,5,1,1612,720,Rp2.371.664
+oppo,OPPO A17K,9499,6.2,0,helio,8,2.3,5000,0,,3,64,6.56,60,1,android,8,5,1,1612,720,Rp1.802.419
+oppo,Oppo A31 2020 (6GB RAM + 128GB),12490,7.2,0,helio,8,2.3,4230,0,,6,128,6.5,60,3,android,12,8,1,1600,720,Rp2.369.956
+oppo,OPPO A53 2020 (6GB RAM + 128GB),13990,7,0,snapdragon,8,1.8,5000,1,18,6,128,6.5,90,3,android,13,16,1,720,1600,Rp2.654.579
+oppo,OPPO A54,12199,7,0,helio,8,2.3,5000,1,,4,64,6.51,60,3,android,13,16,1,720,1600,Rp2.314.740
+oppo,OPPO A54 (4GB RAM + 128GB),11990,7.1,0,helio,8,2.3,5000,1,,4,128,6.51,60,3,android,13,16,1,720,1600,Rp2.275.082
+oppo,OPPO A54 (6GB RAM + 128GB),14999,7.4,0,helio,8,2.3,5000,1,,6,128,6.51,60,3,android,13,16,1,720,1600,Rp2.846.035
+oppo,OPPO A55 4G,13499,7.3,0,helio,8,2.3,5000,1,18,4,64,6.51,60,3,android,50,16,1,1600,720,Rp2.561.412
+oppo,OPPO A55 4G (6GB RAM + 128GB),14700,7.6,0,helio,8,2.3,5000,1,18,6,128,6.51,60,3,android,50,16,1,1600,720,Rp2.789.300
+oppo,OPPO A55 5G,17990,7.4,1,dimensity,8,2.2,5000,0,,6,128,6.5,60,3,android,13,8,1,1600,720,Rp3.413.572
+oppo,Oppo A56 5G,17990,7.3,1,dimensity,8,2.2,5000,0,,6,128,6.5,60,2,android,13,8,1,1600,720,Rp3.413.572
+oppo,Oppo A56s,12999,7.5,1,dimensity,8,2.4,5000,0,,8,128,6.56,60,2,android,13,8,1,1612,720,Rp2.466.538
+oppo,OPPO A57 4G,11990,6.7,0,helio,8,2.3,5000,1,33,3,64,6.56,60,2,android,13,8,1,1612,720,Rp2.275.082
+oppo,OPPO A57 4G (4GB RAM + 64 GB),13969,6.9,0,helio,8,2.3,5000,1,33,4,64,6.56,60,2,android,13,8,1,1612,720,Rp2.650.594
+oppo,OPPO A58,18990,7.6,1,dimensity,8,2.2,5000,1,33,6,128,6.56,90,2,android,50,8,1,1612,720,Rp3.603.320
+oppo,OPPO A58x,13990,7.2,1,dimensity,8,2.2,5000,1,10,6,128,6.56,90,2,android,13,8,1,1612,720,Rp2.654.579
+oppo,OPPO A73,15990,6.2,0,helio,8,2.5,3200,0,,3,32,6,60,1,android,13,16,1,2160,1080,Rp3.034.075
+oppo,OPPO A74 5G,15490,7.7,1,snapdragon,8,2,5000,1,18,6,128,6.5,90,3,android,48,8,1,2400,1080,Rp2.939.201
+oppo,OPPO A76,16490,7.3,0,snapdragon,8,2.4,5000,1,33,6,128,6.56,90,2,android,13,8,1,1612,720,Rp3.128.949
+oppo,OPPO A77,15499,7,0,helio,8,2.3,5000,1,33,4,64,6.56,60,2,android,50,8,1,1600,720,Rp2.940.909
+oppo,OPPO A77 (4GB RAM + 128 GB),15998,7.1,0,helio,8,2.3,5000,1,33,4,128,6.56,60,2,android,50,8,1,1600,720,Rp3.035.593
+oppo,Oppo A77 5G,21990,7.6,1,snapdragon,8,2.4,5000,1,33,6,128,6.56,90,2,android,48,8,1,1600,720,Rp4.172.565
+oppo,OPPO A77s,17999,7.6,0,snapdragon,8,2.4,5000,1,33,8,128,6.56,90,2,android,50,8,1,1600,720,Rp3.415.280
+oppo,Oppo A78,18999,7.9,1,dimensity,8,2.2,5000,1,33,8,128,6.56,90,2,android,50,8,1,1612,720,Rp3.605.028
+oppo,OPPO A96 4G,17999,8,0,snapdragon,8,2.4,5000,1,33,8,128,6.59,90,2,android,50,16,1,2412,1080,Rp3.415.280
+oppo,Oppo A96 5G,22990,8.2,1,snapdragon,8,2.2,4500,1,33,8,256,6.43,60,2,android,48,16,1,2400,1080,Rp4.362.313
+oppo,OPPO A97 5G,23990,7.9,1,dimensity,8,2.4,5000,1,33,12,256,6.56,90,2,android,48,8,1,2400,1080,Rp4.552.062
+oppo,Oppo A98,30990,8.7,1,snapdragon,8,3,5000,1,67,8,128,6.7,120,2,android,108,16,1,2412,1080,Rp5.880.300
+oppo,OPPO F17 Pro,18990,8.3,0,helio,8,2.2,4015,1,30,8,128,6.43,60,4,android,48,16,1,2400,1080,Rp3.603.320
+oppo,OPPO F19,14990,7.8,0,snapdragon,8,2,5000,1,33,6,128,6.4,60,3,android,48,16,1,2400,1080,Rp2.844.327
+oppo,OPPO F19 Pro,17994,8,0,helio,8,2.2,4310,1,30,8,128,6.43,60,4,android,48,16,1,2400,1080,Rp3.414.331
+oppo,OPPO F19 Pro Plus 5G,19990,8.2,1,dimensity,8,2.4,4310,1,50,8,128,6.43,60,4,android,48,16,1,2400,1080,Rp3.793.069
+oppo,OPPO F19s,15988,7.9,0,snapdragon,8,2,5000,1,33,6,128,6.43,60,3,android,48,16,1,2400,1080,Rp3.033.696
+oppo,OPPO F21 Pro 4G,20999,8.2,0,snapdragon,8,2.4,4500,1,33,8,128,6.5,90,3,android,64,32,1,2400,1080,Rp3.984.525
+oppo,OPPO F21 Pro 5G,25969,8.2,1,snapdragon,8,2.2,4500,1,33,8,128,6.43,60,3,android,64,16,1,2400,1080,Rp4.927.574
+oppo,OPPO F21s Pro,25895,8.2,1,snapdragon,8,2.2,4500,1,33,8,128,6.43,60,3,android,64,16,1,2400,1080,Rp4.913.532
+oppo,OPPO F21s Pro 4G,21899,8.2,0,snapdragon,8,2.4,4500,1,33,8,128,6.43,90,3,android,64,32,1,2400,1080,Rp4.155.298
+oppo,OPPO F22 Pro,27660,8.3,1,snapdragon,8,2.2,4800,1,67,8,128,6.58,120,3,android,64,32,1,2400,1080,Rp5.248.438
+oppo,OPPO F23 Pro,19990,8.2,1,snapdragon,8,2.2,4500,1,33,8,128,6.5,90,3,android,64,32,1,2400,1080,Rp3.793.069
+oppo,OPPO F23 Pro Plus 5G,27990,8.3,1,snapdragon,8,2.36,4500,1,65,8,128,6.43,90,4,android,50,16,1,2460,1080,Rp5.311.055
+oppo,Oppo Find N 5G,92249,,1,snapdragon,8,2.84,4500,1,33,8,256,7.1,120,3,android,50,32,0,1920,1792,Rp17.504.091
+oppo,OPPO Find N Flip,89990,8.8,1,dimensity,8,03.05,4300,1,44,8,128,6.8,120,2,,50,32,0,2400,1200,Rp17.075.450
+oppo,Oppo Find N Fold,99990,,1,snapdragon,8,3.2,5000,1,67,8,256,7.1,120,2,other,50,,0,1920,1792,Rp18.972.933
+oppo,Oppo Find N2 5G,94990,,1,snapdragon,8,3.2,4520,1,67,12,256,7.1,120,3,,50,32,0,1920,1792,Rp18.024.191
+oppo,OPPO Find N2 Flip,70990,8.8,1,dimensity,8,3.2,4300,1,44,8,256,6.8,120,2,,50,32,0,2520,1080,Rp13.470.232
+oppo,Oppo Find X3 Pro,50990,,1,snapdragon,8,2.84,4500,1,65,12,256,6.7,120,4,android,50,32,0,3216,1440,Rp9.675.266
+oppo,Oppo Find X5 Pro 5G,79990,,1,snapdragon,8,3,5000,1,80,8,256,6.7,120,3,android,50,32,0,3216,1440,Rp15.177.967
+oppo,Oppo Find X6,69990,8.9,1,snapdragon,8,3.2,4700,1,120,8,256,6.73,120,3,android,50,32,0,2400,1080,Rp13.280.484
+oppo,Oppo Find X6 Pro,77990,,1,snapdragon,8,3.2,4700,1,120,12,256,6.78,120,3,android,50,32,0,2400,1080,Rp14.798.470
+oppo,OPPO K10,13490,7.8,0,snapdragon,8,2.4,5000,1,33,6,128,6.59,90,3,android,50,16,1,2412,1080,Rp2.559.705
+oppo,OPPO K10 (8GB RAM + 128GB),16990,8,0,snapdragon,8,2.4,5000,1,33,8,128,6.59,90,3,android,50,16,1,2412,1080,Rp3.223.824
+oppo,OPPO K10 5G,16999,7.9,1,dimensity,8,2.4,5000,1,33,8,128,6.56,90,2,android,48,8,1,1612,720,Rp3.225.531
+oppo,Oppo K10 Pro 5G,29990,8.1,1,snapdragon,8,2.84,5000,1,80,8,128,6.62,120,3,android,50,16,0,2400,1080,Rp5.690.552
+oppo,Oppo K10x 5G,16990,7.8,1,snapdragon,8,2.2,5000,1,67,6,128,6.59,120,3,android,64,16,0,2412,1080,Rp3.223.824
+oppo,Oppo K5 (8GB RAM + 128GB),19990,8.2,0,snapdragon,8,2.2,4000,1,30,8,128,6.4,60,4,android,64,32,1,2340,1080,Rp3.793.069
+oppo,OPPO Reno 10,32999,8.4,1,snapdragon,8,2.5,5000,1,120,8,256,6.73,120,3,android,50,32,0,2412,1080,Rp6.261.504
+oppo,OPPO Reno 10 Pro,42990,8.6,1,dimensity,8,03.05,5000,1,120,16,256,6.73,120,2,android,50,32,0,2412,1080,Rp8.157.279
+oppo,Oppo Reno 10 Pro Plus,58990,8.8,1,snapdragon,8,3.2,4700,1,80,12,256,6.73,120,4,android,64,32,0,2412,1080,Rp11.193.252
+oppo,Oppo Reno 5,29990,8.3,1,snapdragon,8,2.4,4300,1,65,8,128,6.43,60,4,android,64,32,0,2400,1080,Rp5.690.552
+oppo,Oppo Reno 5 Pro 5G,38700,8.4,1,dimensity,8,2.6,4350,1,65,8,128,6.53,90,4,android,64,32,0,2400,1080,Rp7.343.259
+oppo,Oppo Reno 5A,22990,8,1,snapdragon,8,2.4,4000,1,18,6,128,6.5,90,4,android,64,16,1,2400,1080,Rp4.362.313
+oppo,OPPO Reno 6,26380,8.3,1,dimensity,8,2,4300,1,65,8,128,6.43,90,3,android,64,32,0,2400,1080,Rp5.005.560
+oppo,OPPO Reno 6 Pro 5G,36760,8.7,1,dimensity,8,3,4500,1,65,12,256,6.55,90,4,android,64,32,0,2400,1080,Rp6.975.148
+oppo,OPPO Reno 6 Pro Plus 5G,44990,8.7,1,snapdragon,8,3.2,4500,1,65,8,128,6.55,90,4,android,50,32,0,2400,1080,Rp8.536.776
+oppo,OPPO Reno 8 House of Dragon Edition,32990,8.4,1,dimensity,8,3,4500,1,80,8,128,6.43,90,3,android,50,32,0,2400,1080,Rp6.259.796
+oppo,Oppo Reno 8 Pro (8GB RAM + 256GB),42990,8.5,1,dimensity,8,2.85,4500,1,80,8,256,6.7,120,3,android,50,32,0,2412,1080,Rp8.157.279
+oppo,OPPO Reno 8 Pro 5G,45999,8.6,1,dimensity,8,2.85,4500,1,80,12,256,6.7,120,3,android,50,32,0,2412,1080,Rp8.728.232
+oppo,OPPO Reno 8 Pro House of Dragon Edition,45999,8.6,1,dimensity,8,2.85,4500,1,80,12,256,6.7,120,3,android,50,32,0,2412,1080,Rp8.728.232
+oppo,OPPO Reno 8 Z,26990,8.6,1,snapdragon,8,2.2,4500,1,33,8,256,6.43,60,3,android,64,16,1,2400,1080,Rp5.121.307
+oppo,Oppo Reno 8T,29990,8.7,1,snapdragon,8,2.2,5000,1,66,8,256,6.67,120,3,android,108,16,1,2400,1080,Rp5.690.552
+oppo,Oppo Reno 8T 4G,19999,8.3,0,helio,8,2.2,5000,1,66,8,256,6.67,120,3,android,50,16,1,2400,1080,Rp3.794.776
+oppo,OPPO Reno 9 5G,28499,8.3,1,snapdragon,8,2.4,4500,1,67,8,256,6.7,120,2,android,64,32,0,2412,1080,Rp5.407.637
+oppo,OPPO Reno 9 Pro 5G,39999,8.6,1,dimensity,8,2.85,4500,1,67,16,256,6.7,120,2,android,50,32,0,2412,1080,Rp7.589.742
+oppo,OPPO Reno 9 Pro Plus,45999,8.6,1,snapdragon,8,3.2,4700,1,80,16,256,6.7,120,3,android,50,32,0,2412,1080,Rp8.728.232
+oppo,OPPO Reno 9 Z,22990,8.4,1,snapdragon,8,2.2,4800,1,33,8,128,6.58,120,3,android,50,32,1,2400,1080,Rp4.362.313
+oppo,OPPO Reno7 5G,25994,8.5,1,dimensity,8,2,4500,1,65,8,256,6.43,90,3,android,64,32,1,2400,1080,Rp4.932.317
+oppo,OPPO Reno7 Pro 5G,31994,8.7,1,dimensity,8,3,4500,1,65,12,256,6.55,90,3,android,50,32,1,2400,1080,Rp6.070.807
+oppo,OPPO Reno7 Z 5G,17999,8.4,1,snapdragon,8,2.2,4500,1,33,8,128,6.43,60,3,android,64,16,1,2400,1080,Rp3.415.280
+oppo,OPPO Reno8 5G,29340,8.3,1,dimensity,8,3,4500,1,80,8,128,6.43,90,3,android,50,32,0,2400,1080,Rp5.567.215
+oppo,OPPO X 2021,134999,8.6,0,snapdragon,8,2.84,4000,1,45,8,256,7.4,60,3,android,64,16,0,3200,1440,Rp25.615.831
+oukitel,Oukitel WP19,29990,8.4,0,helio,8,2,21000,1,33,8,256,6.78,60,3,android,64,16,1,2400,1080,Rp5.690.552
+oukitel,Oukitel WP21,22990,8.2,0,helio,8,2.2,9800,1,66,12,256,6.78,120,3,,64,,0,2400,1080,Rp4.362.313
+oukitel,Oukitel WP9,25899,7.2,0,helio,8,2,8000,0,,6,128,5.86,60,3,android,16,8,1,1520,720,Rp4.914.291
+poco,POCO C31,6499,6.5,0,helio,8,2.3,5000,0,,3,32,6.53,60,3,android,13,5,1,1600,720,Rp1.233.174
+poco,POCO C31 (4GB RAM + 64GB),7499,6.8,0,helio,8,2.3,5000,0,,4,64,6.53,60,3,android,13,5,1,1600,720,Rp1.422.923
+poco,Poco C50,6499,,0,helio,4,2,5000,1,10,2,32,6.52,60,2,android,8,5,1,1600,720,Rp1.233.174
+poco,Poco C50 (3GB RAM + 32GB),7299,6.1,0,helio,4,2,5000,1,10,3,32,6.52,60,2,android,8,5,1,1600,720,Rp1.384.973
+poco,Poco C55,7999,7,0,helio,8,2,5000,0,,4,64,6.71,60,2,android,50,5,1,1650,720,Rp1.517.797
+poco,Poco F3 GT,32999,7.9,1,dimensity,8,3,5065,1,67,6,128,6.67,120,3,android,64,16,0,2400,1080,Rp6.261.504
+poco,Poco F4 (12GB RAM + 256GB),29999,8.6,1,snapdragon,8,3.2,4500,1,67,12,256,6.67,120,3,android,64,20,0,2400,1080,Rp5.692.259
+poco,Poco F4 5G,25999,8.2,1,snapdragon,8,3.2,4500,1,67,6,128,6.67,120,3,android,64,20,0,2400,1080,Rp4.933.266
+poco,Poco F4 5G (8GB RAM + 128GB),27999,8.5,1,snapdragon,8,3.2,4500,1,67,8,128,6.67,120,3,android,64,20,0,2400,1080,Rp5.312.763
+poco,POCO F4 GT 5G,39999,8.6,1,snapdragon,8,3,4700,1,120,8,128,6.67,120,3,android,64,20,0,2400,1080,Rp7.589.742
+poco,Poco F5,34990,8.5,1,snapdragon,8,3.2,4700,1,67,8,128,6.7,120,3,android,64,32,0,2400,1080,Rp6.639.293
+poco,POCO F5 GT 5G,42999,8.6,1,dimensity,8,3,4500,1,150,8,128,6.67,120,3,android,64,20,0,2412,1080,Rp8.158.987
+poco,Poco F5 Pro,29999,8.4,1,snapdragon,8,3.2,5500,1,67,8,128,6.67,120,3,android,64,16,0,3200,1440,Rp5.692.259
+poco,Poco M2,10890,7.4,0,helio,8,2,5000,1,18,6,64,6.53,60,4,android,13,8,1,2340,1080,Rp2.066.359
+poco,POCO M2 Pro,12799,7.6,0,snapdragon,8,2.3,5000,1,33,4,64,6.67,60,4,android,48,16,1,2400,1080,Rp2.428.588
+poco,Poco M3,11499,7.5,0,snapdragon,8,2,6000,1,18,6,64,6.53,60,3,android,48,8,1,2340,1080,Rp2.181.916
+poco,POCO M3 Pro 5G,15999,7.5,1,dimensity,8,2.2,5000,1,18,4,64,6.5,90,3,android,48,8,1,2400,1080,Rp3.035.783
+poco,POCO M3 Pro 5G (6GB RAM + 128GB),14799,7.9,1,dimensity,8,2.2,5000,1,18,6,128,6.5,90,3,android,48,8,1,2400,1080,Rp2.808.085
+poco,Poco M4 5G,11499,7.5,1,dimensity,8,2.2,5000,1,18,4,64,6.58,90,2,android,50,8,1,2400,1080,Rp2.181.916
+poco,Poco M4 5G (6GB RAM + 128GB),13499,7.9,1,dimensity,8,2.2,5000,1,18,6,128,6.58,90,2,android,50,8,1,2400,1080,Rp2.561.412
+poco,POCO M4 Pro 4G,11999,7.7,0,helio,8,02.05,5000,1,33,6,64,6.43,90,3,android,64,16,1,2400,1080,Rp2.276.790
+poco,POCO M4 Pro 4G (6GB RAM + 128GB),12999,7.9,0,helio,8,02.05,5000,1,33,6,128,6.43,90,3,android,64,16,1,2400,1080,Rp2.466.538
+poco,POCO M4 Pro 4G (8GB RAM + 128GB),13999,8.1,0,helio,8,02.05,5000,1,33,8,128,6.43,90,3,android,64,16,1,2400,1080,Rp2.656.286
+poco,Poco M4 Pro 5G,12999,7.6,1,dimensity,8,2.4,5000,1,33,4,64,6.6,90,2,android,50,16,1,2400,1080,Rp2.466.538
+poco,Poco M4 Pro 5G (6GB RAM + 128GB),14999,8.1,1,dimensity,8,2.4,5000,1,33,6,128,6.6,90,2,android,50,16,1,2400,1080,Rp2.846.035
+poco,Poco M4 Pro 5G (8GB RAM + 128GB),15999,8.2,1,dimensity,8,2.4,5000,1,33,8,128,6.6,90,2,android,50,16,1,2400,1080,Rp3.035.783
+poco,Poco M5,10799,7.4,0,helio,8,2.2,5000,1,18,4,64,6.58,90,3,android,50,8,1,2400,1080,Rp2.049.092
+poco,Poco M5 (6GB RAM + 128GB),14499,7.7,0,helio,8,2.2,5000,1,18,6,128,6.58,90,3,android,50,8,1,2400,1080,Rp2.751.161
+poco,Poco M6 Pro,19990,8.4,1,dimensity,8,2.5,5100,1,120,8,128,6.73,120,3,android,108,32,1,2400,1080,Rp3.793.069
+poco,Poco X3,13499,8,0,snapdragon,8,2.3,6000,1,33,6,64,6.67,120,4,android,64,20,1,2400,1080,Rp2.561.412
+poco,Poco X3 Pro,19650,8.2,0,snapdragon,8,2.96,5160,1,33,6,128,6.67,120,4,android,48,20,1,2400,1080,Rp3.728.554
+poco,Poco X4,14990,7.9,1,dimensity,8,2.2,5000,1,67,6,128,6.67,120,3,android,50,16,1,2400,1080,Rp2.844.327
+poco,POCO X4 GT 5G,24990,8.4,1,dimensity,8,2.85,5080,1,67,8,128,6.6,144,3,android,64,16,0,2460,1080,Rp4.741.810
+poco,POCO X4 GT 5G (8GB RAM + 256GB),28990,8.5,1,dimensity,8,2.85,5080,1,67,8,256,6.6,144,3,android,64,16,0,2460,1080,Rp5.500.803
+poco,Poco X4 Pro 5G,14999,8,1,snapdragon,8,2.2,5000,1,67,6,64,6.67,120,3,android,64,16,1,2400,1080,Rp2.846.035
+poco,Poco X4 Pro 5G (6GB RAM + 128GB),16499,8.2,1,snapdragon,8,2.2,5000,1,67,6,128,6.67,120,3,android,64,16,1,2400,1080,Rp3.130.657
+poco,Poco X4 Pro 5G (8GB RAM + 128GB),17999,8.4,1,snapdragon,8,2.2,5000,1,67,8,128,6.67,120,3,android,64,16,1,2400,1080,Rp3.415.280
+poco,Poco X5,14999,7.4,1,snapdragon,8,2.2,5000,1,33,4,128,6.67,120,3,android,48,8,0,2400,1080,Rp2.846.035
+poco,POCO X5 GT,29990,8.4,1,dimensity,8,3.2,5000,1,80,8,128,6.7,144,3,android,64,32,0,2400,1080,Rp5.690.552
+poco,Poco X5 Pro,20999,8.1,1,snapdragon,8,2.4,5000,1,67,6,128,6.67,120,3,android,108,16,0,2400,1080,Rp3.984.525
+poco,Poco X6 Pro 5G,19999,7.2,1,snapdragon,8,,5000,1,,6,128,6.67,120,4,android,64,32,1,2400,1080,Rp3.794.776
+realme,Realme 10,13999,7.4,0,helio,8,2.2,5000,1,33,4,64,6.4,90,2,android,50,16,1,2400,1080,Rp2.656.286
+realme,Realme 10 (8GB RAM + 128GB),16999,7.9,0,helio,8,2.2,5000,1,33,8,128,6.4,90,2,android,50,16,1,2400,1080,Rp3.225.531
+realme,Realme 10 5G,14499,7.9,1,dimensity,8,2.2,5000,1,33,8,128,6.6,90,3,android,50,8,1,2408,1080,Rp2.751.161
+realme,Realme 10 Pro,18999,8.2,1,snapdragon,8,2.2,5000,1,33,6,128,6.72,120,2,android,108,16,1,2400,1080,Rp3.605.028
+realme,Realme 10 Pro (8GB RAM + 128GB),19999,8.4,1,snapdragon,8,2.2,5000,1,33,8,128,6.72,120,2,android,108,16,1,2400,1080,Rp3.794.776
+realme,Realme 10 Pro Plus,24999,8.2,1,dimensity,8,2.6,5000,1,67,6,128,6.7,120,3,android,108,16,0,2412,1080,Rp4.743.518
+realme,Realme 10 Pro Plus (8GB RAM + 256GB),27999,8.5,1,dimensity,8,2.6,5000,1,67,8,256,6.7,120,3,android,108,16,0,2412,1080,Rp5.312.763
+realme,Realme 10s,12999,8,1,dimensity,8,2.4,5000,1,33,8,128,6.6,90,2,android,50,8,1,2408,1080,Rp2.466.538
+realme,Realme 11 Pro,28999,8.2,1,snapdragon,8,3,5000,1,65,6,128,6.4,120,3,android,64,32,1,2400,1080,Rp5.502.511
+realme,Realme 11 Pro Plus,24999,7.8,1,dimensity,8,2.2,4200,1,66,6,128,6.4,90,3,android,50,16,0,2400,1080,Rp4.743.518
+realme,Realme 6 (6GB RAM + 64GB),12989,7.7,0,helio,8,02.05,4300,1,30,6,64,6.5,90,4,android,64,16,1,2400,1080,Rp2.464.641
+realme,Realme 6 Pro,14490,8,0,snapdragon,8,2.3,4300,1,30,6,64,6.6,90,4,android,64,16,1,2400,1080,Rp2.749.453
+realme,Realme 7 Pro (8GB RAM + 128GB),21999,8.5,0,snapdragon,8,2.3,4500,1,65,8,128,6.4,60,4,android,64,32,1,2400,1080,Rp4.174.273
+realme,Realme 8,15999,7.8,0,helio,8,2,5000,1,30,4,128,6.4,60,4,android,64,16,1,2400,1080,Rp3.035.783
+realme,Realme 8 (8GB RAM + 128GB),17999,8.3,0,helio,8,2,5000,1,30,8,128,6.4,60,4,android,64,16,1,2400,1080,Rp3.415.280
+realme,Realme 8 5G,16499,7.5,1,dimensity,8,2.2,5000,1,18,4,128,6.5,90,3,android,48,16,1,2400,1080,Rp3.130.657
+realme,Realme 8 5G (8GB RAM + 128GB),18499,8,1,dimensity,8,2.2,5000,1,18,8,128,6.5,90,3,android,48,16,1,2400,1080,Rp3.510.154
+realme,Realme 8i,12499,7.4,0,helio,8,02.05,5000,1,18,4,64,6.6,120,3,android,50,16,1,2412,1080,Rp2.371.664
+realme,Realme 8i (6GB RAM + 128GB),13999,7.7,0,helio,8,02.05,5000,1,18,6,128,6.6,120,3,android,50,16,1,2412,1080,Rp2.656.286
+realme,Realme 8s 5G,17999,8,1,dimensity,8,2.4,5000,1,33,6,128,6.5,90,3,android,64,16,1,2400,1080,Rp3.415.280
+realme,Realme 8s 5G (8GB RAM + 128GB),17499,8.2,1,dimensity,8,2.4,5000,1,33,8,128,6.5,90,3,android,64,16,1,2400,1080,Rp3.320.406
+realme,Realme 9 4G,14999,8.1,0,snapdragon,8,2.4,5000,1,33,6,128,6.4,90,3,android,108,16,1,2400,1080,Rp2.846.035
+realme,Realme 9 4G (8GB RAM + 128GB),15999,8.4,0,snapdragon,8,2.4,5000,1,33,8,128,6.4,90,3,android,108,16,1,2400,1080,Rp3.035.783
+realme,Realme 9 5G,13999,7.5,1,dimensity,8,2.4,5000,1,18,4,64,6.5,90,3,android,48,16,1,2400,1080,Rp2.656.286
+realme,Realme 9 5G (6GB RAM + 128GB),15499,7.9,1,dimensity,8,2.4,5000,1,18,6,128,6.5,90,3,android,48,16,1,2400,1080,Rp2.940.909
+realme,Realme 9 5G SE,18999,8,1,snapdragon,8,2.4,5000,1,30,6,128,6.6,144,3,android,48,16,1,2412,1080,Rp3.605.028
+realme,Realme 9 5G SE (8GB RAM + 128GB),22998,8.2,1,snapdragon,8,2.4,5000,1,30,8,128,6.6,144,3,android,48,16,1,2412,1080,Rp4.363.831
+realme,Realme 9 Pro 5G,18999,8,1,snapdragon,8,2.2,5000,1,33,6,128,6.6,120,3,android,64,16,1,2412,1080,Rp3.605.028
+realme,Realme 9 Pro 5G (8GB RAM + 128GB),20999,8.2,1,snapdragon,8,2.2,5000,1,33,8,128,6.6,120,3,android,64,16,1,2412,1080,Rp3.984.525
+realme,Realme 9 Pro Plus 5G,25900,7.8,1,dimensity,8,2.5,4500,1,60,6,128,6.4,90,3,android,50,16,0,2400,1080,Rp4.914.481
+realme,Realme 9 Pro Plus 5G (8GB RAM + 128GB),22994,8.1,1,dimensity,8,2.5,4500,1,60,8,128,6.4,90,3,android,50,16,0,2400,1080,Rp4.363.072
+realme,Realme 9 Pro Plus 5G (8GB RAM + 256GB),24494,8.2,1,dimensity,8,2.5,4500,1,60,8,256,6.4,90,3,android,50,16,0,2400,1080,Rp4.647.695
+realme,Realme 9i,12499,7.5,0,snapdragon,8,2.4,5000,1,33,4,64,6.6,90,3,android,50,16,1,2412,1080,Rp2.371.664
+realme,Realme 9i (4GB RAM + 128GB),13999,7.5,0,snapdragon,8,2.4,5000,1,33,4,128,6.6,90,3,android,50,16,1,2412,1080,Rp2.656.286
+realme,Realme 9i (6GB RAM + 128GB),14999,7.8,0,snapdragon,8,2.4,5000,1,33,6,128,6.6,90,3,android,50,16,1,2412,1080,Rp2.846.035
+realme,Realme 9i 5G,14965,7.5,1,dimensity,8,2.4,5000,1,18,4,64,6.6,90,3,android,50,8,1,2408,1080,Rp2.839.583
+realme,Realme 9i 5G (6GB RAM + 128GB),16999,7.8,1,dimensity,8,2.4,5000,1,18,6,128,6.6,90,3,android,50,8,1,2408,1080,Rp3.225.531
+realme,Realme A1,8999,,0,helio,8,2.1,4000,0,,2,16,6.2,60,2,android,13,8,1,1520,720,Rp1.707.545
+realme,Realme C11,6490,6.1,0,helio,8,2.3,5000,0,,2,32,6.5,60,2,android,13,5,1,1600,720,Rp1.231.466
+realme,Realme C11 2021,6499,6.1,0,sc9863a,8,1.6,5000,0,,2,32,6.52,60,1,android,8,5,1,1600,720,Rp1.233.174
+realme,Realme C11 2021 (4GB RAM + 64GB),7749,6.1,0,sc9863a,8,1.6,5000,0,,4,64,6.52,60,1,android,8,5,1,1600,720,Rp1.470.360
+realme,Realme C2,6999,,0,helio,8,2,4000,0,,2,16,6.1,60,2,android,13,5,1,720,1560,Rp1.328.048
+realme,Realme C21Y,6999,6.2,0,unisoc,8,1.8,5000,0,,3,32,6.5,60,3,android,13,5,1,1600,720,Rp1.328.048
+realme,Realme C25Y (4GB RAM + 64GB),8999,6.9,0,tiger,8,1.8,5000,1,18,4,64,6.5,60,3,android,50,8,1,720,1600,Rp1.707.545
+realme,Realme C2s,3499,6.3,0,helio,8,2,4000,0,,3,32,6.1,60,2,android,13,5,1,1560,720,Rp663.929
+realme,Realme C30,5299,,0,tiger,8,1.82,5000,0,,2,32,6.5,60,1,android,8,5,1,1600,720,Rp1.005.476
+realme,Realme C30 (3GB RAM + 32GB),6299,6,0,tiger,8,1.82,5000,0,,3,32,6.5,60,1,android,8,5,1,1600,720,Rp1.195.225
+realme,Realme C30s,7145,,0,unisoc,8,1.6,5000,1,10,2,32,6.5,60,1,android,8,5,1,1600,720,Rp1.355.752
+realme,Realme C30s (4GB RAM + 64GB),8990,6.2,0,unisoc,8,1.6,5000,1,10,4,64,6.5,60,1,android,8,5,1,1600,720,Rp1.705.837
+realme,Realme C31,8299,6.2,0,tiger,8,1.82,5000,0,,3,32,6.52,60,3,android,13,5,1,1600,720,Rp1.574.721
+realme,Realme C31 (4GB RAM + 64GB),8999,6.5,0,tiger,8,1.82,5000,0,,4,64,6.52,60,3,android,13,5,1,1600,720,Rp1.707.545
+realme,Realme C32,9499,6.5,0,tiger,8,1.82,5000,0,,4,64,6.52,60,3,android,13,5,1,1600,720,Rp1.802.419
+realme,Realme C33,8950,6.4,0,unisoc,8,1.8,5000,0,,3,32,6.5,60,2,android,50,5,1,1600,720,Rp1.698.247
+realme,Realme C33 (4GB RAM + 64GB),9999,6.7,0,unisoc,8,1.8,5000,0,,4,64,6.5,60,2,android,50,5,1,1600,720,Rp1.897.293
+realme,Realme C35,11828,7,0,tiger,8,1.8,5000,1,18,4,64,6.6,60,3,android,50,8,1,2408,1080,Rp2.244.343
+realme,Realme C35 (4GB RAM + 128GB),12787,7.1,0,tiger,8,1.8,5000,1,18,4,128,6.6,90,3,android,50,8,1,2408,1080,Rp2.426.312
+realme,Realme C35 (6GB RAM + 128GB),13999,7.4,0,tiger,8,1.8,5000,1,18,6,128,6.6,90,3,android,50,8,1,2408,1080,Rp2.656.286
+realme,Realme G1,7999,6.4,0,helio,8,2.3,6000,0,,3,32,6.52,60,3,android,13,5,1,1600,720,Rp1.517.797
+realme,Realme GT 2 5G,28994,8.4,1,snapdragon,8,2.84,5000,1,65,8,128,6.62,120,3,android,50,16,0,2400,1080,Rp5.501.562
+realme,Realme GT 2 Explorer Master Edition,40990,8.6,1,snapdragon,8,3.2,5000,1,100,8,128,6.7,120,3,android,50,16,0,2412,1080,Rp7.777.783
+realme,Realme GT 2 Pro 5G,49959,8.9,1,snapdragon,8,3,5000,1,65,8,128,6.7,120,3,android,50,32,0,3216,1440,Rp9.479.635
+realme,Realme GT 2 Pro 5G (12GB RAM + 256GB),46999,8.9,1,snapdragon,8,3,5000,1,65,12,256,6.7,120,3,android,50,32,0,3216,1440,Rp8.917.980
+realme,Realme GT 5G,30994,8.5,1,snapdragon,8,2.84,4500,1,65,8,128,6.43,120,3,android,64,16,0,2400,1080,Rp5.881.059
+realme,Realme GT Explorer Master Edition,32990,8.5,1,snapdragon,8,3.2,4500,1,65,8,128,6.55,120,3,android,50,32,0,2400,1080,Rp6.259.796
+realme,Realme GT Master Edition 5G,27999,8.4,1,snapdragon,8,2.4,4300,1,65,8,128,6.43,120,3,android,64,32,0,2400,1080,Rp5.312.763
+realme,Realme GT Neo 3 5G,31994,8.3,1,dimensity,8,2.85,5000,1,80,8,128,6.7,120,3,android,50,16,0,2412,1080,Rp6.070.807
+realme,Realme GT Neo 3T,24999,7.9,1,snapdragon,8,3.2,5000,1,80,6,128,6.62,120,3,android,64,16,0,2400,1080,Rp4.743.518
+realme,Realme GT Neo 3T (8GB RAM + 128GB),26499,8.1,1,snapdragon,8,3.2,5000,1,80,8,128,6.62,120,3,android,64,16,0,2400,1080,Rp5.028.140
+realme,Realme GT Neo 3T (8GB RAM + 256GB),28499,8.2,1,snapdragon,8,3.2,5000,1,80,8,256,6.62,120,3,android,64,16,0,2400,1080,Rp5.407.637
+realme,Realme GT Neo 4T,29999,8,1,snapdragon,8,3,5000,1,120,8,128,6.73,144,3,android,50,16,0,2400,1080,Rp5.692.259
+realme,Realme GT Neo 5,34999,8.3,1,snapdragon,8,3.2,4600,1,240,8,128,6.7,120,3,android,50,16,0,2412,1080,Rp6.641.001
+realme,Realme GT Neo2 5G,31999,8.2,1,snapdragon,8,3.2,5000,1,65,8,128,6.62,120,3,android,64,16,0,1080,2400,Rp6.071.756
+realme,Realme Narzo 20,10499,7.2,0,helio,8,2,6000,1,18,4,64,6.5,60,3,android,48,8,1,1600,720,Rp1.992.167
+realme,Realme Narzo 30 5G,16999,8,1,dimensity,8,2.2,5000,1,18,6,128,6.5,90,3,android,48,16,1,2400,1080,Rp3.225.531
+realme,Realme Narzo 30 Pro 5G (8GB RAM +128GB),19999,8.3,1,dimensity,8,2.4,5000,1,30,8,128,6.5,120,3,android,48,16,1,2400,1080,Rp3.794.776
+realme,Realme Narzo 50,10999,7.4,0,helio,8,2,5000,1,33,4,64,6.6,120,3,android,50,16,1,2412,1080,Rp2.087.042
+realme,Realme Narzo 50 (6GB RAM + 128GB),15499,7.7,0,helio,8,2,5000,1,33,6,128,6.6,120,3,android,50,16,1,2412,1080,Rp2.940.909
+realme,Realme Narzo 50 5G,17999,7.9,1,dimensity,8,2.4,5000,1,33,6,128,6.6,90,3,android,48,16,1,2400,1080,Rp3.415.280
+realme,Realme Narzo 50 5G (4GB RAM + 128GB),14999,7.6,1,dimensity,8,2.4,5000,1,33,4,128,6.6,90,3,android,48,16,1,2400,1080,Rp2.846.035
+realme,Realme Narzo 50 5G (4GB RAM + 64GB),13499,7.5,1,dimensity,8,2.4,5000,1,33,4,64,6.6,90,3,android,48,16,1,2400,1080,Rp2.561.412
+realme,Realme Narzo 50 Pro 5G,20490,8.1,1,dimensity,8,2.5,5000,1,33,6,128,6.4,90,3,android,48,16,1,2400,1080,Rp3.887.943
+realme,Realme Narzo 50 Pro 5G (8GB RAM + 128GB),22999,8.3,1,dimensity,8,2.5,5000,1,33,8,128,6.4,90,3,android,48,16,1,2400,1080,Rp4.364.021
+realme,Realme Narzo 50A,11499,7.1,0,helio,8,2,6000,1,18,4,64,6.5,60,3,android,50,8,1,1600,720,Rp2.181.916
+realme,Realme Narzo 50A Prime,11399,7.3,0,tiger,8,1.82,5000,1,18,4,64,6.6,60,3,android,50,8,1,2408,1080,Rp2.162.941
+realme,Realme Narzo 50A Prime (4GB RAM + 128GB),11879,7.4,0,tiger,8,1.82,5000,1,18,4,128,6.6,60,3,android,50,8,1,2408,1080,Rp2.254.020
+realme,Realme Narzo 50i,6490,,0,unisoc,8,1.6,5000,0,,2,32,6.5,60,1,android,8,5,1,1600,720,Rp1.231.466
+realme,Realme Narzo 50i (4GB RAM + 64GB),8999,6.2,0,unisoc,8,1.6,5000,0,,4,64,6.5,60,1,android,8,5,1,1600,720,Rp1.707.545
+realme,Realme Narzo 50i Prime,7999,6.1,0,tiger,8,1.82,5000,1,10,3,32,6.5,60,1,android,8,5,1,1600,720,Rp1.517.797
+realme,Realme Narzo 50i Prime (4GB RAM + 64GB),8720,6.4,0,tiger,8,1.82,5000,1,10,4,64,6.5,60,1,android,8,5,1,1600,720,Rp1.654.605
+realme,Realme Q2i,9999,6.9,1,dimensity,8,2,5000,1,18,4,128,6.5,60,3,android,13,8,0,1600,720,Rp1.897.293
+realme,Realme Q3,14999,8,1,snapdragon,8,2.2,5000,1,30,6,128,6.5,120,3,android,48,16,1,2400,1080,Rp2.846.035
+realme,Realme Q3i 5G,10990,7.6,1,dimensity,8,2.2,5000,1,18,4,128,6.5,60,3,android,48,16,1,2400,1080,Rp2.085.334
+realme,Realme Q5 5G,14990,7.8,1,snapdragon,8,2.2,5000,1,60,6,128,6.6,120,3,android,50,16,1,2412,1080,Rp2.844.327
+realme,Realme X50 Pro 5G (12GB RAM + 256GB),27999,8.7,1,snapdragon,8,2.84,4200,1,65,12,256,6.44,90,4,android,64,32,0,2400,1080,Rp5.312.763
+realme,Realme X50 Pro 5G (8GB RAM + 128GB),24999,8.5,1,snapdragon,8,2.84,4200,1,65,8,128,6.44,90,4,android,64,32,0,2400,1080,Rp4.743.518
+realme,Realme X7 Max,26999,8.4,1,dimensity,8,3,4500,1,50,8,128,6.43,120,3,android,64,16,0,2400,1080,Rp5.123.014
+realme,Realme XT,13279,7.5,0,snapdragon,8,2.3,4000,1,20,4,64,6.4,60,4,android,64,16,1,2340,1080,Rp2.519.668
+redmi,Redmi 12C,7999,7,0,helio,8,2,5000,0,,4,64,6.71,60,2,android,50,5,1,1650,720,Rp1.517.797
+redmi,Redmi Note 11 Pro 2023,18999,8.1,0,snapdragon,8,2.3,5000,1,67,6,128,6.67,120,4,android,108,16,1,2400,1080,Rp3.605.028
+redmi,Redmi Note 12 Pro Speed Edition,19999,8.1,1,snapdragon,8,2.4,5000,1,67,6,128,6.67,120,3,android,108,16,0,2400,1080,Rp3.794.776
+royole,Royole FlexPai 2,109999,8.7,1,snapdragon,8,2.84,4450,0,,8,128,7.8,60,3,,64,32,0,1920,1440,Rp20.872.123
+royole,Royole FlexPai 3 5G,149999,8.7,1,snapdragon,8,2.84,3360,0,,8,128,7.2,60,3,,64,32,0,1920,1440,Rp28.462.055
+samsung,Samsung Galaxy A01 Core,4999,,0,mediatek,4,1.5,3000,0,,1,16,5.3,60,1,android,8,5,1,1480,720,Rp948.552
+samsung,Samsung Galaxy A03,7249,6.6,0,unisoc,8,1.6,5000,1,15,3,32,6.5,60,2,android,48,5,1,1560,720,Rp1.375.485
+samsung,Samsung Galaxy A03 (4GB RAM + 64GB),11499,6.9,0,unisoc,8,1.6,5000,1,15,4,64,6.5,60,2,android,48,5,1,1560,720,Rp2.181.916
+samsung,Samsung Galaxy A03 Core,6499,,0,unisoc,4,1.6,5000,0,,2,32,6.5,60,1,android,8,5,1,1600,720,Rp1.233.174
+samsung,Samsung Galaxy A03s,8499,6.7,0,helio,8,2.3,5000,1,15,3,32,6.5,60,3,android,13,5,1,1600,720,Rp1.612.671
+samsung,Samsung Galaxy A04,11999,7.1,0,helio,8,2.3,5000,1,,4,64,6.5,60,2,android,50,5,1,1600,720,Rp2.276.790
+samsung,Samsung Galaxy A04 (4GB RAM + 128GB),12999,7.2,0,helio,8,2.3,5000,1,,4,128,6.5,60,2,android,50,5,1,1600,720,Rp2.466.538
+samsung,Samsung Galaxy A04e,9299,6.5,0,helio,8,2.3,5000,0,,3,32,6.5,60,2,android,13,5,1,1600,720,Rp1.764.469
+samsung,Samsung Galaxy A04e (3GB RAM + 64GB),9950,6.6,0,helio,8,2.3,5000,0,,3,64,6.5,60,2,android,13,5,1,1600,720,Rp1.887.996
+samsung,Samsung Galaxy A04e (4GB RAM + 128GB),11499,6.9,0,helio,8,2.3,5000,0,,4,128,6.5,60,2,android,13,5,1,1600,720,Rp2.181.916
+samsung,Samsung Galaxy A04s,12990,7.1,0,exynos,8,2,5000,1,15,4,64,6.5,90,3,android,50,5,1,1600,720,Rp2.464.830
+samsung,Samsung Galaxy A04s (4GB RAM + 128GB),14499,7.2,0,exynos,8,2,5000,1,15,4,128,6.5,90,3,android,50,5,1,1600,720,Rp2.751.161
+samsung,Samsung Galaxy A05,12990,6.3,0,,8,,5000,1,18,4,64,6.5,60,2,android,48,5,1,1560,720,Rp2.464.830
+samsung,Samsung Galaxy A11,9990,6.3,0,,8,1.8,4000,1,15,2,32,6.4,60,3,android,13,8,1,1560,720,Rp1.895.586
+samsung,Samsung Galaxy A12,11999,7.1,0,helio,8,2.3,5000,1,15,4,64,6.5,60,4,android,48,8,1,1560,720,Rp2.276.790
+samsung,Samsung Galaxy A12 (6GB RAM + 128GB),13999,7.5,0,helio,8,2.3,5000,1,15,6,128,6.5,60,4,android,48,8,1,1560,720,Rp2.656.286
+samsung,Samsung Galaxy A13,14450,7.5,0,,8,2,5000,1,25,4,64,6.6,60,4,android,50,8,1,2408,1080,Rp2.741.863
+samsung,Samsung Galaxy A13 (4GB RAM + 128GB),14999,7.5,0,,8,2,5000,1,25,4,128,6.6,60,4,android,50,8,1,2408,1080,Rp2.846.035
+samsung,Samsung Galaxy A13 (6GB RAM + 128GB),16499,7.8,0,,8,2,5000,1,25,6,128,6.6,60,4,android,50,8,1,2408,1080,Rp3.130.657
+samsung,Samsung Galaxy A13 5G,17990,7.3,1,dimensity,8,2.2,5000,1,15,4,64,6.5,90,3,android,50,5,1,1600,720,Rp3.413.572
+samsung,Samsung Galaxy A14 5G,16499,7.5,1,exynos,8,2.4,5000,1,15,4,64,6.6,90,3,android,50,13,1,2408,1080,Rp3.130.657
+samsung,Samsung Galaxy A14 5G (6GB RAM + 128GB),18999,7.9,1,exynos,8,2.4,5000,1,15,6,128,6.6,90,3,android,50,13,1,2408,1080,Rp3.605.028
+samsung,Samsung Galaxy A14 5G (8GB RAM + 128GB),20999,8.2,1,exynos,8,2.4,5000,1,15,8,128,6.6,90,3,android,50,13,1,2408,1080,Rp3.984.525
+samsung,Samsung Galaxy A15,15990,6.3,0,,8,,5000,1,,6,64,6.5,60,3,android,48,8,1,1600,720,Rp3.034.075
+samsung,Samsung Galaxy A21s (6GB RAM + 128GB),17499,7.5,0,exynos,8,2,5000,0,,6,128,6.5,60,4,android,48,13,1,1600,720,Rp3.320.406
+samsung,Samsung Galaxy A22,18499,7.6,0,helio,8,2,5000,1,15,6,128,6.4,60,4,android,48,13,1,1600,720,Rp3.510.154
+samsung,Samsung Galaxy A22 5G,17990,7.9,1,dimensity,8,2.2,5000,1,15,6,128,6.6,90,3,android,48,8,1,2408,1080,Rp3.413.572
+samsung,Samsung Galaxy A23,18499,7.9,0,snapdragon,8,2.4,5000,1,25,6,128,6.6,60,4,android,50,8,1,2408,1080,Rp3.510.154
+samsung,Samsung Galaxy A23 (8GB RAM + 128GB),19990,8.2,0,snapdragon,8,2.4,5000,1,25,8,128,6.6,60,4,android,50,8,1,2408,1080,Rp3.793.069
+samsung,Samsung Galaxy A23 5G,22999,7.9,1,snapdragon,8,2.2,5000,1,25,6,128,6.6,120,4,android,50,8,1,2408,1080,Rp4.364.021
+samsung,Samsung Galaxy A23 5G (8GB RAM + 128GB),24999,8.1,1,snapdragon,8,2.2,5000,1,25,8,128,6.6,120,4,android,50,8,1,2408,1080,Rp4.743.518
+samsung,Samsung Galaxy A24,17999,7.7,0,exynos,8,1.8,4000,1,15,6,64,6.4,60,3,android,48,16,1,2408,1080,Rp3.415.280
+samsung,Samsung Galaxy A32,16499,8,0,helio,8,2,5000,1,15,6,128,6.4,90,4,android,64,20,1,2400,1080,Rp3.130.657
+samsung,Samsung Galaxy A32 (8GB RAM + 128GB),16499,8.2,0,helio,8,2,5000,1,15,8,128,6.4,90,4,android,64,20,1,2400,1080,Rp3.130.657
+samsung,Samsung Galaxy A32 5G,24499,7.9,1,dimensity,8,2,5000,1,15,6,128,6.5,90,4,android,48,13,1,1600,720,Rp4.648.644
+samsung,Samsung Galaxy A33 5G,25999,8.2,1,exynos,8,2.4,5000,1,25,6,128,6.4,90,4,android,48,13,1,2400,1080,Rp4.933.266
+samsung,Samsung Galaxy A33 5G (8GB RAM + 128GB),27499,8.5,1,exynos,8,2.4,5000,1,25,8,128,6.4,90,4,android,48,13,1,2400,1080,Rp5.217.889
+samsung,Samsung Galaxy A34 5G,24999,7.5,1,exynos,8,,5000,1,33,6,128,6.5,90,4,android,48,13,1,2400,1080,Rp4.743.518
+samsung,Samsung Galaxy A40,17990,6.9,0,exynos,8,2.2,3100,1,15,4,64,5.9,60,2,android,16,25,1,2340,1080,Rp3.413.572
+samsung,Samsung Galaxy A50s,15990,8,0,exynos,8,2.3,4000,1,15,4,128,6.4,60,3,android,48,32,1,2340,1080,Rp3.034.075
+samsung,Samsung Galaxy A52,24990,8.3,0,snapdragon,8,2.3,4500,1,25,6,128,6.5,90,4,android,64,32,1,2400,1080,Rp4.741.810
+samsung,Samsung Galaxy A52 (8GB RAM + 128GB),22494,8.6,0,snapdragon,8,2.3,4500,1,25,8,128,6.5,90,4,android,64,32,1,2400,1080,Rp4.268.198
+samsung,Samsung Galaxy A53 (8GB RAM + 256GB),36499,8.9,1,exynos,8,2.4,5000,1,25,8,256,6.5,120,4,android,64,32,1,2400,1080,Rp6.925.623
+samsung,Samsung Galaxy A53 5G,31999,8.7,1,exynos,8,2.4,5000,1,25,6,128,6.5,120,4,android,64,32,1,2400,1080,Rp6.071.756
+samsung,Samsung Galaxy A53 5G (8GB RAM + 128GB),33499,8.9,1,exynos,8,2.4,5000,1,25,8,128,6.5,120,4,android,64,32,1,2400,1080,Rp6.356.378
+samsung,Samsung Galaxy A54 5G,34999,7.6,1,exynos,8,,5000,1,25,6,128,6.4,120,3,android,50,32,1,2400,1080,Rp6.641.001
+samsung,Samsung Galaxy A7 (2018),21490,7,0,exynos,8,2.2,3300,0,,4,64,6,60,3,android,24,24,1,1080,2220,Rp4.077.691
+samsung,Samsung Galaxy A71,22494,8.6,0,snapdragon,8,2.2,4500,1,25,8,128,6.7,60,4,android,64,32,1,2400,1080,Rp4.268.198
+samsung,Samsung Galaxy A73 5G,41999,,1,snapdragon,8,2.4,5000,1,25,8,128,6.7,120,4,android,108,32,1,2400,1080,Rp7.969.239
+samsung,Samsung Galaxy A73 5G (8GB RAM + 256GB),41990,,1,snapdragon,8,2.4,5000,1,25,8,256,6.7,120,4,android,108,32,1,2400,1080,Rp7.967.531
+samsung,Samsung Galaxy A74 5G,42999,,1,snapdragon,8,2.36,5000,1,33,8,128,6.7,120,4,android,108,32,1,2412,1080,Rp8.158.987
+samsung,Samsung Galaxy A75 5G,44999,8.3,1,snapdragon,8,,5000,1,67,8,128,6.7,120,4,android,108,32,1,2412,1080,Rp8.538.484
+samsung,Samsung Galaxy A82 5G,39990,8.6,1,snapdragon,8,2.96,4500,1,25,6,128,6.71,120,3,android,64,10,1,3200,1440,Rp7.588.035
+samsung,Samsung Galaxy A83 5G,39990,8.6,1,snapdragon,8,3.2,4500,1,25,6,128,6.71,120,3,android,64,10,1,3200,1440,Rp7.588.035
+samsung,Samsung Galaxy A9 Pro (2019),39990,7.8,0,snapdragon,8,2.2,3400,1,,6,128,6.4,60,3,android,24,24,1,2340,1080,Rp7.588.035
+samsung,Samsung Galaxy A92 5G,47990,8,1,dimensity,8,3,5000,1,,8,128,6.7,60,3,android,48,16,0,2400,1080,Rp9.106.021
+samsung,Samsung Galaxy F04,8499,6.8,0,helio,8,2.3,5000,1,15,4,64,6.5,60,2,android,13,5,1,1600,720,Rp1.612.671
+samsung,Samsung Galaxy F12,10499,7.3,0,exynos,8,2,6000,1,15,4,64,6.5,90,4,android,48,8,1,1600,720,Rp1.992.167
+samsung,Samsung Galaxy F13,10999,7.4,0,exynos,8,2,6000,1,15,4,64,6.6,60,3,android,50,8,1,1080,2408,Rp2.087.042
+samsung,Samsung Galaxy F13 (4GB RAM + 128GB),11999,7.5,0,exynos,8,2,6000,1,15,4,128,6.6,60,3,android,50,8,1,1080,2408,Rp2.276.790
+samsung,Samsung Galaxy F14,14990,6.7,0,,8,,5000,1,25,4,64,6.62,60,3,android,50,16,1,1080,2408,Rp2.844.327
+samsung,Samsung Galaxy F22,11499,7.3,0,helio,8,2,6000,0,,4,64,6.4,90,4,android,48,13,1,1600,720,Rp2.181.916
+samsung,Samsung Galaxy F22 (6GB RAM + 128GB),13499,7.6,0,helio,8,2,6000,0,,6,128,6.4,90,4,android,48,13,1,1600,720,Rp2.561.412
+samsung,Samsung Galaxy F23 5G,15999,7.8,1,snapdragon,8,2.2,5000,1,25,4,128,6.6,120,3,android,50,8,1,2408,1080,Rp3.035.783
+samsung,Samsung Galaxy F23 5G (6GB RAM + 128GB),16999,8,1,snapdragon,8,2.2,5000,1,25,6,128,6.6,120,3,android,50,8,1,2408,1080,Rp3.225.531
+samsung,Samsung Galaxy F24 5G,14999,7.8,1,snapdragon,8,2.2,5000,1,25,4,128,6.6,120,3,android,50,8,1,2408,1080,Rp2.846.035
+samsung,Samsung Galaxy F41 (6GB RAM + 128GB),19999,8.2,0,exynos,8,2.3,6000,1,15,6,128,6.4,60,3,android,64,32,1,2340,1080,Rp3.794.776
+samsung,Samsung Galaxy F42 5G,15490,8,1,dimensity,8,2.2,5000,1,15,6,128,6.6,90,3,android,64,8,1,2408,1080,Rp2.939.201
+samsung,Samsung Galaxy F42 5G (8GB RAM + 128GB),22999,8.2,1,dimensity,8,2.2,5000,1,15,8,128,6.6,90,3,android,64,8,1,2408,1080,Rp4.364.021
+samsung,Samsung Galaxy F63,21999,8.4,1,dimensity,8,2,7000,1,33,6,128,6.7,60,4,android,64,32,1,2400,1080,Rp4.174.273
+samsung,Samsung Galaxy M04,8499,6.6,0,helio,8,2.3,5000,1,15,4,64,6.5,60,2,android,13,5,1,1600,720,Rp1.612.671
+samsung,Samsung Galaxy M04 (4GB RAM + 128GB),9499,6.8,0,helio,8,2.3,5000,1,15,4,128,6.5,60,2,android,13,5,1,1600,720,Rp1.802.419
+samsung,Samsung Galaxy M12,10999,7.2,0,exynos,8,2,6000,1,15,4,64,6.5,90,4,android,48,8,1,1600,720,Rp2.087.042
+samsung,Samsung Galaxy M13,12999,7.5,0,exynos,8,2,6000,1,15,6,128,6.6,60,3,android,50,8,1,2400,1080,Rp2.466.538
+samsung,Samsung Galaxy M13 (4GB RAM + 64GB),10630,7.1,0,exynos,8,2,6000,1,15,4,64,6.6,60,3,android,50,8,1,2400,1080,Rp2.017.024
+samsung,Samsung Galaxy M13 5G,13999,7.5,1,dimensity,8,2.2,5000,1,15,6,128,6.5,90,2,android,50,5,1,1600,720,Rp2.656.286
+samsung,Samsung Galaxy M13 5G (4GB RAM + 64GB),12944,7.1,1,dimensity,8,2.2,5000,1,15,4,64,6.5,90,2,android,50,5,1,1600,720,Rp2.456.102
+samsung,Samsung Galaxy M14,14999,6,0,exynos,8,,6000,0,,4,64,6.5,60,3,android,48,8,1,1600,720,Rp2.846.035
+samsung,Samsung Galaxy M21 2021,11725,7.6,0,exynos,8,2.3,6000,1,15,4,64,6.4,60,3,android,48,20,1,2340,1080,Rp2.224.799
+samsung,Samsung Galaxy M32,12364,7.6,0,helio,8,2,6000,1,15,4,64,6.4,90,4,android,64,20,1,2400,1080,Rp2.346.048
+samsung,Samsung Galaxy M32 (6GB RAM + 128GB),14490,8,0,helio,8,2,6000,1,15,6,128,6.4,90,4,android,64,20,1,2400,1080,Rp2.749.453
+samsung,Samsung Galaxy M32 Prime Edition,12120,7.5,0,helio,8,2,6000,1,15,4,64,6.4,90,4,android,64,20,1,2400,1080,Rp2.299.749
+samsung,Samsung Galaxy M32 Prime Edition (6GB RAM + 128GB),14859,7.9,0,helio,8,2,6000,1,15,6,128,6.4,90,4,android,64,20,1,2400,1080,Rp2.819.470
+samsung,Samsung Galaxy M33 5G,17478,8.1,1,exynos,8,2.4,6000,1,25,6,128,6.6,120,4,android,50,8,1,2400,1080,Rp3.316.421
+samsung,Samsung Galaxy M33 5G (8GB RAM + 128GB),19499,8.4,1,exynos,8,2.4,6000,1,25,8,128,6.6,120,4,android,50,8,1,2400,1080,Rp3.699.902
+samsung,Samsung Galaxy M34 5G,16999,8.4,1,exynos,8,2.4,6000,1,25,6,128,6.5,120,4,android,64,32,1,2400,1080,Rp3.225.531
+samsung,Samsung Galaxy M35,22999,7.4,0,,8,,6000,1,,8,128,6.5,60,3,android,64,32,1,2400,1080,Rp4.364.021
+samsung,Samsung Galaxy M51s 5G,24990,7.2,1,,8,,6000,1,,6,128,6.7,60,3,android,64,32,1,2400,1080,Rp4.741.810
+samsung,Samsung Galaxy M52s 5G,24990,7.4,1,,8,,5000,1,,8,128,6.5,60,3,android,64,32,1,2400,1080,Rp4.741.810
+samsung,Samsung Galaxy M53 5G,23790,8.5,1,dimensity,8,2.4,5000,1,25,6,128,6.7,120,4,android,108,32,1,2400,1080,Rp4.514.112
+samsung,Samsung Galaxy M53 5G (8GB RAM + 128GB),25289,8.7,1,dimensity,8,2.4,5000,1,25,8,128,6.7,120,4,android,108,32,1,2400,1080,Rp4.798.545
+samsung,Samsung Galaxy M54 5G,34999,8.5,1,snapdragon,8,2.84,6000,1,25,6,128,6.67,90,3,android,64,32,1,2412,1080,Rp6.641.001
+samsung,Samsung Galaxy M62,23999,8.3,0,exynos,8,2.73,7000,1,,6,128,6.71,60,4,android,64,32,1,2400,1080,Rp4.553.769
+samsung,Samsung Galaxy Note 10 Lite,39999,8.3,0,exynos,8,2.7,4500,1,25,6,128,6.7,60,3,android,12,32,1,2400,1080,Rp7.589.742
+samsung,Samsung Galaxy Note 10 Plus,58999,8.9,0,exynos,8,2.73,4300,1,45,12,256,6.8,60,4,android,12,10,1,3040,1440,Rp11.194.960
+samsung,Samsung Galaxy Note 10 Plus 5G,92999,8.9,1,exynos,8,2.7,4300,1,,12,256,6.8,60,4,android,12,10,1,3040,1440,Rp17.646.402
+samsung,Samsung Galaxy Note 20,86000,8.7,0,exynos,8,2.73,4300,1,25,8,256,6.7,60,3,android,64,10,0,2400,1080,Rp16.318.354
+samsung,Samsung Galaxy Note 30 Ultra 5G,104999,,1,snapdragon,8,3.2,4500,1,67,12,256,6.71,120,3,android,200,10,1,3214,1440,Rp19.923.382
+samsung,Samsung Galaxy S10 5G,78990,8.6,1,exynos,8,2.7,4500,1,25,8,256,6.7,60,3,android,16,10,1,3040,1440,Rp14.988.218
+samsung,Samsung Galaxy S10 Plus,42999,8.1,0,exynos,8,2.7,4100,1,15,8,128,6.4,60,3,android,16,10,1,3040,1440,Rp8.158.987
+samsung,Samsung Galaxy S20,41999,8.8,0,exynos,8,2.73,4000,1,25,8,128,6.2,120,3,android,64,10,1,3200,1440,Rp7.969.239
+samsung,Samsung Galaxy S20 5G,74999,8.9,1,exynos,8,2.73,4000,1,25,8,128,6.2,60,3,android,64,10,1,3200,1440,Rp14.230.933
+samsung,Samsung Galaxy S20 FE,35489,8.6,0,exynos,8,2.73,4500,1,25,8,128,6.5,120,3,android,12,32,1,2400,1080,Rp6.733.977
+samsung,Samsung Galaxy S20 FE 5G,31239,8.8,1,snapdragon,8,2.84,4500,1,,8,128,6.5,120,3,android,12,32,1,2400,1080,Rp5.927.547
+samsung,Samsung Galaxy S20 Plus,83000,8.8,0,exynos,8,2.73,4500,1,25,8,128,6.7,120,4,android,64,10,1,3200,1440,Rp15.749.109
+samsung,Samsung Galaxy S20 Plus 5G,85990,,1,exynos,8,2.73,4500,1,25,8,128,6.7,60,4,android,64,10,1,3200,1440,Rp16.316.456
+samsung,Samsung Galaxy S20 Ultra 5G,99999,,1,exynos,8,2.73,5000,1,45,12,128,6.9,60,4,android,108,40,1,3200,1440,Rp18.974.640
+samsung,Samsung Galaxy S21,48900,8.8,1,exynos,8,2.9,4000,1,25,8,128,6.2,120,3,android,64,10,0,2400,1080,Rp9.278.692
+samsung,Samsung Galaxy S21 FE 5G,39999,8.7,1,exynos,8,2.9,4500,1,25,8,128,6.4,120,3,android,12,32,0,2340,1080,Rp7.589.742
+samsung,Samsung Galaxy S21 FE 5G (8GB RAM + 256GB),43999,8.8,1,exynos,8,2.9,4500,1,25,8,256,6.4,120,3,android,12,32,0,2340,1080,Rp8.348.735
+samsung,Samsung Galaxy S21 Plus,59450,8.8,1,exynos,8,2.9,4800,1,25,8,128,6.7,120,3,android,64,10,0,2400,1080,Rp11.280.536
+samsung,Samsung Galaxy S21 Ultra,105999,,1,exynos,8,2.9,5000,1,25,12,256,6.8,120,4,android,108,40,0,3200,1440,Rp20.113.130
+samsung,Samsung Galaxy S21 Ultra 5G (12GB RAM + 128GB),101999,,1,exynos,8,2.9,5000,1,25,12,128,6.8,120,4,android,108,40,0,3200,1440,Rp19.354.137
+samsung,Samsung Galaxy S22 5G,49999,8.6,1,snapdragon,8,3,3700,1,25,8,128,6.1,120,3,android,50,10,0,2340,1080,Rp9.487.225
+samsung,Samsung Galaxy S22 5G (8GB RAM + 256GB),57999,8.7,1,snapdragon,8,3,3700,1,25,8,256,6.1,120,3,android,50,10,0,2340,1080,Rp11.005.212
+samsung,Samsung Galaxy S22 FE 5G,51999,7.9,1,exynos,8,,4200,1,33,8,128,6.4,120,3,android,12,32,0,2400,1080,Rp9.866.722
+samsung,Samsung Galaxy S22 Plus 5G,64449,8.7,1,snapdragon,8,3,4500,1,45,8,128,6.6,120,3,android,50,10,0,2340,1080,Rp12.229.088
+samsung,Samsung Galaxy S22 Plus 5G (8GB RAM + 256GB),88999,8.8,1,snapdragon,8,3,4500,1,45,8,256,6.6,120,3,android,50,10,0,2340,1080,Rp16.887.409
+samsung,Samsung Galaxy S22 Ultra 5G,91999,,1,snapdragon,8,3,5000,1,45,12,256,6.8,120,4,android,108,40,0,3080,1440,Rp17.456.654
+samsung,Samsung Galaxy S22 Ultra 5G (12GB RAM + 512GB),118999,,1,snapdragon,8,3,5000,1,45,12,512,6.8,120,4,android,108,40,0,3080,1440,Rp22.579.858
+samsung,Samsung Galaxy S22 Ultra 5G (8GB RAM + 128GB),99990,,1,snapdragon,8,3,5000,1,45,8,128,6.8,120,4,android,108,40,0,3080,1440,Rp18.972.933
+samsung,Samsung Galaxy S23,70990,8.8,1,snapdragon,8,3.2,3900,1,25,8,128,6.1,120,3,android,50,12,0,2340,1080,Rp13.470.232
+samsung,Samsung Galaxy S23 FE 5G,54999,7.7,1,,8,,4500,1,,8,128,6.5,60,4,android,64,32,0,2400,1080,Rp10.435.967
+samsung,Samsung Galaxy S23 Plus,84990,8.9,1,snapdragon,8,3.2,4700,1,45,8,256,6.6,120,3,android,50,12,0,2340,1080,Rp16.126.708
+samsung,Samsung Galaxy S23 Ultra 5G,114990,,1,snapdragon,8,3.2,5000,1,45,8,256,6.8,120,4,android,200,12,0,3088,1440,Rp21.819.157
+samsung,Samsung Galaxy S24 Ultra,119990,8.5,1,snapdragon,8,,5100,1,45,12,256,6.83,144,4,android,200,60,0,2860,1200,Rp22.767.899
+samsung,Samsung Galaxy S9 Plus (128GB),34999,7.8,0,exynos,8,2.8,3500,1,,6,128,6.2,60,2,android,12,8,1,2960,1440,Rp6.641.001
+samsung,Samsung Galaxy Z Flip 3,69999,8.4,1,snapdragon,8,2.84,3300,1,15,8,128,6.7,120,2,,12,10,0,2640,1080,Rp13.282.191
+samsung,Samsung Galaxy Z Flip 4 5G,89999,8.8,1,snapdragon,8,3.2,3700,1,25,8,128,6.7,120,2,,12,10,0,2640,1080,Rp17.077.157
+samsung,Samsung Galaxy Z Fold 3,110999,8.9,1,snapdragon,8,2.84,4400,1,25,12,256,7.6,120,3,android,12,10,0,2208,1768,Rp21.061.872
+samsung,Samsung Galaxy Z Fold 4,154998,,1,snapdragon,8,3.2,4400,1,25,12,256,7.6,120,3,android,50,10,0,2176,1812,Rp29.410.607
+samsung,Samsung Galaxy Z Fold 4 (12GB RAM + 1TB),163980,,1,snapdragon,8,3.2,4400,1,25,12,1024,7.6,120,3,android,50,10,0,2176,1812,Rp31.114.926
+sharp,Sharp Aquos R5G,59990,8.8,0,snapdragon,8,2.84,3730,1,,12,256,6.5,60,3,android,48,16,1,3168,1440,Rp11.383.001
+sony,Sony Xperia 1 II,69999,8.9,1,snapdragon,8,2.84,4000,1,21,8,256,6.5,60,4,android,12,8,1,3840,1644,Rp13.282.191
+sony,Sony Xperia 1 IV (12GB RAM + 512GB),92980,,1,snapdragon,8,3,5000,1,30,12,512,6.5,120,4,android,12,12,1,3840,1644,Rp17.642.797
+sony,Sony Xperia 10 II,27999,7.5,0,snapdragon,8,2,3600,1,18,4,128,6,90,3,android,12,8,1,2520,1080,Rp5.312.763
+sony,Sony Xperia 10 III Lite 5G,30990,7.8,1,snapdragon,8,2,4500,1,30,6,64,6,60,3,android,12,8,1,2520,1080,Rp5.880.300
+sony,Sony Xperia 5 II,69990,8.6,1,snapdragon,8,2.84,4000,1,21,8,128,6.1,120,3,android,12,8,1,2520,1080,Rp13.280.484
+sony,Sony Xperia 5 IV 5G,82199,8.9,1,snapdragon,8,3,5000,1,30,8,256,6.1,120,3,android,12,12,1,2520,1080,Rp15.597.121
+sony,Sony Xperia Ace IV,19990,8,0,snapdragon,8,2,5000,1,33,8,128,6.5,120,2,android,50,16,1,2400,1080,Rp3.793.069
+sony,Sony Xperia L5 5G,15990,7.3,0,helio,8,2.3,4000,1,,4,64,6.2,60,3,android,13,8,1,1680,720,Rp3.034.075
+sony,Sony Xperia Pro-I,134999,,1,snapdragon,8,2.84,4500,1,30,12,512,6.5,120,3,android,12,8,1,3840,1644,Rp25.615.831
+tcl,TCL Ion X,8990,6,0,helio,8,2,3000,1,10,3,32,6,60,1,android,13,5,1,1440,720,Rp1.705.837
+tecno,Tecno Camon 18,11499,7.5,0,helio,8,2,5000,1,18,4,128,6.8,90,3,android,48,16,0,2460,1080,Rp2.181.916
+tecno,Tecno Camon 19,14746,7.9,0,helio,8,2,5000,1,18,6,128,6.8,60,3,android,64,16,1,2460,1080,Rp2.798.028
+tecno,Tecno Camon 19 Neo,14999,7.7,0,helio,8,2,5000,1,18,6,128,6.8,90,3,android,48,32,0,2400,1080,Rp2.846.035
+tecno,Tecno Camon 19 Pro,17990,8.1,0,helio,8,02.05,5000,1,33,8,128,6.8,120,3,android,64,32,0,2460,1080,Rp3.413.572
+tecno,Tecno Camon 19 Pro 5G,21999,8.2,1,dimensity,8,2.4,5000,1,33,8,128,6.8,120,3,android,64,16,0,2460,1080,Rp4.174.273
+tecno,Tecno Camon 19 Pro Mondrian Edition,17999,8.4,0,helio,8,02.05,5000,1,33,8,128,6.8,120,3,android,64,32,1,2460,1080,Rp3.415.280
+tecno,Tecno Camon 20 Premier,20999,7.9,1,dimensity,8,2.2,5000,1,33,6,128,6.83,120,3,android,50,16,0,2460,1080,Rp3.984.525
+tecno,Tecno Phantom X,25999,8.4,0,helio,8,02.05,4700,1,33,8,256,6.7,90,3,android,50,48,0,2340,1080,Rp4.933.266
+tecno,Tecno Phantom X Pro,22999,8.4,0,helio,8,02.05,5000,1,44,8,256,6.7,120,4,android,50,48,0,2400,1080,Rp4.364.021
+tecno,Tecno Phantom X2,39999,8.5,1,dimensity,8,03.05,5160,1,45,8,256,6.8,120,3,android,64,32,0,2400,1080,Rp7.589.742
+tecno,Tecno Phantom X2 Pro,49999,8.9,1,dimensity,8,03.05,5160,1,45,12,256,6.8,120,3,android,50,32,0,2400,1080,Rp9.487.225
+tecno,Tecno Pop 5 Go,6999,,0,spreadtrum,4,1.3,4000,0,,1,16,6.1,60,2,android,5,5,1,1520,720,Rp1.328.048
+tecno,Tecno Pop 6 Pro,6299,,0,helio,4,2,5000,0,,2,32,6.56,60,2,android,8,5,1,1600,720,Rp1.195.225
+tecno,Tecno Pova 2,10999,7.4,0,helio,8,2,7000,1,18,4,64,6.95,60,4,android,48,8,1,2460,1080,Rp2.087.042
+tecno,Tecno Pova 3,9999,7.4,0,helio,8,2,7000,1,33,4,64,6.95,90,3,android,50,8,1,2460,1080,Rp1.897.293
+tecno,Tecno Pova 3 (6GB RAM + 128GB),13799,7.7,0,helio,8,2,7000,1,33,6,128,6.9,90,3,android,50,8,1,2460,1080,Rp2.618.337
+tecno,Tecno Pova 4,11999,7.3,0,helio,8,2.2,6000,1,18,8,128,6.82,90,2,android,50,8,1,1600,720,Rp2.276.790
+tecno,Tecno Pova 4 Pro,15999,7.4,0,helio,8,2.2,6000,1,45,8,256,6.66,90,2,android,50,8,1,1600,720,Rp3.035.783
+tecno,Tecno Pova 5G,15499,7.8,1,dimensity,8,2.4,6000,1,18,8,128,6.9,120,3,android,50,16,1,2460,1080,Rp2.940.909
+tecno,Tecno Pova Neo 2,13990,6.7,0,helio,8,2,7000,0,,6,128,6.82,90,2,android,16,8,1,1600,720,Rp2.654.579
+tecno,Tecno Pova Neo 5G,15499,7.1,0,dimensity,8,2.4,6000,1,18,4,128,6.8,120,2,android,50,8,1,2400,1080,Rp2.940.909
+tecno,Tecno Spark 8 (4GB RAM + 64GB),8999,6.4,0,helio,8,1.8,5000,0,,4,64,6.52,60,2,android,16,8,1,1600,720,Rp1.707.545
+tecno,Tecno Spark 8 Pro,8799,7.2,0,helio,8,2,5000,1,33,4,64,6.8,60,3,android,48,8,1,2460,1080,Rp1.669.595
+tecno,Tecno Spark 8C,7399,6.2,0,unisoc,8,2,5000,0,,3,64,6.6,90,2,android,13,8,1,1612,720,Rp1.403.948
+tecno,Tecno Spark 8C (4GB RAM + 64GB),8890,6.3,0,unisoc,8,2,5000,0,,4,64,6.6,90,2,android,13,8,1,1612,720,Rp1.686.862
+tecno,Tecno Spark 8T,7999,7,0,helio,8,2.3,5000,0,,4,64,6.6,60,2,android,50,8,1,1600,720,Rp1.517.797
+tecno,Tecno Spark 9,8999,6.9,0,helio,8,2.3,5000,0,,6,128,6.6,90,2,android,13,8,1,1600,720,Rp1.707.545
+tecno,Tecno Spark 9 (3GB RAM + 64GB),8390,6.3,0,helio,8,2.3,5000,0,,3,64,6.6,90,2,android,13,8,1,1600,720,Rp1.591.988
+tecno,Tecno Spark 9 (4GB RAM + 64GB),7999,6.5,0,helio,8,2.3,5000,0,,4,64,6.6,90,2,android,13,8,1,1600,720,Rp1.517.797
+tecno,Tecno Spark 9 Pro,9999,7.4,0,helio,8,2,5000,1,18,4,64,6.6,90,3,android,48,32,1,2460,1080,Rp1.897.293
+tecno,Tecno Spark 9T,8968,7.2,0,helio,8,2.3,5000,1,18,4,64,6.6,60,3,android,50,8,1,2408,1080,Rp1.701.663
+tecno,Tecno Spark Go 2022,6249,6.1,0,,8,2.2,5000,0,,2,32,6.51,60,2,android,13,8,1,1600,720,Rp1.185.737
+tecno,Tecno Spark Go 2023,6999,6.2,0,helio,4,2,5000,1,10,3,32,6.56,60,2,android,13,5,1,1600,720,Rp1.328.048
+tesla,Tesla Pi Phone,69999,8.3,1,,8,,5000,1,120,16,512,6.73,165,3,android,50,32,0,2448,1080,Rp13.282.191
+vertu,Vertu Signature Touch,650000,6.2,0,snapdragon,8,1.5,2275,0,,2,64,4.7,60,1,android,13,2,0,1920,1080,Rp123.336.395
+vivo,Vivo S1 Pro,29999,8.2,0,snapdragon,8,2,4500,1,18,8,128,6.38,60,4,android,48,32,1,2340,1080,Rp5.692.259
+vivo,Vivo S16,29990,8.5,1,snapdragon,8,3.2,4600,1,66,8,128,6.78,120,3,android,64,50,0,2400,1080,Rp5.690.552
+vivo,Vivo S16 Pro,35499,8.6,1,dimensity,8,3.1,4600,1,66,8,256,6.78,120,3,android,50,50,0,2400,1080,Rp6.735.875
+vivo,Vivo S17 Pro,49990,7.7,1,dimensity,8,,5000,1,120,12,256,6.67,120,3,android,50,32,0,2400,1080,Rp9.485.518
+vivo,Vivo T1 44W,14499,7.7,0,snapdragon,8,2.4,5000,1,44,4,128,6.44,60,3,android,50,16,1,2408,1080,Rp2.751.161
+vivo,Vivo T1 44W (6GB RAM + 128GB),15999,7.9,0,snapdragon,8,2.4,5000,1,44,6,128,6.44,60,3,android,50,16,1,2408,1080,Rp3.035.783
+vivo,Vivo T1 44W (8GB RAM + 128GB),17999,8.2,0,snapdragon,8,2.4,5000,1,44,8,128,6.44,60,3,android,50,16,1,2408,1080,Rp3.415.280
+vivo,Vivo T1 5G,15990,7.8,1,snapdragon,8,2.2,5000,1,18,4,128,6.58,120,3,android,50,16,1,2408,1080,Rp3.034.075
+vivo,Vivo T1 5G (6GB RAM + 128GB),16990,8,1,snapdragon,8,2.2,5000,1,18,6,128,6.58,120,3,android,50,16,1,2408,1080,Rp3.223.824
+vivo,Vivo T1 5G (8GB RAM + 128GB),19990,8.3,1,snapdragon,8,2.2,5000,1,18,8,128,6.58,120,3,android,50,16,1,2408,1080,Rp3.793.069
+vivo,Vivo T1 Pro,23999,8.1,1,snapdragon,8,2.4,4700,1,66,6,128,6.44,90,3,android,64,16,1,2404,1080,Rp4.553.769
+vivo,Vivo T1 Pro 5G (8GB RAM + 128GB),24999,8.4,1,snapdragon,8,2.4,4700,1,66,8,128,6.44,90,3,android,64,16,1,2404,1080,Rp4.743.518
+vivo,Vivo T1x (4GB RAM + 128GB),12999,7.5,0,snapdragon,8,2.4,5000,1,18,4,128,6.58,90,2,android,50,8,1,2408,1080,Rp2.466.538
+vivo,Vivo T1x (6GB RAM + 128GB),14999,7.7,0,snapdragon,8,2.4,5000,1,18,6,128,6.58,90,2,android,50,8,1,2408,1080,Rp2.846.035
+vivo,Vivo T1x 4G,11999,7.4,0,snapdragon,8,2.4,5000,1,18,4,64,6.58,90,2,android,50,8,1,2408,1080,Rp2.276.790
+vivo,Vivo T2 5G,24990,8.5,1,snapdragon,8,3.2,4700,1,80,8,128,6.62,120,3,android,64,16,1,2400,1080,Rp4.741.810
+vivo,Vivo T2 Pro 5G,29990,7.6,1,snapdragon,8,,4500,1,67,8,128,6.44,90,3,android,50,16,1,2408,1080,Rp5.690.552
+vivo,Vivo T2x 5G,18990,8,1,dimensity,8,3,6000,1,44,8,128,6.58,120,2,android,50,16,0,2408,1080,Rp3.603.320
+vivo,Vivo T3 Pro,31990,8.6,1,snapdragon,8,2.7,4700,1,80,8,256,6.67,120,3,android,64,32,1,2408,1080,Rp6.070.048
+vivo,Vivo U3,9990,7.2,0,snapdragon,8,2,5000,1,18,4,64,6.53,60,3,android,16,16,1,2340,1080,Rp1.895.586
+vivo,Vivo U3 (6GB RAM + 64GB),11990,7.4,0,snapdragon,8,2,5000,1,18,6,64,6.53,60,3,android,16,16,1,2340,1080,Rp2.275.082
+vivo,Vivo U3x,8990,7.1,1,snapdragon,8,2,5000,1,18,6,64,6.58,90,2,android,13,8,0,2408,1080,Rp1.705.837
+vivo,Vivo V11i,20990,7,0,helio,8,2,3315,0,,4,128,6.3,60,2,android,16,25,1,2280,1080,Rp3.982.817
+vivo,Vivo V15 Pro (8GB RAM +128GB),25000,7.8,0,snapdragon,8,2,3700,1,,8,128,6.39,60,3,android,48,32,1,2316,1080,Rp4.743.708
+vivo,Vivo V19 (8GB RAM + 256GB),27990,8.4,0,snapdragon,8,2.3,4500,1,33,8,256,6.44,60,4,android,48,32,1,2400,1080,Rp5.311.055
+vivo,Vivo V20,23269,8.5,0,snapdragon,8,2.3,4000,1,33,8,128,6.44,60,3,android,64,44,1,2400,1080,Rp4.415.253
+vivo,Vivo V20 Pro,27000,8.4,1,snapdragon,8,2.4,4000,1,33,8,128,6.44,60,3,android,64,44,0,2400,1080,Rp5.123.204
+vivo,Vivo V20 SE,19000,8.2,0,snapdragon,8,2,4100,1,33,8,128,6.44,60,3,android,48,32,1,2400,1080,Rp3.605.218
+vivo,Vivo V21,24999,8.3,0,dimensity,8,2.4,4000,1,33,8,128,6.44,90,3,android,64,44,1,2400,1080,Rp4.743.518
+vivo,Vivo V21 5G,23994,8.5,1,dimensity,8,2.4,4000,1,33,8,128,6.44,90,3,android,64,44,1,2400,1080,Rp4.552.821
+vivo,Vivo V21 Pro,32999,8.5,1,snapdragon,8,2.4,4300,1,33,8,128,6.44,60,4,android,64,44,0,2400,1080,Rp6.261.504
+vivo,Vivo V21s,29999,8.6,1,dimensity,8,2.4,4000,1,33,8,128,6.44,90,3,android,64,44,1,2400,1080,Rp5.692.259
+vivo,Vivo V23 5G,24994,8.3,1,dimensity,8,2.5,4200,1,44,8,128,6.44,90,3,android,64,50,0,2400,1080,Rp4.742.569
+vivo,Vivo V23 5G (12GB RAM + 256GB),27994,8.6,1,dimensity,8,2.5,4200,1,44,12,256,6.44,90,3,android,64,50,1,2400,1080,Rp5.311.814
+vivo,Vivo V23 Pro 5G,31994,8.5,1,dimensity,8,3,4300,1,44,8,128,6.56,90,3,android,108,50,0,2376,1080,Rp6.070.807
+vivo,Vivo V23 Pro 5G (12GB RAM + 256GB),36994,8.7,1,dimensity,8,3,4300,1,44,12,256,6.56,90,3,android,108,50,0,2376,1080,Rp7.019.549
+vivo,Vivo V23e,26990,8.2,0,helio,8,02.05,4050,1,44,8,128,6.44,60,3,android,64,50,0,2400,1080,Rp5.121.307
+vivo,Vivo V23e 5G,21994,8.4,1,dimensity,8,2.4,4050,1,44,8,128,6.44,60,3,android,50,44,1,2400,1080,Rp4.173.324
+vivo,Vivo V25 (12GB RAM + 256GB),31999,8.5,1,dimensity,8,2,4500,1,44,12,256,6.44,90,3,android,64,50,1,2408,1080,Rp6.071.756
+vivo,Vivo V25 5G,27999,8.3,1,dimensity,8,2,4500,1,44,8,128,6.44,90,3,android,64,50,1,2408,1080,Rp5.312.763
+vivo,Vivo V25 Pro (12GB RAM + 256GB),39999,8.6,1,dimensity,8,3,4830,1,66,12,256,6.56,120,3,android,64,32,0,2376,1080,Rp7.589.742
+vivo,Vivo V25 Pro 5G,35999,8.5,1,dimensity,8,3,4830,1,66,8,128,6.56,120,3,android,64,32,0,2376,1080,Rp6.830.749
+vivo,Vivo V25e,19990,8.4,0,helio,8,2.2,4500,1,44,8,256,6.44,90,3,android,64,32,1,2400,1080,Rp3.793.069
+vivo,Vivo V26 Pro,42990,8.7,1,dimensity,8,3.2,4800,1,100,12,256,6.7,120,3,android,64,32,0,2400,1080,Rp8.157.279
+vivo,Vivo V27,27990,8.3,1,dimensity,8,2.2,4700,1,67,8,256,6.56,120,3,android,64,50,1,2400,1080,Rp5.311.055
+vivo,Vivo V27 Pro,43999,8.7,1,dimensity,8,3.2,5000,1,120,12,256,6.73,144,3,android,108,32,0,2400,1080,Rp8.348.735
+vivo,Vivo V28,28990,8.4,1,snapdragon,8,2.2,5000,1,80,8,256,6.7,120,3,android,108,32,1,2400,1080,Rp5.500.803
+vivo,Vivo V29,32990,8.4,1,snapdragon,8,2.4,5000,1,80,8,256,6.67,120,3,android,64,32,1,2400,1080,Rp6.259.796
+vivo,Vivo X Fold 2,119990,,1,snapdragon,8,3.2,4800,1,66,12,256,08.03,120,3,android,50,32,0,2160,1916,Rp22.767.899
+vivo,Vivo X Fold 5G,106990,,1,snapdragon,8,3,4600,1,66,12,256,08.03,120,4,android,50,16,0,2160,1916,Rp20.301.171
+vivo,Vivo X Fold 5G (12GB RAM + 512GB),118990,,1,snapdragon,8,3,4600,1,66,12,512,08.03,120,4,android,50,16,0,2160,1916,Rp22.578.150
+vivo,Vivo X Fold Plus,113990,,1,snapdragon,8,3.2,4730,1,80,12,256,08.03,120,4,android,50,16,0,2160,1916,Rp21.629.409
+vivo,Vivo X Note 5G (12GB RAM + 512GB),82990,,1,snapdragon,8,3,5000,1,80,12,512,7,120,4,android,50,16,0,3080,1440,Rp15.747.211
+vivo,Vivo X80 5G,54999,8.6,1,dimensity,8,03.05,4500,1,80,8,128,6.78,120,3,android,50,32,0,2400,1080,Rp10.435.967
+vivo,Vivo X80 5G (12GB RAM + 256GB),59999,8.8,1,dimensity,8,03.05,4500,1,80,12,256,6.78,120,3,android,50,32,0,2400,1080,Rp11.384.708
+vivo,Vivo X80 Pro 5G,79999,,1,snapdragon,8,3,4700,1,80,12,256,6.78,120,4,android,50,32,0,3200,1440,Rp15.179.674
+vivo,Vivo X80 Pro Plus 5G,82990,,1,snapdragon,8,3.2,4500,1,120,12,256,6.78,120,4,android,50,32,0,3200,1440,Rp15.747.211
+vivo,Vivo X90 5G,41990,8.8,1,dimensity,8,03.05,4810,1,120,8,128,6.78,120,3,android,50,32,0,2800,1260,Rp7.967.531
+vivo,Vivo X90 Pro 5G,56999,,1,dimensity,8,03.05,4870,1,120,8,256,6.78,120,3,android,50.3,32,0,2800,1260,Rp10.815.463
+vivo,Vivo X90 Pro Plus 5G,73999,,1,snapdragon,8,3.2,4700,1,80,12,256,6.78,120,4,android,50.3,32,0,3200,1440,Rp14.041.184
+vivo,Vivo Y01,7999,6.1,0,helio,8,2.3,5000,0,,2,32,6.51,60,1,android,8,5,1,1600,720,Rp1.517.797
+vivo,Vivo Y01A,7790,6,0,helio,8,2.3,5000,1,10,2,32,6.51,60,1,android,8,5,1,1600,720,Rp1.478.139
+vivo,Vivo Y02,8999,,0,helio,8,,5000,1,10,3,32,6.51,60,1,android,8,5,1,1600,720,Rp1.707.545
+vivo,Vivo Y02 (2GB RAM + 32GB),7999,,0,helio,8,,5000,1,10,2,32,6.51,60,1,android,8,5,1,1600,720,Rp1.517.797
+vivo,Vivo Y02s,8990,6.1,0,helio,8,2.3,5000,1,10,3,32,6.51,60,1,android,8,5,1,1600,720,Rp1.705.837
+vivo,Vivo Y10,12490,6.3,0,helio,8,2.3,5000,0,,4,128,6.51,60,2,android,13,8,0,1600,720,Rp2.369.956
+vivo,Vivo Y100,29990,8.2,1,dimensity,8,2.4,5000,1,66,8,128,6,120,3,android,50,50,0,2400,1080,Rp5.690.552
+vivo,Vivo Y11 (2019),9490,6.4,0,snapdragon,8,2,5000,0,,3,32,6.35,60,2,android,13,8,1,1544,720,Rp1.800.711
+vivo,Vivo Y12 (3GB RAM + 64GB),11000,6.8,0,helio,8,2,5000,0,,3,64,6.35,60,3,android,13,8,1,1544,720,Rp2.087.231
+vivo,Vivo Y12a,9999,6.5,0,snapdragon,8,2,5000,0,,3,32,6.51,60,2,android,13,8,1,1600,720,Rp1.897.293
+vivo,Vivo Y12G (3GB RAM + 64GB),11990,6.8,0,snapdragon,8,2,5000,0,,3,64,6.51,60,3,android,13,8,1,1600,720,Rp2.275.082
+vivo,Vivo Y15,12500,7.1,0,helio,8,2,5000,0,,4,64,6.35,60,3,android,13,16,1,1544,720,Rp2.371.854
+vivo,Vivo Y15C,8499,6.6,0,helio,8,2.3,5000,0,,3,32,6.51,60,2,android,13,8,1,1600,720,Rp1.612.671
+vivo,Vivo Y15C (3GB RAM + 64GB),10490,6.7,0,helio,8,2.3,5000,0,,3,64,6.51,60,2,android,13,8,1,1600,720,Rp1.990.460
+vivo,Vivo Y15s,8499,6.6,0,helio,8,2.3,5000,0,,3,32,6.51,60,2,android,13,8,1,1600,720,Rp1.612.671
+vivo,Vivo Y16,9999,6.5,0,helio,8,2.3,5000,1,10,3,32,6.51,60,2,android,13,5,1,1600,720,Rp1.897.293
+vivo,Vivo Y16 (3GB RAM + 64GB),10499,6.6,0,helio,8,2.3,5000,1,10,3,64,6.51,60,2,android,13,5,1,1600,720,Rp1.992.167
+vivo,Vivo Y16 (4GB RAM + 64GB),12489,6.8,0,helio,8,2.3,5000,1,10,4,64,6.51,60,2,android,13,5,1,1600,720,Rp2.369.767
+vivo,Vivo Y19,20000,7.3,0,helio,8,2,5000,1,18,4,128,6.53,60,3,android,16,16,1,2340,1080,Rp3.794.966
+vivo,Vivo Y20G,13990,6.9,0,helio,8,2,5000,1,18,4,64,6.51,60,3,android,13,8,1,1600,720,Rp2.654.579
+vivo,Vivo Y21 (2020),9990,6.5,0,snapdragon,8,1.8,5000,0,,4,64,6.5,60,2,android,13,13,1,1544,720,Rp1.895.586
+vivo,Vivo Y21 2021,13489,6.9,0,helio,8,2.3,5000,1,18,4,64,6.51,60,2,android,13,8,1,1600,720,Rp2.559.515
+vivo,Vivo Y21e,12499,6.9,0,snapdragon,8,2.4,5000,1,18,3,64,6.51,60,2,android,13,8,1,1600,720,Rp2.371.664
+vivo,Vivo Y21s,14990,7.4,0,helio,8,2,5000,1,18,4,128,6.51,60,3,android,50,8,1,1600,720,Rp2.844.327
+vivo,Vivo Y21T,15499,7.4,0,snapdragon,8,2.4,5000,1,18,4,128,6.51,90,3,android,50,8,1,720,1600,Rp2.940.909
+vivo,Vivo Y22,14499,7.2,0,helio,8,2,5000,1,18,4,64,6.55,60,2,android,50,8,1,1612,720,Rp2.751.161
+vivo,Vivo Y22 (6GB RAM + 128GB),16499,7.5,0,helio,8,2,5000,1,18,6,128,6.55,60,2,android,50,8,1,1612,720,Rp3.130.657
+vivo,Vivo Y22s,14990,7.7,0,snapdragon,8,2.4,5000,1,18,8,128,6.55,90,2,android,50,8,1,720,1612,Rp2.844.327
+vivo,Vivo Y25,7499,,0,helio,4,1.3,1900,0,,1,16,4.5,60,1,android,5,2,1,854,480,Rp1.422.923
+vivo,Vivo Y3 (4GB RAM + 128GB),12990,7.1,0,helio,8,2.3,5000,1,,4,128,6.35,60,3,android,13,16,1,1544,720,Rp2.464.830
+vivo,Vivo Y33s,16685,8,0,helio,8,2,5000,1,18,8,128,6.58,60,3,android,50,16,1,2408,1080,Rp3.165.950
+vivo,Vivo Y33T,15990,8.1,0,snapdragon,8,2.4,5000,1,18,8,128,6.58,90,3,android,50,16,1,2408,1080,Rp3.034.075
+vivo,Vivo Y35,18499,8,0,snapdragon,8,2.4,5000,1,44,8,128,6.58,90,3,android,50,16,1,2408,1080,Rp3.510.154
+vivo,Vivo Y35 5G,13999,7,1,dimensity,8,2.2,5000,1,15,4,128,6.51,60,2,android,13,5,1,1600,720,Rp2.656.286
+vivo,Vivo Y53s,15490,7.9,0,helio,8,2,5000,1,19,8,128,6.58,60,3,android,64,16,1,2408,1080,Rp2.939.201
+vivo,Vivo Y53t,11999,6.7,1,dimensity,8,2,6000,1,15,4,128,6.51,60,2,android,13,5,0,1600,720,Rp2.276.790
+vivo,Vivo Y55 4G,22990,8.3,0,snapdragon,8,2.4,5000,1,44,8,128,6.44,120,3,android,50,16,1,2400,1080,Rp4.362.313
+vivo,Vivo Y55 5G,20990,7.7,1,dimensity,8,2.2,5000,1,18,4,128,6.58,60,3,android,50,8,1,2408,1080,Rp3.982.817
+vivo,Vivo Y55S,13490,,0,snapdragon,4,1.2,2730,0,,3,16,5.2,60,1,android,13,5,1,1280,720,Rp2.559.705
+vivo,Vivo Y55s 2023,21999,7.8,1,dimensity,8,2.2,5000,1,18,4,128,6.58,60,3,android,50,8,1,2408,1080,Rp4.174.273
+vivo,Vivo Y55s 5G,19990,7.9,1,dimensity,8,2.2,6000,1,18,8,128,6.58,60,2,android,50,8,0,2408,1080,Rp3.793.069
+vivo,Vivo Y71,25000,,0,snapdragon,4,1.4,3360,0,,3,16,6,60,1,android,13,5,1,1440,720,Rp4.743.708
+vivo,Vivo Y73 2021,19990,8,0,helio,8,02.05,4000,1,33,8,128,6.44,60,3,android,64,16,1,2400,1080,Rp3.793.069
+vivo,Vivo Y73T,16990,7.7,1,dimensity,8,2,6000,1,44,8,128,6.58,60,2,android,50,8,0,2408,1080,Rp3.223.824
+vivo,Vivo Y75 4G,19990,8.2,0,helio,8,02.05,4050,1,44,8,128,6.44,60,3,android,50,44,1,2400,1080,Rp3.793.069
+vivo,Vivo Y75 5G,21990,8.2,1,dimensity,8,2.2,5000,1,18,8,128,6.58,60,3,android,50,16,1,2408,1080,Rp4.172.565
+vivo,Vivo Y77 5G,17990,7.6,1,dimensity,8,2.2,4500,1,80,6,128,6.64,120,2,android,50,8,1,2388,1080,Rp3.413.572
+vivo,Vivo Y78 5G,24990,7.7,1,dimensity,8,3,4500,1,,8,128,6.58,90,3,android,50,16,0,2400,1080,Rp4.741.810
+vivo,Vivo Y91c,8199,,0,helio,8,2,4030,0,,2,32,6.22,60,1,android,13,5,1,1520,720,Rp1.555.746
+vivo,Vivo Y93,18000,6.2,0,helio,8,2,4030,0,,4,32,6.2,60,2,android,13,8,1,720,1520,Rp3.415.469
+vivo,Vivo Y95,15000,6.5,0,snapdragon,8,1.95,4030,0,,4,64,6.22,60,2,android,13,20,1,720,1520,Rp2.846.225
+xiaomi,Xiaomi 11i 5G (8GB RAM + 128GB),24990,8.3,1,dimensity,8,2.5,5160,1,67,8,128,6.67,120,3,android,108,16,1,1080,2400,Rp4.741.810
+xiaomi,Xiaomi 11i HyperCharge 5G,24820,8.3,1,dimensity,8,2.5,4500,1,120,6,128,6.67,120,3,android,108,16,1,1080,2400,Rp4.709.553
+xiaomi,Xiaomi 11i HyperCharge 5G (8GB RAM + 128GB),26999,8.6,1,dimensity,8,2.5,4500,1,120,8,128,6.67,120,3,android,108,16,1,1080,2400,Rp5.123.014
+xiaomi,Xiaomi 11T Pro 5G (12GB RAM + 256GB),38999,8.8,1,snapdragon,8,2.84,5000,1,120,12,256,6.67,120,3,android,108,16,0,2400,1080,Rp7.399.994
+xiaomi,Xiaomi 12 Lite 5G,29990,8.2,1,snapdragon,8,2.4,4300,1,67,6,128,6.55,120,3,android,108,32,0,2400,1080,Rp5.690.552
+xiaomi,Xiaomi 12 Pro 5G,50990,8.9,1,snapdragon,8,3,4600,1,120,8,256,6.73,120,3,android,50,32,0,3200,1440,Rp9.675.266
+xiaomi,Xiaomi 12 Pro 5G (12GB RAM + 256GB),51880,,1,snapdragon,8,3,4600,1,120,12,256,6.73,120,3,android,50,32,0,3200,1440,Rp9.844.142
+xiaomi,Xiaomi 12 Ultra 5G,75999,,1,snapdragon,8,3.2,4800,1,67,12,256,6.73,120,3,android,50,20,0,3200,1440,Rp14.420.681
+xiaomi,Xiaomi 12S Ultra,69990,,1,snapdragon,8,3.2,4860,1,67,8,256,6.73,120,3,android,50,32,0,3200,1440,Rp13.280.484
+xiaomi,Xiaomi 12T,48990,8.7,1,dimensity,8,2.85,5000,1,120,8,128,6.67,120,3,android,108,20,0,2712,1220,Rp9.295.769
+xiaomi,Xiaomi 12T Pro 5G,59990,8.9,1,snapdragon,8,3.2,5000,1,120,8,128,6.67,120,3,android,200,20,0,2712,1220,Rp11.383.001
+xiaomi,Xiaomi 13 5G,46990,8.9,1,snapdragon,8,3.2,4500,1,67,8,128,6.36,120,3,android,50,32,0,2400,1080,Rp8.916.273
+xiaomi,Xiaomi 13 Pro 5G,58990,,1,snapdragon,8,3.2,4820,1,120,8,128,6.73,120,3,android,50.3,32,0,3200,1440,Rp11.193.252
+xiaomi,Xiaomi 13 Ultra 5G,71999,,1,snapdragon,8,3.2,5000,1,120,12,256,6.6,120,4,android,108,32,0,3200,1440,Rp13.661.688
+xiaomi,Xiaomi 14,54999,8.9,1,snapdragon,8,3.2,5000,1,67,12,256,6.43,120,3,android,50,32,0,3200,1440,Rp10.435.967
+xiaomi,Xiaomi Civi 2,29999,8.5,1,snapdragon,8,2.4,4500,1,67,8,128,6.55,120,3,android,50,32,0,2400,1080,Rp5.692.259
+xiaomi,Xiaomi Civi 3,32990,8.6,1,dimensity,8,3.1,5000,1,80,8,256,6.7,120,3,android,64,32,0,2400,1080,Rp6.259.796
+xiaomi,Xiaomi Mi 10 5G (8GB RAM + 256GB),54999,8.8,1,snapdragon,8,2.84,4780,1,30,8,256,6.67,90,4,android,108,20,0,2340,1080,Rp10.435.967
+xiaomi,Xiaomi Mi 10T 5G,23500,8,1,snapdragon,8,2.84,5000,1,33,6,128,6.67,144,3,android,64,20,0,1080,2400,Rp4.459.085
+xiaomi,Xiaomi Mi 10T Pro 5G,29999,8.6,1,snapdragon,8,2.84,5000,1,33,8,128,6.67,144,3,android,108,20,0,2400,1080,Rp5.692.259
+xiaomi,Xiaomi Mi 11 Lite (8GB RAM + 128GB),18699,8.2,0,snapdragon,8,2.3,4250,1,33,8,128,6.55,90,3,android,64,16,1,2400,1080,Rp3.548.103
+xiaomi,Xiaomi Mi 11 Lite NE 5G,21890,8.3,1,snapdragon,8,2.4,4250,1,33,6,128,6.55,90,3,android,64,20,1,2400,1080,Rp4.153.590
+xiaomi,Xiaomi Mi 11 Lite NE 5G (8GB RAM + 128GB),22999,8.6,1,snapdragon,8,2.4,4250,1,33,8,128,6.55,90,3,android,64,20,1,2400,1080,Rp4.364.021
+xiaomi,Xiaomi Mi 11i 5G,23499,8.1,1,dimensity,8,2.5,5160,1,67,6,128,6.67,120,3,android,108,16,1,1080,2400,Rp4.458.895
+xiaomi,Xiaomi Mi 11T Pro 5G,34990,8.6,1,snapdragon,8,2.84,5000,1,120,8,128,6.67,120,3,android,108,16,0,2400,1080,Rp6.639.293
+xiaomi,Xiaomi Mi 11X,23890,8,1,snapdragon,8,3.2,4520,1,33,6,128,6.67,120,3,android,48,20,0,2400,1080,Rp4.533.087
+xiaomi,Xiaomi Mi 11X 5G (8GB RAM + 128GB),25990,8.3,1,snapdragon,8,3.2,4520,1,33,8,128,6.67,120,3,android,48,20,0,2400,1080,Rp4.931.558
+xiaomi,Xiaomi Mi 11X Pro,30990,8.5,1,snapdragon,8,2.84,4520,1,33,8,128,6.67,120,3,android,108,20,0,2400,1080,Rp5.880.300
+xiaomi,Xiaomi Mi 12 5G,42990,8.7,1,snapdragon,8,3,4500,1,67,8,128,6.28,120,3,android,50,32,0,2400,1080,Rp8.157.279
+xiaomi,Xiaomi Mi Mix Alpha,199990,,1,snapdragon,8,2.96,4050,1,40,12,512,7.92,60,3,android,108,,0,2250,2088,Rp37.947.763
+xiaomi,Xiaomi Mi Mix Fold,109990,,1,snapdragon,8,2.84,5020,1,67,12,256,08.01,90,3,android,108,20,0,2480,1860,Rp20.870.416
+xiaomi,Xiaomi Mix Fold 2 5G,106990,,1,snapdragon,8,3.2,4500,1,67,12,256,08.02,120,3,android,50,20,0,2160,1914,Rp20.301.171
+xiaomi,Xiaomi Poco F1,11999,7.7,0,snapdragon,8,2.8,4000,1,,6,64,6.18,60,2,android,12,20,1,2246,1080,Rp2.276.790
+xiaomi,Xiaomi Poco F1 (6GB RAM + 128GB),12999,7.8,0,snapdragon,8,2.8,4000,1,,6,128,6.18,60,2,android,12,20,1,2246,1080,Rp2.466.538
+xiaomi,Xiaomi Redmi 10,9589,7.1,0,snapdragon,8,2.4,6000,1,18,4,64,6.7,60,2,android,50,5,1,1600,720,Rp1.819.496
+xiaomi,Xiaomi Redmi 10 (6GB RAM + 128GB),11999,7.5,0,snapdragon,8,2.4,6000,1,18,6,128,6.7,60,2,android,50,5,1,1600,720,Rp2.276.790
+xiaomi,Xiaomi Redmi 10 Power,11999,7.7,0,snapdragon,8,2.4,6000,1,18,8,128,6.7,60,2,android,50,5,1,1650,720,Rp2.276.790
+xiaomi,Xiaomi Redmi 10 Prime,12390,7.4,0,helio,8,2,6000,1,18,4,64,6.5,90,4,android,50,8,1,2400,1080,Rp2.350.981
+xiaomi,Xiaomi Redmi 10 Prime (6GB RAM + 128GB),12999,7.7,0,helio,8,2,6000,1,18,6,128,6.5,90,4,android,50,8,1,2400,1080,Rp2.466.538
+xiaomi,Xiaomi Redmi 10 Prime Plus 5G,13990,6.9,1,dimensity,8,2.2,5000,1,18,4,128,6.58,90,2,android,50,5,0,2408,1080,Rp2.654.579
+xiaomi,Xiaomi Redmi 10A,7499,6.4,0,helio,8,2,5000,0,,3,32,6.53,60,1,android,13,5,1,1600,720,Rp1.422.923
+xiaomi,Xiaomi Redmi 10A (4GB RAM + 64GB),8388,6.6,0,helio,8,2,5000,0,,4,64,6.53,60,1,android,13,5,1,1600,720,Rp1.591.609
+xiaomi,Xiaomi Redmi 10A (6GB RAM + 128GB),10850,7,0,helio,8,2,5000,0,,6,128,6.53,60,1,android,13,5,1,1600,720,Rp2.058.769
+xiaomi,Xiaomi Redmi 10A Sport,9999,6.9,0,helio,8,2,5000,0,,6,128,6.53,60,1,android,13,5,1,1600,720,Rp1.897.293
+xiaomi,Xiaomi Redmi 10C,13990,7.1,0,snapdragon,8,2.4,6000,1,18,4,64,6.7,60,2,android,50,5,1,1600,720,Rp2.654.579
+xiaomi,Xiaomi Redmi 10C (4GB RAM + 128GB),14990,7.3,0,snapdragon,8,2.4,6000,1,18,4,128,6.7,60,2,android,50,5,1,1600,720,Rp2.844.327
+xiaomi,Xiaomi Redmi 11 Prime,11600,7.4,0,helio,8,2.2,5000,1,18,4,64,6.58,90,3,android,50,8,1,2400,1080,Rp2.201.080
+xiaomi,Xiaomi Redmi 11 Prime (6GB RAM + 128GB),13774,7.6,0,helio,8,2.2,5000,1,18,6,128,6.58,90,3,android,50,8,1,2400,1080,Rp2.613.593
+xiaomi,Xiaomi Redmi 11 Prime 5G,13466,7.4,1,dimensity,8,2.2,5000,1,18,4,64,6.58,90,2,android,50,5,1,2408,1080,Rp2.555.151
+xiaomi,Xiaomi Redmi 11 Prime 5G (6GB RAM + 128GB),15990,7.7,1,dimensity,8,2.2,5000,1,18,6,128,6.58,90,2,android,50,5,1,2408,1080,Rp3.034.075
+xiaomi,Xiaomi Redmi 13 Prime 5G,17990,7.9,1,snapdragon,8,2,5100,1,18,6,128,6.73,120,2,android,64,16,1,2408,1080,Rp3.413.572
+xiaomi,Xiaomi Redmi 20X,10990,7.7,1,dimensity,8,2.2,5000,1,18,4,128,6.43,90,4,android,48,13,1,2340,1080,Rp2.085.334
+xiaomi,Xiaomi Redmi 8 (4GB RAM + 64GB),11490,6.6,0,snapdragon,8,2,5000,1,18,4,64,6.22,60,2,android,12,8,1,1520,720,Rp2.180.208
+xiaomi,Xiaomi Redmi 9,8999,6.8,0,helio,8,2.3,5000,0,,4,64,6.53,60,2,android,13,5,1,1600,720,Rp1.707.545
+xiaomi,Xiaomi Redmi 9 Activ,7499,6.8,0,helio,8,2.3,5000,0,,4,64,6.53,60,2,android,13,5,1,1600,720,Rp1.422.923
+xiaomi,Xiaomi Redmi 9 Activ (6GB RAM + 128GB),10499,7.2,0,helio,8,2.3,5000,0,,6,128,6.53,60,2,android,13,5,1,1600,720,Rp1.992.167
+xiaomi,Xiaomi Redmi 9 Power,11499,7.4,0,snapdragon,8,2,6000,1,18,4,64,6.53,60,4,android,48,8,1,2340,1080,Rp2.181.916
+xiaomi,Xiaomi Redmi 9A,6999,6.1,0,helio,8,2,5000,0,,2,32,6.53,60,1,android,13,5,1,1600,720,Rp1.328.048
+xiaomi,Xiaomi Redmi 9A (6GB RAM + 128GB),10990,6.9,0,helio,8,2,5000,0,,6,128,6.53,60,1,android,13,5,1,1600,720,Rp2.085.334
+xiaomi,Xiaomi Redmi 9A Sport,6499,6.1,0,helio,8,2,5000,0,,2,32,6.53,60,1,android,13,5,1,1600,720,Rp1.233.174
+xiaomi,Xiaomi Redmi 9i (4GB RAM + 128GB),9299,6.7,0,helio,8,2,5000,1,10,4,128,6.53,60,1,android,13,5,1,1600,720,Rp1.764.469
+xiaomi,Xiaomi Redmi 9i Sport,7499,6.6,0,helio,8,2,5000,1,10,4,64,6.53,60,1,android,13,5,1,1600,720,Rp1.422.923
+xiaomi,Xiaomi Redmi A1,6171,,0,helio,4,2,5000,1,10,2,32,6.52,60,2,android,8,5,1,1600,720,Rp1.170.937
+xiaomi,Xiaomi Redmi A1 Plus,7289,6,0,helio,4,2,5000,1,10,2,32,6.52,60,2,android,8,5,1,1600,720,Rp1.383.075
+xiaomi,Xiaomi Redmi A1 Plus (3GB RAM + 32GB),8399,6.1,0,helio,4,2,5000,1,10,3,32,6.52,60,2,android,8,5,1,1600,720,Rp1.593.696
+xiaomi,Xiaomi Redmi K20 Pro Signature Edition,480000,8.8,0,snapdragon,8,2.8,4000,1,27,8,256,6.39,60,3,android,48,20,0,2340,1080,Rp91.079.184
+xiaomi,Xiaomi Redmi K50 5G,27990,8.3,1,dimensity,8,2.85,5500,1,67,8,128,6.67,120,3,android,48,20,0,3200,1440,Rp5.311.055
+xiaomi,Xiaomi Redmi K50 Ultra 5G,39999,8.5,1,snapdragon,8,3.2,5000,1,120,8,128,6.67,144,3,android,108,20,0,2712,1220,Rp7.589.742
+xiaomi,Xiaomi Redmi K50i (8GB RAM + 256GB),25999,8.5,1,dimensity,8,2.85,5080,1,67,8,256,6.6,144,3,android,64,16,0,2460,1080,Rp4.933.266
+xiaomi,Xiaomi Redmi K50i 5G,22999,8.2,1,dimensity,8,2.85,5080,1,67,6,128,6.6,144,3,android,64,16,0,2460,1080,Rp4.364.021
+xiaomi,Xiaomi Redmi K60,29990,8.4,1,snapdragon,8,3.2,5500,1,67,8,128,6.67,120,3,android,64,16,0,3200,1440,Rp5.690.552
+xiaomi,Xiaomi Redmi K60 Gaming Edition,54990,8.6,1,snapdragon,8,3.2,5000,1,67,8,128,6.73,120,3,android,50,20,0,3200,1440,Rp10.434.259
+xiaomi,Xiaomi Redmi K60 Pro,38999,8.5,1,snapdragon,8,3.2,5000,1,120,8,128,6.67,120,3,android,54,16,0,3200,1440,Rp7.399.994
+xiaomi,Xiaomi Redmi K60E,25999,8.3,1,dimensity,8,3.1,5500,1,67,8,128,6.67,120,3,android,48,20,0,3200,1440,Rp4.933.266
+xiaomi,Xiaomi Redmi K60i,28999,8.5,1,dimensity,8,3.1,5080,1,120,8,128,6.67,120,3,android,50,32,0,2460,1080,Rp5.502.511
+xiaomi,Xiaomi Redmi Note 10,13990,7.5,0,snapdragon,8,2.2,5000,1,33,4,64,6.43,60,4,android,48,13,1,2400,1080,Rp2.654.579
+xiaomi,Xiaomi Redmi Note 10 (6GB RAM + 128GB),16499,7.8,0,snapdragon,8,2.2,5000,1,33,6,128,6.43,60,4,android,48,13,1,2400,1080,Rp3.130.657
+xiaomi,Xiaomi Redmi Note 10 5G,12490,7.6,1,dimensity,8,2.2,5000,1,18,4,128,6.5,90,3,android,48,8,1,2400,1080,Rp2.369.956
+xiaomi,Xiaomi Redmi Note 10 Lite,9999,7.6,0,snapdragon,8,2.3,5020,1,18,4,64,6.67,60,4,android,48,16,1,2400,1080,Rp1.897.293
+xiaomi,Xiaomi Redmi Note 10 Lite (4GB RAM + 128GB),12499,7.7,0,snapdragon,8,2.3,5020,1,18,4,128,6.67,60,4,android,48,16,1,2400,1080,Rp2.371.664
+xiaomi,Xiaomi Redmi Note 10 Lite (6GB RAM + 128GB),11999,8,0,snapdragon,8,2.3,5020,1,18,6,128,6.67,60,4,android,48,16,1,2400,1080,Rp2.276.790
+xiaomi,Xiaomi Redmi Note 10 Pro (6GB RAM + 128GB),17999,8.1,0,snapdragon,8,2.3,5020,1,33,6,128,6.67,120,4,android,64,16,1,2400,1080,Rp3.415.280
+xiaomi,Xiaomi Redmi Note 10 Pro 5G,16999,8.3,1,dimensity,8,2.6,5000,1,67,6,128,6.6,120,3,android,64,16,1,2400,1080,Rp3.225.531
+xiaomi,Xiaomi Redmi Note 10 Pro Max,19999,8.1,0,snapdragon,8,2.3,5020,1,33,6,64,6.67,120,4,android,108,16,1,2400,1080,Rp3.794.776
+xiaomi,Xiaomi Redmi Note 10 Pro Max (6GB RAM + 128GB),19980,8.2,0,snapdragon,8,2.3,5020,1,33,6,128,6.67,120,4,android,108,16,1,2400,1080,Rp3.791.171
+xiaomi,Xiaomi Redmi Note 10S,10999,7.8,0,helio,8,02.05,5000,1,33,6,64,6.43,60,4,android,64,13,1,2400,1080,Rp2.087.042
+xiaomi,Xiaomi Redmi Note 10S (6GB RAM + 128GB),11999,7.9,0,helio,8,02.05,5000,1,33,6,128,6.43,60,4,android,64,13,1,2400,1080,Rp2.276.790
+xiaomi,Xiaomi Redmi Note 10S (8GB RAM + 128GB),13999,8.2,0,helio,8,02.05,5000,1,33,8,128,6.43,60,4,android,64,13,1,2400,1080,Rp2.656.286
+xiaomi,Xiaomi Redmi Note 10T 5G,12999,7.5,1,dimensity,8,2.2,5000,1,18,4,64,6.5,90,3,android,48,8,1,2400,1080,Rp2.466.538
+xiaomi,Xiaomi Redmi Note 10T 5G (6GB RAM +128GB),13999,7.9,1,dimensity,8,2.2,5000,1,18,6,128,6.5,90,3,android,48,8,1,2400,1080,Rp2.656.286
+xiaomi,Xiaomi Redmi Note 11,11936,7.6,0,snapdragon,8,2.4,5000,1,33,4,64,6.43,90,4,android,50,13,1,2400,1080,Rp2.264.836
+xiaomi,Xiaomi Redmi Note 11 (6GB RAM + 128GB),14290,8,0,snapdragon,8,2.4,5000,1,33,6,128,6.43,90,4,android,50,13,1,2400,1080,Rp2.711.503
+xiaomi,Xiaomi Redmi Note 11 (6GB RAM + 64GB),12188,7.9,0,snapdragon,8,2.4,5000,1,33,6,64,6.43,90,4,android,50,13,1,2400,1080,Rp2.312.652
+xiaomi,Xiaomi Redmi Note 11 5G,14990,7.7,1,dimensity,8,2.4,5000,1,33,4,128,6.6,90,2,android,50,16,1,2400,1080,Rp2.844.327
+xiaomi,Xiaomi Redmi Note 11 Pro 4G,17999,8.1,0,helio,8,02.05,5000,1,67,6,128,6.67,120,4,android,108,16,1,2400,1080,Rp3.415.280
+xiaomi,Xiaomi Redmi Note 11 Pro 5G,17990,8.1,1,snapdragon,8,2.2,5000,1,67,6,64,6.67,120,3,android,108,16,1,2400,1080,Rp3.413.572
+xiaomi,Xiaomi Redmi Note 11 Pro Max 5G,19999,8.3,1,snapdragon,8,2.4,5200,1,33,6,128,6.67,120,4,android,108,32,1,2400,1080,Rp3.794.776
+xiaomi,Xiaomi Redmi Note 11 Pro Plus 5G,19999,8.3,1,snapdragon,8,2.2,5000,1,67,6,128,6.67,120,3,android,108,16,1,2400,1080,Rp3.794.776
+xiaomi,Xiaomi Redmi Note 11 Pro Plus 5G (8GB RAM + 128GB),22700,8.6,1,snapdragon,8,2.2,5000,1,67,8,128,6.67,120,3,android,108,16,1,2400,1080,Rp4.307.286
+xiaomi,Xiaomi Redmi Note 11 Pro Plus 5G (8GB RAM + 256GB),22999,8.7,1,snapdragon,8,2.2,5000,1,67,8,256,6.67,120,3,android,108,16,1,2400,1080,Rp4.364.021
+xiaomi,Xiaomi Redmi Note 11E 5G,13990,6.9,1,dimensity,8,2.2,5000,1,18,4,128,6.58,90,2,android,50,5,0,2408,1080,Rp2.654.579
+xiaomi,Xiaomi Redmi Note 11R,12990,7.3,1,dimensity,8,2.2,5000,1,18,4,128,6.58,90,2,android,13,5,1,2400,1080,Rp2.464.830
+xiaomi,Xiaomi Redmi Note 11S,14590,8,0,helio,8,02.05,5000,1,33,6,64,6.43,90,4,android,108,16,1,2400,1080,Rp2.768.428
+xiaomi,Xiaomi Redmi Note 11S (6GB RAM + 128GB),15499,8.1,0,helio,8,02.05,5000,1,33,6,128,6.43,90,4,android,108,16,1,2400,1080,Rp2.940.909
+xiaomi,Xiaomi Redmi Note 11S (8GB RAM + 128GB),15824,8.4,0,helio,8,02.05,5000,1,33,8,128,6.43,90,4,android,108,16,1,2400,1080,Rp3.002.577
+xiaomi,Xiaomi Redmi Note 11SE,11999,8,0,helio,8,02.05,5000,1,33,6,64,6.43,60,4,android,64,13,1,2400,1080,Rp2.276.790
+xiaomi,Xiaomi Redmi Note 11T 5G,16999,7.9,1,dimensity,8,2.4,5000,1,33,6,64,6.6,90,2,android,50,16,1,2400,1080,Rp3.225.531
+xiaomi,Xiaomi Redmi Note 11T 5G (6GB RAM + 128GB),16999,8.1,1,dimensity,8,2.4,5000,1,33,6,128,6.6,90,2,android,50,16,1,2400,1080,Rp3.225.531
+xiaomi,Xiaomi Redmi Note 11T 5G (8GB RAM + 128GB),18499,8.3,1,dimensity,8,2.4,5000,1,33,8,128,6.6,90,2,android,50,16,1,2400,1080,Rp3.510.154
+xiaomi,Xiaomi Redmi Note 11T Pro 5G,19990,8.2,1,dimensity,8,2.85,5080,1,67,6,128,6.6,144,3,android,64,16,1,2460,1080,Rp3.793.069
+xiaomi,Xiaomi Redmi Note 12,17859,7.6,1,snapdragon,8,2,5000,1,33,4,128,6.67,120,3,android,48,13,1,2400,1080,Rp3.388.715
+xiaomi,Xiaomi Redmi Note 12 (6GB RAM + 128GB),19988,7.9,1,snapdragon,8,2,5000,1,33,6,128,6.67,120,3,android,48,13,1,2400,1080,Rp3.792.689
+xiaomi,Xiaomi Redmi Note 12 4G,13999,7.5,0,helio,8,2.2,5000,1,33,4,64,6.67,120,3,android,48,13,1,2400,1080,Rp2.656.286
+xiaomi,Xiaomi Redmi Note 12 Discovery Edition,26990,8.6,1,dimensity,8,2.6,4300,1,210,8,256,6.67,120,3,android,200,16,0,2400,1080,Rp5.121.307
+xiaomi,Xiaomi Redmi Note 12 Explorer,24999,8.9,1,dimensity,8,2.6,4300,1,120,8,256,6.67,120,3,android,200,16,1,2400,1080,Rp4.743.518
+xiaomi,Xiaomi Redmi Note 12 Pro (8GB RAM + 128GB),26999,8.2,1,dimensity,8,2.6,5000,1,67,8,128,6.67,120,3,android,50,16,0,2400,1080,Rp5.123.014
+xiaomi,Xiaomi Redmi Note 12 Pro (8GB RAM + 256GB),27994,8.2,1,dimensity,8,2.6,5000,1,67,8,256,6.67,120,3,android,50,16,0,2400,1080,Rp5.311.814
+xiaomi,Xiaomi Redmi Note 12 Pro 4G,14999,7.7,0,snapdragon,8,2.3,5000,1,67,6,128,6.67,120,3,android,50,16,0,2400,1080,Rp2.846.035
+xiaomi,Xiaomi Redmi Note 12 Pro 5G,24762,7.9,1,dimensity,8,2.6,5000,1,67,6,128,6.67,120,3,android,50,16,0,2400,1080,Rp4.698.547
+xiaomi,Xiaomi Redmi Note 12 Pro Max 5G,32999,8.3,1,snapdragon,8,2.36,5200,1,210,6,128,6.67,120,4,android,108,32,1,2460,1080,Rp6.261.504
+xiaomi,Xiaomi Redmi Note 12 Pro Plus,29999,8.6,1,dimensity,8,2.6,4980,1,120,8,256,6.67,120,3,android,200,16,0,2400,1080,Rp5.692.259
+xiaomi,Xiaomi Redmi Note 12 Pro Plus (12GB RAM + 256GB),32999,8.7,1,dimensity,8,2.6,4980,1,120,12,256,6.67,120,3,android,200,16,0,2400,1080,Rp6.261.504
+xiaomi,Xiaomi Redmi Note 12 Pro Plus (6GB RAM + 128GB),26999,8.4,1,dimensity,8,2.6,4980,1,120,6,128,6.67,120,3,android,200,16,0,2400,1080,Rp5.123.014
+xiaomi,Xiaomi Redmi Note 12 Turbo,19999,8.1,1,snapdragon,8,2.4,5000,1,67,8,128,6.67,120,3,android,50,16,0,2400,1080,Rp3.794.776
+xiaomi,Xiaomi Redmi Note 12T 5G,15999,7.8,1,dimensity,8,2,5000,1,33,6,64,6.52,90,3,android,64,16,1,2400,1080,Rp3.035.783
+xiaomi,Xiaomi Redmi Note 13 Pro 5G,17990,7.8,1,dimensity,8,2,5000,1,67,6,128,6.67,120,3,android,108,16,0,2460,1080,Rp3.413.572
+xiaomi,Xiaomi Redmi Note 13 Pro Max 5G,20499,8.3,1,snapdragon,8,2.36,5200,1,67,6,128,6.67,120,4,android,108,32,1,2460,1080,Rp3.889.650
+xiaomi,Xiaomi Redmi Note 4,10300,6.5,0,snapdragon,8,2,4100,0,,4,64,5.5,60,1,android,13,5,1,1920,1080,Rp1.954.407
+xiaomi,Xiaomi Redmi Note 8 2021,9990,7.5,0,helio,8,2,4000,1,18,4,64,6.3,60,4,android,48,13,1,2340,1080,Rp1.895.586
+xiaomi,Xiaomi Redmi Note 8 Pro,16999,7.8,0,helio,8,02.05,4500,1,18,6,64,6.53,60,4,android,64,20,1,2340,1080,Rp3.225.531
+xiaomi,Xiaomi Redmi Note 9,11989,7.5,0,helio,8,2,5020,1,22,4,64,6.53,60,4,android,48,13,1,2340,1080,Rp2.274.892
+xiaomi,Xiaomi Redmi Note 9 Pro,13999,7.5,0,snapdragon,8,2.3,5020,1,18,4,64,6.67,60,4,android,48,16,1,2400,1080,Rp2.656.286
+xiaomi,Xiaomi Redmi Note 9 Pro (4GB RAM + 128GB),14439,7.7,0,snapdragon,8,2.3,5020,1,18,4,128,6.67,60,4,android,48,16,1,2400,1080,Rp2.739.776
+xiaomi,Xiaomi Redmi Note 9 Pro Max,16490,8,0,snapdragon,8,2.3,5020,1,33,6,64,6.67,60,4,android,64,32,1,2400,1080,Rp3.128.949
+zte,ZTE Axon 30S,19999,8.2,1,snapdragon,8,3.2,4200,1,55,6,128,6.9,120,4,android,50,16,1,2460,1080,Rp3.794.776
+zte,ZTE Axon 40 Ultra 5G,61990,8.9,1,snapdragon,8,3,5000,1,65,8,128,6.8,120,3,android,64,16,0,2480,1116,Rp11.762.497

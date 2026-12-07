@@ -1,0 +1,1367 @@
+
+===== PAGE 1 =====
+
+ 
+ Diterima Redaksi: xx-xx-2022 | Selesai Revisi: xx-xx-2022 | Diterbitkan Online: xx-xx-2022 
+1 
+ 
+Vol. 2 No. 2 (2022) x – x 
+     ISSN Media Elektronik: 2807–8152 
+ 
+Model Perankingan Pemilihan Smartphone Menggunakan Metode Simple 
+Additive Weighting 
+Penulis1, Penulis2* (10pt) 
+1Sistem Informasi, Sains dan Teknologi, UIN Raden Fatah, Palembang, Indonesia 
+2Sistem Informasi, Sains dan Teknologi, UIN Raden Fatah, Palembang, Indonesia 
+3Sistem Informasi, Sains dan Teknologi, UIN Raden Fatah, Palembang, Indonesia 
+4Sistem Informasi, Sains dan Teknologi, UIN Raden Fatah, Palembang, Indonesia 
+ 
+ 
+Email: 1 asepnurarifin22@gmail.com, 2 rifkyoktri@gmail.com, 3 istiqomah.id27@gmail.com, 4 
+ 
+ 
+ 
+ABSTRACT 
+Smartphone selection in the entry-to-mid-range segment is a multi-criteria decision problem. This study develops 
+a transparent Simple Additive Weighting (SAW) ranking model using secondary data of 980 global smartphones. 
+After filtering for prices of Rp2,000,000–Rp3,500,000 and six dominant brands, 192 alternatives were evaluated 
+using six criteria: price as cost; RAM, internal storage, battery capacity, main-camera resolution, and number of 
+processor cores as benefits. The number of cores is used as a proxy because official processor benchmark scores 
+are unavailable. Weights were set as 0.25, 0.15, 0.15, 0.15, 0.10, and 0.20. Preference values ranged from 0.4368 
+to 0.8774. Infinix Note 12 Pro ranked first under SAW baseline (0.8774), followed by Xiaomi Redmi 10 Power 
+(0.8359); Xiaomi Redmi Note 11S and Realme 9 4G followed. Weight sensitivity was tested across seven scenarios 
+(S0–S6), and robustness against ROM capping at 128 GB, min–max normalization, Weighted Product, and 
+TOPSIS. Spearman correlations ranged from 0.855 to 0.946 with top-10 overlap of 6–10. The output is a 
+transparent ranking model for decision support; ethical implementation is discussed. 
+ 
+Keywords: Simple Additive Weighting, multi-criteria decision making, smartphone selection, sensitivity analysis, 
+ranking robustness 
+ABSTRAK 
+Pemilihan smartphone segmen entry to mid range merupakan persoalan keputusan multi-kriteria. Penelitian ini 
+mengembangkan model perankingan Simple Additive Weighting (SAW) yang transparan menggunakan data 
+sekunder 980 smartphone global. Setelah penyaringan rentang harga Rp2.000.000–Rp3.500.000 dan pembatasan 
+pada enam merek dominan, dianalisis 192 alternatif dengan enam kriteria: harga sebagai cost; RAM, penyimpanan 
+internal, kapasitas baterai, resolusi kamera utama, dan jumlah inti prosesor sebagai benefit. Jumlah inti prosesor 
+digunakan sebagai proksi karena skor benchmark prosesor resmi tidak tersedia. Bobot yang ditetapkan adalah 
+0,25; 0,15; 0,15; 0,15; 0,10; dan 0,20. Nilai preferensi berkisar 0,4368–0,8774. Infinix Note 12 Pro peringkat 
+pertama pada SAW dasar dengan nilai 0,8774, diikuti Xiaomi Redmi 10 Power (0,8359), Xiaomi Redmi Note 11S, 
+dan Realme 9 4G. Analisis sensitivitas bobot memakai tujuh skenario S0–S6, dan uji kekokohan membandingkan 
+pembatasan ROM 128 GB, normalisasi min–max, Weighted Product, serta TOPSIS. Korelasi Spearman Ï• 0,855–
+0,946 dengan irisan top-10 6–10. Keluaran adalah model perankingan yang siap diintegrasikan ke SPK; implikasi 
+etis dan keterbatasan penelitian diuraikan. 
+ 
+Kata Kunci: Simple Additive Weighting; sistem pendukung keputusan; pemilihan smartphone; analisis 
+sensitivitas; uji kekokohan peringkat 
+ 
+1. Pendahuluan  
+Perkembangan teknologi informasi dan komunikasi 
+mendorong penetrasi pengguna internet Indonesia 
+mencapai 221,56 juta jiwa atau setara 79,5% dari 
+total 
+populasi, 
+dengan 
+smartphone 
+sebagai 
+perangkat akses utama berbagai aktivitas digital 
+
+===== PAGE 2 =====
+
+ Penulis1, Penulis2 
+SATESI (Jurnal Sains Teknologi dan Sistem Informasi) Vol. 2 No. 2 (2022) xx – xx  
+ 
+DOI: xxxx 
+Lisensi: Creative Commons Attribution 4.0 International (CC BY 4.0) 
+2 
+tersebut [1]. Kondisi yang sama mendorong 
+produsen global menghadirkan model baru secara 
+berkelanjutan sehingga penawaran smartphone, 
+khususnya pada segmen entry to mid range dengan 
+rentang harga Rp2.000.000 hingga Rp3.500.000 
+yang paling diminati masyarakat, menjadi sangat 
+kompetitif dan kerap menimbulkan kebingungan 
+bagi calon pembeli untuk menentukan perangkat 
+yang sesuai dengan kebutuhan dan anggarannya. 
+Pemilihan tersebut sejatinya merupakan persoalan 
+keputusan multi kriteria yang melibatkan harga, 
+kapasitas 
+Random 
+Access 
+Memory 
+(RAM), 
+kapasitas penyimpanan internal, kapasitas baterai, 
+resolusi kamera, dan kinerja prosesor dengan satuan 
+ukuran yang berbeda, sehingga tanpa metode 
+evaluasi yang tepat keputusan cenderung didasarkan 
+pada tren dan promosi serta berisiko menimbulkan 
+pembelian 
+berlebihan 
+maupun 
+salah 
+beli. 
+Keberadaan Sistem Pendukung Keputusan (SPK) 
+menjadi solusi untuk membantu menangani masalah 
+keputusan semi terstruktur [2] yang dapat didukung 
+pendekatan Multi Attribute Decision Making 
+(MADM) [3] dan Multi Criteria Decision Making 
+(MCDM) [4]. Dari sejumlah metode MADM yang 
+tersedia, metode Simple Additive Weighting (SAW) 
+dipilih karena merupakan metode penjumlahan 
+terbobot yang sederhana, transparan, dan mudah 
+diimplementasikan [5]-[6]. Pengembangan sistem 
+ini juga mengintegrasikan nilai-nilai keislaman 
+sebagai prinsip etika keputusan, yaitu tabayyun 
+berupa verifikasi data spesifikasi, penanggulangan 
+israf berupa pembelian berlebihan, pencegahan 
+gharar melalui transparansi perhitungan, serta 'adl 
+berupa objektivitas perankingan tanpa memihak 
+merek tertentu. 
+Tinjauan 
+singkat 
+terhadap 
+penelitian 
+terdahulu 
+menunjukkan bahwa SPK pemilihan smartphone telah 
+dikembangkan menggunakan berbagai pendekatan, 
+antara lain metode SAW untuk pemilihan smartphone 
+[7], penerapan SAW untuk pemilihan handphone [8], 
+pemilihan smartphone entry level untuk menunjang e-
+learning [9], metode TOPSIS [10], pendekatan 
+Analytical Hierarchy Process (AHP) berdasarkan 
+preferensi pengguna generasi Z [11], serta penerapan 
+SAW pada smartphone rentang harga dua jutaan [12]. 
+Namun demikian, masih terdapat celah dalam penelitian 
+tersebut karena sebagian besar studi belum menegaskan 
+segmen harga yang disasar secara eksplisit, belum 
+mengintegrasikan aspek etika ke dalam proses 
+perankingan, dan belum menguji ketahanan peringkat 
+terhadap perubahan bobot serta pilihan metode. 
+Kebaruan 
+(novelty) 
+penelitian 
+ini 
+adalah 
+menggabungkan segmentasi harga eksplisit, enam 
+kriteria yang terverifikasi, integrasi nilai etika, analisis 
+sensitivitas bobot, dan uji kekokohan peringkat dalam 
+satu model perankingan SAW yang siap diintegrasikan 
+ke SPK pemilihan smartphone segmen entry to mid 
+range. 
+Berdasarkan uraian tersebut, penelitian ini bertujuan 
+untuk mengembangkan model perankingan berbasis 
+metode Simple Additive Weighting (SAW) dalam 
+membantu konsumen memilih smartphone segmen 
+entry to mid range. Model menilai alternatif 
+smartphone berdasarkan enam kriteria, yaitu harga 
+sebagai atribut cost, sedangkan kapasitas RAM, 
+kapasitas penyimpanan internal, kapasitas baterai, 
+resolusi kamera, dan jumlah inti prosesor sebagai 
+atribut benefit, kemudian menampilkan perankingan 
+alternatif secara objektif, transparan, dan etis. Keluaran 
+penelitian ini adalah model perankingan yang siap 
+diintegrasikan ke sistem pendukung keputusan; 
+integrasi antarmuka sistem pendukung keputusan 
+merupakan tahap lanjutan. Hasil penelitian diharapkan 
+membantu konsumen dalam mengambil keputusan 
+pembelian yang tepat, terukur, dan hemat, serta 
+menjadi referensi pengembangan SPK untuk kasus 
+pemilihan 
+produk 
+lainnya. 
+Sistematika 
+artikel 
+selanjutnya diuraikan sebagai berikut: Bagian 2 
+menyajikan metode penelitian, Bagian 3 menampilkan 
+hasil dan pembahasan, dan Bagian 4 memuat 
+kesimpulan. 
+2. 
+Metode Penelitian 
+Penelitian ini menerapkan metodologi kuantitatif 
+berbasis Multi-Attribute Decision Making (MADM) 
+yang dipadukan dengan tahapan perancangan sistem 
+pendukung 
+keputusan. 
+Secara 
+sistematis, 
+alur 
+pelaksanaan penelitian dirancang ke dalam empat fase 
+utama: (1) identifikasi kriteria dan bobot keputusan, (2) 
+kurasi dataset sekunder smartphone, (3) formulasi serta 
+kalkulasi matematis algoritma Simple Additive 
+Weighting (SAW), dan (4) evaluasi model melalui 
+analisis sensitivitas bobot dan uji kekokohan peringkat 
+[3], [4]. Rangkaian tahapan penelitian disajikan secara 
+skematis pada Gambar 1. 
+ 
+
+===== PAGE 3 =====
+
+ Penulis1, Penulis2 
+SATESI (Jurnal Sains Teknologi dan Sistem Informasi) Vol. 2 No. 2 (2022) xx – xx  
+ 
+DOI: xxxx 
+Lisensi: Creative Commons Attribution 4.0 International (CC BY 4.0) 
+3 
+Gambar 1. Tahapan Penelitian SPK Pemilihan Smartphone 
+Sumber gambar: Penulis (2026) 
+2.1. Sumber dan Karakteristik Data 
+Data yang digunakan dalam penelitian ini merupakan 
+dataset sekunder komprehensif yang memuat 980 entri 
+perangkat bergerak global beserta 22 parameter teknis 
+dan ekonomis [13]. Untuk keperluan analisis pengujian 
+matematis dan simulasi perankingan pada naskah ini, 
+dilakukan penyaringan (filtering) secara purposive 
+sampling pada segmen pasar entry-to-mid range dengan 
+rentang harga Rp2.000.000 hingga Rp3.500.000, 
+menghasilkan 273 entri sebelum pembatasan merek, 
+kemudian sampel 192 alternatif pada produsen dominan 
+(Xiaomi, Infinix, Samsung, POCO, Realme, dan Vivo). 
+Nilai harga dikonversi ke rupiah dengan faktor tetap 
+198,5258 sesuai pengolahan pada Bagian 3.1; faktor ini 
+merupakan asumsi teknis pengolahan, bukan kurs pasar, 
+dan harga hasil konversi bukan harga pasar Indonesia 
+terkini. Kolom mentah yang dipakai untuk enam kriteria 
+harus dapat ditelusuri, dan kolom turunan harus dicatat 
+secara terpisah. Dataset mentah dan lembar kerja olahan 
+disimpan secara terstruktur; seluruh matriks keputusan, 
+normalisasi, nilai preferensi, dan peringkat dapat 
+ditelusuri. 
+Keluaran 
+penelitian 
+adalah 
+model 
+perankingan; integrasi ke antarmuka sistem pendukung 
+keputusan merupakan tahap lanjutan. Keterbatasan 
+sampel perlu dinyatakan: purposive sampling pada enam 
+merek 
+dominan 
+tidak 
+mewakili 
+seluruh 
+pasar 
+smartphone. 
+Catatan C6: kriteria ini dioperasionalkan sebagai jumlah 
+inti prosesor sebagai proksi karena dataset tidak memuat 
+skor benchmark prosesor resmi. Sebanyak 191 dari 192 
+alternatif memiliki delapan inti; satu alternatif memiliki 
+empat inti, sehingga daya pembeda C6 sangat terbatas. 
+2.2. Identifikasi Kriteria dan Pembobotan  
+Berdasarkan tinjauan kebutuhan komputasi harian 
+mahasiswa 
+dan 
+kapabilitas 
+finansial 
+konsumen, 
+ditetapkan enam kriteria penilaian C1–C6 yang 
+diklasifikasikan ke dalam atribut biaya (cost) dan atribut 
+keuntungan (benefit). Bobot preferensi wj ditetapkan 
+oleh 
+peneliti 
+berdasarkan 
+kebutuhan 
+komputasi, 
+anggaran, dan prinsip etis yang telah ditetapkan, tanpa 
+melalui AHP/Delphi atau uji statistik preferensi 
+pengguna, dengan total akumulasi bobot bernilai 1,00 
+(100%). Ketahanan bobot diuji melalui analisis 
+sensitivitas S0–S6. Rincian definisi operasional, sifat 
+atribut, dan pembobotan kriteria disajikan pada Tabel 1 
+Kode 
+Nama Kriteria 
+Satuan 
+Ukur 
+Sifat 
+Atribut 
+Bobot 
+(Wj) 
+C1 
+Harga Produk 
+Rupiah 
+(Rp) 
+Cost 
+0,25 
+(25%) 
+C2 
+Kapasitas RAM 
+Gigabyte 
+(GB) 
+Benefit 
+0,15 
+(15%) 
+C3 
+Penyimpanan 
+Internal (ROM) 
+Gigabyte 
+(GB) 
+Benefit 
+0,15 
+(15%) 
+C4 
+Kapasitas Baterai 
+Milliampe
+re-hour 
+(mAh) 
+Benefit 
+0,15 
+(15%) 
+C5 
+Resolusi 
+Kamera 
+Utama 
+Megapixel 
+(MP) 
+Benefit 
+0,10 
+(10%) 
+C6 
+Jumlah 
+Inti 
+Prosesor 
+Inti 
+Benefit 
+0,20 
+(20%) 
+ 
+Tabel 1. Kriteria Keputusan dan Bobot Preferensi Pemilihan 
+Smartphone 
+ 
+2.3. Formulasi Algoritma Simple Additive Weighting 
+(SAW) 
+Metode Simple Additive Weighting (SAW) bekerja 
+dengan mengevaluasi penjumlahan terbobot dari rating 
+kinerja seluruh alternatif pada setiap kriteria [2], [4]. 
+Tahapan komputasi algoritma SAW dilaksanakan 
+melalui tiga langkah matematis utama sebagai berikut: 
+ 
+1. Pembentukan Matriks Keputusan (𝑋) 
+Matriks keputusan berukuran 𝑚× 𝑛dibentuk dari 
+𝑚alternatif smartphone yang dievaluasi terhadap 
+𝑛kriteria pengujian, sebagaimana direpresentasikan 
+pada Persamaan (1): 
+𝑋= [𝑥𝑖𝑗]𝑚×𝑛                        (1) 
+ 
+dengan 𝑋adalah matriks keputusan awal, 𝑥𝑖𝑗adalah 
+nilai kinerja alternatif ke-𝑖 (𝑖= 1,2, … , 𝑚) pada 
+kriteria ke-𝑗 (𝑗= 1,2, … , 𝑛), 𝑚adalah total jumlah 
+alternatif smartphone, dan 𝑛adalah total kriteria 
+evaluasi (𝑛= 6). 
+2. Normalisasi Matriks Kinerja (𝑅) 
+Untuk menyamakan skala pengukuran yang heterogen 
+antar 
+kriteria, 
+elemen 
+matriks 
+keputusan 
+dinormalisasikan ke dalam matriks menggunakan 
+formulasi pada Persamaan (2): 
+𝑟𝑖𝑗=
+𝑥𝑖𝑗
+max
+𝑖(𝑥𝑖𝑗)  ; jika 𝑗 adalah kriteria benefit       (2) 
+ 
+𝑟𝑖𝑗=
+min
+𝑖(𝑥𝑖𝑗)
+𝑥𝑖𝑗
+ ; jika 𝑗 adalah kriteria cost        (3) 
+ 
+Dengan r_ij nilai rating kinerja ternormalisasi dari 
+alternatif ke-i pada kriteria ke-j, x_ij nilai numerik 
+alternatif ke-i pada kriteria ke-j, x_ij^+ nilai acuan 
+tertinggi pada kriteria benefit ke-j, dan x_ij^- nilai 
+acuan terendah pada kriteria cost ke-j. Kondisi benefit 
+
+===== PAGE 4 =====
+
+ Penulis1, Penulis2 
+SATESI (Jurnal Sains Teknologi dan Sistem Informasi) Vol. 2 No. 2 (2022) xx – xx  
+ 
+DOI: xxxx 
+Lisensi: Creative Commons Attribution 4.0 International (CC BY 4.0) 
+4 
+memakai Persamaan (2), sedangkan kondisi cost 
+memakai Persamaan (3). Notasi r_ij, x_ij, x_ij^+, x_ij^-
+, w_j, n, dan m digunakan secara konsisten pada 
+Persamaan (1)–(4). 
+3. Perhitungan Nilai Preferensi dan Perankingan (𝑽) 
+Nilai preferensi akhir (𝑉𝑖) bagi setiap alternatif 
+smartphone dihitung dengan menjumlahkan hasil 
+perkalian vektor bobot kriteria (𝑤𝑗) terhadap elemen 
+matriks 
+rating 
+ternormalisasi 
+(𝑟𝑖𝑗), 
+sebagaimana 
+dirumuskan pada Persamaan (4): 
+𝑉𝑖= ∑𝑤𝑗
+𝑛
+𝑗=1
+⋅𝑟𝑖𝑗                      (4) 
+ 
+dengan 𝑉𝑖adalah nilai preferensi total untuk alternatif 
+smartphone ke-𝑖, 𝑤𝑗adalah bobot preferensi dari kriteria 
+ke-𝑗, 𝑟𝑖𝑗adalah rating kinerja ternormalisasi, dan 𝑛adalah 
+jumlah total kriteria evaluasi (𝑛= 6). Nilai 𝑉𝑖yang lebih 
+besar mengindikasikan prioritas kelayakan produk yang 
+lebih tinggi sebagai rekomendasi keputusan terbaik. 
+ 
+2.4. Analisis Sensitivitas dan Uji Kekokohan Peringkat 
+Ketahanan hasil perankingan diuji dalam dua tahap. 
+Tahap pertama adalah analisis sensitivitas bobot, yaitu 
+menghitung ulang nilai preferensi pada tujuh skenario 
+bobot (S0–S6) tanpa mengubah matriks ternormalisasi. 
+S0 memakai bobot dasar; S1 menaikkan bobot harga; S2 
+menekankan RAM dan penyimpanan internal; S3 
+menekankan baterai dan kamera; S4 memberi bobot 
+sama; S5 menghilangkan kriteria prosesor dengan 
+membagi ulang bobotnya secara proporsional; dan S6 
+menurunkan bobot harga. Tahap kedua adalah uji 
+kekokohan yang membandingkan SAW dasar dengan 
+SAW pada ROM dibatasi 128 GB, SAW dengan 
+normalisasi min–max, Weighted Product (WP) [14], dan 
+TOPSIS [15]. Keselarasan peringkat diukur dengan 
+korelasi Spearman (Ï•) dan irisan sepuluh model teratas. 
+Kondisi ROM dibatasi 128 GB tidak menghilangkan 
+model; nilai ROM 256 GB diganti menjadi 128 GB 
+sebelum normalisasi. 
+3.  Hasil dan Pembahasan 
+3.1. Spesifikasi 
+Dataset sekunder yang memuat 980 entri smartphone 
+disaring berdasarkan rentang harga Rp2.000.000 hingga 
+Rp3.500.000 sehingga tersisa 273 entri, kemudian 
+dibatasi pada enam merek dominan, yaitu Xiaomi, 
+Infinix, Samsung, POCO, Realme, dan Vivo, sehingga 
+diperoleh 192 alternatif untuk dievaluasi. Pemeriksaan 
+kualitas data tidak menemukan sel kosong, nilai non-
+numerik, duplikasi nama model, maupun nilai nol atau 
+negatif pada keenam kriteria, dan seluruh harga berada 
+di dalam rentang segmen yang ditetapkan. Komposisi 
+sampel terdiri atas Xiaomi 51 model, Samsung 41 
+model, Realme 36 model, Vivo 32 model, POCO 20 
+model, dan Infinix 12 model. Harga pada dataset 
+merupakan hasil konversi dari kolom harga asli ke 
+rupiah dengan faktor tetap 198,53, sehingga nilainya 
+tidak mencerminkan harga pasar Indonesia yang 
+berlaku saat ini. 
+Karakteristik data disajikan pada Tabel 2. Harga 
+alternatif 
+berkisar 
+antara 
+Rp2.044.816 
+dan 
+Rp3.474.003 dengan rata-rata Rp2.750.285 dan 
+median Rp2.778.269. Sebanyak 46,9% alternatif 
+memiliki RAM 4 GB, 38,5% memiliki RAM 6 GB, 
+11,5% memiliki RAM 8 GB, dan 3,1% memiliki RAM 
+3 GB. Penyimpanan internal didominasi kapasitas 128 
+GB (56,8%) dan 64 GB (42,2%), sedangkan kapasitas 
+256 GB dan 16 GB masing-masing hanya dimiliki satu 
+alternatif. Berdasarkan kelas harga, 32,3% alternatif 
+berada pada kisaran Rp2.000.000 sampai Rp2.500.000, 
+42,7% pada kisaran di atas Rp2.500.000 sampai 
+Rp3.000.000, dan 25,0% pada kisaran di atas 
+Rp3.000.000 sampai Rp3.500.000. Deteksi pencilan 
+dengan aturan rentang antarkuartil menemukan 1 
+pencilan pada penyimpanan internal, 45 pada kapasitas 
+baterai, 61 pada resolusi kamera, dan 1 pada kriteria 
+prosesor, serta tidak ada pencilan pada harga dan 
+RAM. Banyaknya pencilan pada baterai dan kamera 
+disebabkan nilai kuartil pertama hingga ketiga yang 
+sangat terkonsentrasi, yaitu 5.000 mAh pada baterai 
+serta 48 sampai 50 MP pada kamera. 
+ 
+Tabel 2. Statistik deskriptif kriteria dan nilai preferensi 
+(n = 192) 
+Kriteria 
+Min 
+Maks 
+Rata-rata 
+Median 
+SD 
+Harga (juta 
+Rp) 
+2,0448 
+3,4740 
+2,7503 
+2,7783 
+0,3858 
+RAM (GB) 
+3 
+8 
+5,1979 
+5 
+1,4077 
+Penyimpan
+an (GB) 
+16 
+256 
+101,08 
+128 
+34,06 
+Baterai 
+(mAh) 
+2.730 
+6.000 
+5.099,38 
+5.000 
+453,26 
+Kamera 
+(MP) 
+12 
+108 
+48,73 
+50 
+18,38 
+Prosesor 
+(inti) 
+4 
+8 
+7,98 
+8 
+0,29 
+Nilai V 
+0,4368 
+0,8774 
+0,7184 
+0,7194 
+0,0472 
+Catatan: Harga dinyatakan dalam juta rupiah; RAM dan 
+penyimpanan internal dalam GB; baterai dalam mAh; kamera 
+dalam MP; prosesor dalam jumlah inti. SD menyatakan simpangan 
+baku sampel. V menyatakan nilai preferensi SAW. 
+Kriteria C6 tidak memuat skor kinerja benchmark 
+resmi; dalam penelitian ini C6 dioperasionalkan 
+sebagai jumlah inti prosesor sebagai proksi. Sebanyak 
+191 dari 192 alternatif memiliki delapan inti dan satu 
+alternatif memiliki empat inti, sehingga variasi C6 
+sangat terbatas. Konsekuensinya, skenario tanpa C6 
+pada analisis sensitivitas hampir identik dengan SAW 
+dasar. Penggunaan skor benchmark resmi dapat 
+menjadi agenda penelitian lanjutan. 
+
+===== PAGE 5 =====
+
+ Penulis1, Penulis2 
+SATESI (Jurnal Sains Teknologi dan Sistem Informasi) Vol. 2 No. 2 (2022) xx – xx  
+ 
+DOI: xxxx 
+Lisensi: Creative Commons Attribution 4.0 International (CC BY 4.0) 
+5 
+Dataset mentah yang dianalisis bersumber dari 
+Smartphone Dataset [13]. Penyesuaian konversi harga, 
+penyaringan, dan penetapan alternatif mengikuti Bagian 
+2.1; ringkasan karakteristik hasil kurasi ditampilkan 
+pada Tabel 2. 
+3.2. Hasil Perhitungan Simple Additive Weighting 
+Matriks keputusan disusun dari 192 alternatif terhadap 
+enam kriteria, dan matriks kinerja dinormalisasi sesuai 
+Persamaan (2) dan Persamaan (3). Nilai acuan 
+normalisasi adalah harga minimum Rp2.044.815,74 
+untuk C1 serta nilai maksimum 8 GB untuk RAM, 256 
+GB untuk penyimpanan internal, 6.000 mAh untuk 
+baterai, 108 MP untuk kamera, dan delapan inti untuk 
+prosesor pada kriteria benefit. Nilai preferensi V 
+dihitung melalui Persamaan (4). Matriks keputusan dan 
+matriks ternormalisasi untuk sepuluh alternatif teratas 
+ditampilkan pada Tabel 3 dan Tabel 4. 
+Tabel 3. Matriks keputusan sepuluh alternatif teratas 
+No Model 
+Harga 
+RA
+M 
+RO
+M 
+Baterai Kame
+ra 
+Inti 
+1 
+Infinix Note 12 Pro 
+3,3551 
+8 
+256 
+5.000 
+108 
+8 
+2 
+Xiaomi Redmi 10 
+Power 
+2,3821 
+8 
+128 
+6.000 
+50 
+8 
+3 
+Xiaomi Redmi Note 
+11S 
+3,1415 
+8 
+128 
+5.000 
+108 
+8 
+4 
+Realme 9 4G 
+3,1762 
+8 
+128 
+5.000 
+108 
+8 
+5 
+Infinix Hot 12 Pro 
+2,4498 
+8 
+128 
+5.000 
+50 
+8 
+6 
+Xiaomi Redmi 10 
+2,3821 
+6 
+128 
+6.000 
+50 
+8 
+7 
+Infinix Hot 20S 
+2,5806 
+8 
+128 
+5.000 
+50 
+8 
+8 
+Realme 10s 
+2,5806 
+8 
+128 
+5.000 
+50 
+8 
+9 
+POCO M4 Pro 4G 
+2,7792 
+8 
+128 
+5.000 
+64 
+8 
+10 Xiaomi Redmi Note 
+10S 
+2,7792 
+8 
+128 
+5.000 
+64 
+8 
+Catatan: Harga dalam juta rupiah; RAM dan penyimpanan internal 
+dalam GB; baterai dalam mAh; kamera dalam MP; inti adalah jumlah 
+inti prosesor. 
+Tabel 4. Matriks ternormalisasi sepuluh alternatif teratas 
+No Model 
+rC1 
+rC2 
+rC3 
+rC4 
+rC5 
+rC6 
+1 
+Infinix Note 12 Pro 
+0,609 1,000 1,000 0,833 1,000 1,000 
+2 
+Xiaomi Redmi 10 
+Power 
+0,858 1,000 0,500 1,000 0,463 1,000 
+3 
+Xiaomi Redmi Note 
+11S 
+0,651 1,000 0,500 0,833 1,000 1,000 
+4 
+Realme 9 4G 
+0,644 1,000 0,500 0,833 1,000 1,000 
+5 
+Infinix Hot 12 Pro 
+0,835 1,000 0,500 0,833 0,463 1,000 
+6 
+Xiaomi Redmi 10 
+0,858 0,750 0,500 1,000 0,463 1,000 
+7 
+Infinix Hot 20S 
+0,792 1,000 0,500 0,833 0,463 1,000 
+8 
+Realme 10s 
+0,792 1,000 0,500 0,833 0,463 1,000 
+9 
+POCO M4 Pro 4G 
+0,736 1,000 0,500 0,833 0,593 1,000 
+10 Xiaomi Redmi Note 
+10S 
+0,736 1,000 0,500 0,833 0,593 1,000 
+Catatan: rC1–rC6 adalah nilai ternormalisasi kriteria C1–C6 yang 
+dibulatkan tiga desimal. 
+Nilai preferensi hasil Persamaan (4) berkisar antara 
+0,4368 (Vivo Y55S) dan 0,8774 (Infinix Note 12 Pro), 
+dengan rata-rata 0,7184, median 0,7194, dan 
+simpangan baku 0,0472. Sepuluh alternatif teratas 
+disajikan pada Tabel 5 dan Gambar 2. Infinix Note 12 
+Pro menempati peringkat pertama dengan nilai 0,8774, 
+diikuti Xiaomi Redmi 10 Power (0,8359), Xiaomi 
+Redmi Note 11S (8GB RAM + 128GB) (0,8127), 
+Realme 9 4G (8GB RAM + 128GB) (0,8109), dan 
+Infinix Hot 12 Pro (8GB RAM + 128GB) (0,8050). 
+Tabel 5. Peringkat sepuluh alternatif teratas berdasarkan 
+nilai preferensi 
+Peringkat 
+Model 
+Merek 
+Nilai V 
+1 
+Infinix Note 12 Pro 
+Infinix 
+0,8774 
+2 
+Xiaomi Redmi 10 Power 
+Xiaomi 
+0,8359 
+3 
+Xiaomi Redmi Note 11S 
+Xiaomi 
+0,8127 
+4 
+Realme 9 4G 
+Realme 
+0,8109 
+5 
+Infinix Hot 12 Pro 
+Infinix 
+0,8050 
+6 
+Xiaomi Redmi 10 
+Xiaomi 
+0,7984 
+7 
+Infinix Hot 20S 
+Infinix 
+0,7944* 
+8 
+Realme 10s 
+Realme 
+0,7944* 
+9 
+POCO M4 Pro 4G 
+POCO 
+0,7932* 
+10 
+Xiaomi Redmi Note 10S 
+Xiaomi 
+0,7932* 
+Catatan: Tanda * menunjukkan nilai preferensi identik; urutan pada 
+pasangan 7–8 dan 9–10 hanya mengikuti urutan data dan tidak 
+menunjukkan keunggulan. 
+ 
+Gambar 2. Nilai preferensi sepuluh alternatif teratas 
+Sumber gambar: Penulis (2026), diolah dari [13]. 
+Dua pasang alternatif memiliki nilai preferensi yang 
+sama persis. Pasangan pertama adalah Infinix Hot 20S 
+dan Realme 10s pada nilai 0,7944, serta pasangan 
+kedua adalah POCO M4 Pro 4G (8GB RAM + 128GB) 
+dan Xiaomi Redmi Note 10S (8GB RAM + 128GB) 
+pada nilai 0,7932. Berdasarkan merek, sepuluh besar 
+
+===== PAGE 6 =====
+
+ Penulis1, Penulis2 
+SATESI (Jurnal Sains Teknologi dan Sistem Informasi) Vol. 2 No. 2 (2022) xx – xx  
+ 
+DOI: xxxx 
+Lisensi: Creative Commons Attribution 4.0 International (CC BY 4.0) 
+6 
+terdiri atas empat model Xiaomi, tiga model Infinix, dua 
+model Realme, dan satu model POCO; Samsung dan 
+Vivo tidak memiliki model di sepuluh besar. 
+3.3. Analisis Sensitivitas Bobot 
+Analisis sensitivitas dilakukan dengan menghitung 
+ulang nilai preferensi pada tujuh skenario bobot tanpa 
+mengubah matriks ternormalisasi. S0 memakai bobot 
+dasar pada Tabel 1. S1 menaikkan bobot harga menjadi 
+0,40 dengan penurunan proporsional kriteria lain. S2 
+menekankan kinerja dengan bobot RAM 0,25, 
+penyimpanan internal 0,20, harga 0,20, baterai 0,15, 
+kamera 0,10, dan prosesor 0,10. S3 menekankan baterai 
+dan kamera dengan bobot 0,30 dan 0,20, sedangkan 
+harga 0,20, RAM 0,10, penyimpanan internal 0,10, dan 
+prosesor 0,10. S4 memberi bobot sama sebesar 1/6 pada 
+semua kriteria. S5 menghilangkan kriteria prosesor 
+dengan membagi ulang bobotnya secara proporsional. 
+S6 menurunkan bobot harga menjadi 0,10 dengan RAM, 
+penyimpanan internal, dan baterai masing-masing 0,20, 
+serta kamera dan prosesor masing-masing 0,15. 
+Tabel 6. Ringkasan analisis sensitivitas bobot 
+Skenario 
+Perubahan utama 
+ρ 
+Irisan 
+top-10 
+V 
+maks. 
+S0 
+Bobot dasar 
+1,000 
+10 
+0,8774 
+S1 
+Harga 0,40 
+0,844 
+4 
+0,8404 
+S2 
+RAM 0,25; ROM 0,20 
+0,946 
+9 
+0,8969 
+S3 
+Baterai 0,30; kamera 
+0,20 
+0,915 
+5 
+0,8719 
+S4 
+Bobot sama (1/6) 
+0,944 
+7 
+0,9071 
+S5 
+Tanpa prosesor 
+1,000 
+10 
+0,8467 
+S6 
+Harga 0,10 
+0,907 
+6 
+0,9276 
+Catatan: ρ menyatakan korelasi peringkat Spearman terhadap S0; 
+irisan top-10 adalah jumlah model yang sama dengan sepuluh teratas 
+S0; V maks. menyatakan nilai preferensi tertinggi pada skenario. 
+Infinix Note 12 Pro tetap berada di peringkat pertama 
+pada enam dari tujuh skenario dan hanya turun ke 
+peringkat kedua pada S1 ketika Xiaomi Redmi 10 Power 
+naik ke peringkat pertama dengan nilai 0,8404. Korelasi 
+peringkat Spearman setiap skenario terhadap S0 berkisar 
+antara 0,84 dan 1,00, dengan irisan sepuluh besar 
+sebanyak 4 model pada S1, 9 model pada S2, 5 model 
+pada S3, 7 model pada S4, 10 model pada S5, dan 6 
+model pada S6. S5 menghasilkan urutan yang praktis 
+identik dengan S0 karena kriteria prosesor bernilai 
+seragam. 
+ 
+Gambar 3. Perubahan peringkat lima alternatif teratas 
+pada tujuh skenario bobot 
+Sumber gambar: Penulis (2026), diolah dari [13]. 
+Catatan: Sumbu peringkat dibalik, sehingga posisi lebih tinggi 
+menunjukkan peringkat lebih baik; angka 1 menyatakan peringkat 
+pertama. 
+Xiaomi Redmi 10 Power berada pada peringkat 1 
+sampai 4 di semua skenario. Xiaomi Redmi Note 11S 
+(8GB RAM + 128GB) berada pada peringkat 2 sampai 
+3 dan Realme 9 4G (8GB RAM + 128GB) pada 
+peringkat 3 sampai 4 di enam skenario, tetapi keduanya 
+turun ke peringkat 26 dan 28 pada S1. Infinix Hot 12 
+Pro (8GB RAM + 128GB) berada pada peringkat 4 
+sampai 12 di enam skenario dan turun ke peringkat 28 
+pada S3. 
+3.4. Analisis Merek, Kelas Harga, dan Nilai per Rupiah 
+Ringkasan per merek disajikan pada Tabel 7 dan 
+Gambar 4. Rata-rata nilai preferensi tertinggi dimiliki 
+Infinix (0,7646), diikuti POCO (0,7276), Xiaomi 
+(0,7242), Realme (0,7201), Samsung (0,7173), dan 
+Vivo (0,6856). Pada lima belas peringkat teratas 
+terdapat tujuh model Xiaomi, tiga model Infinix, tiga 
+model Realme, satu model POCO, satu model 
+Samsung, dan tidak ada model Vivo. Jika dihitung 
+terhadap jumlah model tiap merek, 25,0% model 
+Infinix masuk lima belas besar, sedangkan Xiaomi 
+13,7%, Realme 8,3%, POCO 5,0%, Samsung 2,4%, 
+dan Vivo 0%. 
+
+===== PAGE 7 =====
+
+ Penulis1, Penulis2 
+SATESI (Jurnal Sains Teknologi dan Sistem Informasi) Vol. 2 No. 2 (2022) xx – xx  
+ 
+DOI: xxxx 
+Lisensi: Creative Commons Attribution 4.0 International (CC BY 4.0) 
+7 
+Tabel 7. Ringkasan hasil per merek 
+Merek 
+n 
+Harga rata-
+rata* 
+V rata-
+rata 
+Top-
+15 
+% Top-
+15 
+Infinix 
+12 
+2,8386 
+0,7646 
+3 
+25,0 
+POCO 
+20 
+2,7224 
+0,7276 
+1 
+5,0 
+Xiaomi 
+51 
+2,6800 
+0,7242 
+7 
+13,7 
+Realme 
+36 
+2,7935 
+0,7201 
+3 
+8,3 
+Samsung 
+41 
+2,7744 
+0,7173 
+1 
+2,4 
+Vivo 
+32 
+2,7670 
+0,6856 
+0 
+0,0 
+Catatan: Harga rata-rata dinyatakan dalam juta rupiah. Top-15 adalah 
+jumlah model merek tersebut pada lima belas peringkat teratas. 
+Merek POCO mengikuti penulisan pada dataset. 
+ 
+Gambar 4. Rata-rata nilai preferensi per merek 
+Sumber gambar: Penulis (2026), diolah dari [13]. 
+Rata-rata nilai preferensi pada kelas harga Rp2.000.000 
+sampai Rp2.500.000 (62 model) sebesar 0,7234, pada 
+kelas di atas Rp2.500.000 sampai Rp3.000.000 (82 
+model) sebesar 0,7111, dan pada kelas di atas 
+Rp3.000.000 sampai Rp3.500.000 (48 model) sebesar 
+0,7243. Model terbaik pada masing-masing kelas 
+berturut-turut adalah Xiaomi Redmi 10 Power (0,8359), 
+Infinix Hot 20S (0,7944, sama dengan Realme 10s), dan 
+Infinix Note 12 Pro (0,8774). Koefisien korelasi Pearson 
+antara harga dan nilai preferensi sebesar −0,0188, 
+sedangkan harga berkorelasi positif sedang dengan 
+RAM (0,4438), penyimpanan internal (0,4473), dan 
+resolusi kamera (0,4063), serta berkorelasi lemah dan 
+negatif dengan kapasitas baterai (−0,1494). 
+ 
+Gambar 5. Sebaran harga terhadap nilai preferensi 
+Sumber gambar: Penulis (2026), diolah dari [13]. 
+Daya pembeda tiap kriteria, yang diukur dengan 
+simpangan baku kontribusi terbobot (bobot dikali 
+rating ternormalisasi), adalah 0,0271 untuk harga, 
+0,0264 untuk RAM, 0,0200 untuk penyimpanan 
+internal, 0,0170 untuk kamera, 0,0113 untuk baterai, 
+dan 0,0072 untuk prosesor. Pada ukuran nilai 
+preferensi per juta rupiah, alternatif tertinggi adalah 
+Xiaomi Redmi 9 Activ (6GB RAM + 128GB) dengan 
+0,3693 pada harga Rp2.084.322 (peringkat 24 menurut 
+nilai preferensi), dan hanya Xiaomi Redmi 10 Power 
+yang berada di sepuluh besar menurut kedua ukuran 
+tersebut. 
+3.5. Uji Kekokohan Peringkat 
+Uji kekokohan peringkat dilakukan pada matriks dan 
+peringkat yang sama. Hasil SAW dasar dibandingkan 
+dengan SAW pada ROM dibatasi 128 GB, SAW 
+dengan normalisasi min–max, Weighted Product (WP) 
+sebagai agregasi multiplikatif [14], dan Technique for 
+Order Preference by Similarity to Ideal Solution 
+(TOPSIS) [15]. Kondisi SAW, ROM dibatasi 128 GB 
+diterapkan dengan mengganti nilai ROM 256 GB 
+menjadi 128 GB sebelum normalisasi; model tidak 
+dikeluarkan dari sampel. Keselarasan peringkat diukur 
+dengan korelasi peringkat Spearman (ρ) dan irisan 
+sepuluh model teratas. Hasil disajikan pada Tabel 8 dan 
+Gambar 6. 
+Tabel 8. Hasil uji kekokohan peringkat terhadap 
+normalisasi dan metode 
+Kondisi 
+Peringkat 
+1 
+Peringkat 
+2 
+Peringkat 
+3 
+R 
+Note 
+12 
+Pro 
+ρ 
+Irisan 
+top-
+10 
+SAW dasar 
+Note 12 
+Pro 
+(0,8774) 
+Redmi 10 
+Power 
+(0,8359) 
+Redmi 
+Note 11S 
+(0,8127) 
+1 
+1,00
+0 
+10 
+SAW, 
+ROM 
+dibatasi 
+128 GB 
+Redmi 10 
+Power 
+(0,9109) 
+Redmi 
+Note 11S 
+(0,8877) 
+Realme 9 
+4G 
+(0,8859) 
+5 
+0,94
+6 
+10 
+SAW, 
+min–max 
+Redmi 10 
+Power 
+(0,8006) 
+Hot 12 Pro 
+(0,7429) 
+Redmi 10 
+(6GB) 
+(0,7406) 
+4 
+0,86
+2 
+6 
+WP 
+Note 12 
+Pro 
+(0,0067) 
+Redmi 10 
+Power 
+(0,0062) 
+Redmi 
+Note 11S 
+(0,0061) 
+1 
+0,90
+8 
+9 
+TOPSIS 
+Note 12 
+Pro 
+(0,7783) 
+Redmi 
+Note 11S 
+(0,5959) 
+Realme 9 
+4G 
+(0,5940) 
+1 
+0,85
+5 
+7 
+Catatan: Angka dalam kurung adalah nilai preferensi (SAW), vektor V 
+ternormalisasi (WP), dan koefisien kedekatan (TOPSIS). Irisan top-10 
+adalah jumlah model yang sama dengan sepuluh teratas SAW dasar. 
+Note 12 Pro = Infinix Note 12 Pro; Redmi 10 Power = Xiaomi Redmi 
+10 Power; Redmi Note 11S = Xiaomi Redmi Note 11S (8GB RAM + 
+128GB); Realme 9 4G = Realme 9 4G (8GB RAM + 128GB); Hot 12 
+Pro = Infinix Hot 12 Pro (8GB RAM + 128GB). Kondisi SAW, ROM 
+dibatasi 128 GB membatasi ROM pada 128 GB, bukan memisahkan 
+model. 
+
+===== PAGE 8 =====
+
+ Penulis1, Penulis2 
+SATESI (Jurnal Sains Teknologi dan Sistem Informasi) Vol. 2 No. 2 (2022) xx – xx  
+ 
+DOI: xxxx 
+Lisensi: Creative Commons Attribution 4.0 International (CC BY 4.0) 
+8 
+ 
+Gambar 6. Peringkat lima alternatif teratas pada lima 
+kondisi uji kekokohan 
+Sumber gambar: Penulis (2026), diolah dari [13]. 
+Catatan: Sumbu peringkat logaritmik simetris dan dibalik; posisi 
+lebih tinggi menunjukkan peringkat lebih baik. 
+Infinix Note 12 Pro tetap berada di peringkat pertama 
+pada SAW dasar, WP, dan TOPSIS, sedangkan Xiaomi 
+Redmi 10 Power menempati peringkat pertama ketika 
+penyimpanan internal dibatasi 128 GB maupun ketika 
+normalisasi min–max dipakai. Infinix Note 12 Pro 
+berada di lima besar pada semua kondisi, sedangkan 
+Redmi 10 Power dan Xiaomi Redmi Note 11S (8GB 
+RAM + 128GB) berada di tiga besar pada empat dari 
+lima kondisi. Seluruh kondisi menghasilkan urutan yang 
+berkorelasi kuat dengan SAW dasar (ρ 0,855 sampai 
+0,946), tetapi kesamaan sepuluh besar bervariasi dari 6 
+sampai 10 model. Pembatasan penyimpanan internal 
+pada 128 GB mempertahankan sepuluh model teratas 
+yang sama dan hanya mengubah urutannya, serta 
+memperkecil selisih nilai peringkat pertama dan kedua 
+dari 0,0415 menjadi 0,0232. Pada normalisasi min–max, 
+Xiaomi Redmi Note 11S (8GB RAM + 128GB) dan 
+Realme 9 4G (8GB RAM + 128GB) turun ke peringkat 
+23 dan 25. 
+3.6. Pembahasan 
+Keunggulan Infinix Note 12 Pro pada SAW dasar 
+bersumber dari kombinasi penyimpanan internal 256 
+GB, kamera 108 MP, dan RAM 8 GB pada harga 
+Rp3.355.086 yang mendekati batas atas segmen, dengan 
+rating harga 0,6095 yang terendah di antara sepuluh 
+alternatif teratas. Kapasitas 256 GB hanya dimiliki satu 
+alternatif sehingga seluruh alternatif berpenyimpanan 
+128 GB hanya memperoleh rating 0,5 pada C3. Selisih 
+ini setara 0,075 poin (0,5 dikalikan bobot 0,15), lebih 
+besar daripada selisih nilai preferensi peringkat pertama 
+dan kedua sebesar 0,0415. Uji kekokohan memperkuat 
+bacaan tersebut: ketika nilai ekstrem ini dinetralkan, 
+peringkat pertama berpindah ke Xiaomi Redmi 10 
+Power. Dengan demikian, normalisasi terhadap nilai 
+maksimum pada SAW peka terhadap nilai ekstrem, dan 
+peringkat pertama pada skenario dasar tidak dapat 
+dibaca sebagai kesimpulan tunggal. 
+Ketahanan terhadap perubahan bobot tergolong baik, 
+tetapi ketahanan terhadap pilihan normalisasi dan 
+metode lebih terbatas. Peringkat pertama berpindah 
+antara dua alternatif, yaitu Infinix Note 12 Pro (tiga 
+dari lima kondisi) dan Xiaomi Redmi 10 Power (dua 
+dari lima kondisi), sehingga keduanya lebih tepat 
+disebut kandidat unggulan daripada pemenang tunggal. 
+Kelima alternatif teratas pada SAW dasar masing-
+masing tetap berada di lima besar pada sedikitnya 
+empat dari lima kondisi, yang menunjukkan bahwa 
+himpunan 
+alternatif 
+unggulan 
+relatif 
+konsisten 
+walaupun urutannya berubah. Konsumen yang 
+mengutamakan anggaran lebih sesuai diarahkan ke 
+Xiaomi Redmi 10 Power, yang menempati peringkat 1 
+sampai 4 pada semua skenario bobot, sedangkan 
+konsumen yang mengutamakan memori dan kamera 
+lebih sesuai diarahkan ke Infinix Note 12 Pro, Xiaomi 
+Redmi Note 11S, atau Realme 9 4G. 
+Kriteria prosesor tidak membedakan alternatif karena 
+hampir seluruhnya bernilai delapan inti. Kriteria ini 
+memiliki daya pembeda terendah di antara keenam 
+kriteria, sehingga bobot 0,20 tidak mengubah urutan, 
+yang dibuktikan oleh S5 yang menghasilkan urutan 
+identik dengan S0 (ρ = 1,000). Jumlah inti bukan 
+ukuran kinerja yang setara dengan skor benchmark 
+resmi, sehingga indikator kinerja prosesor berbasis 
+benchmark menjadi keterbatasan utama penelitian ini. 
+Dominasi Xiaomi pada lima belas peringkat teratas 
+sebagian besar mencerminkan banyaknya model 
+Xiaomi dalam sampel, bukan keunggulan rata-rata. 
+Rata-rata nilai preferensi tertinggi dimiliki Infinix, 
+meskipun dihitung dari hanya 12 model. Vivo 
+memiliki rata-rata terendah dan tidak memiliki model 
+di lima belas besar. Pola ini menunjukkan bahwa 
+peringkat ditentukan oleh kombinasi spesifikasi dan 
+harga setiap model, bukan oleh merek, yang sejalan 
+dengan prinsip adil dalam perankingan tanpa memihak 
+merek tertentu. 
+Korelasi harga dengan nilai preferensi yang sangat 
+lemah menunjukkan bahwa harga yang lebih tinggi 
+pada segmen ini tidak menjamin nilai keputusan yang 
+lebih 
+baik, 
+karena 
+kenaikan 
+spesifikasi 
+yang 
+berkorelasi positif sedang dengan harga diimbangi 
+penurunan rating pada kriteria biaya. Temuan ini 
+relevan dengan pencegahan pembelian berlebihan, 
+sebab pembelian pada harga lebih tinggi tidak otomatis 
+memberikan nilai guna yang lebih besar. Ukuran nilai 
+preferensi per juta rupiah perlu ditafsirkan hati-hati 
+
+===== PAGE 9 =====
+
+ Penulis1, Penulis2 
+SATESI (Jurnal Sains Teknologi dan Sistem Informasi) Vol. 2 No. 2 (2022) xx – xx  
+ 
+DOI: xxxx 
+Lisensi: Creative Commons Attribution 4.0 International (CC BY 4.0) 
+9 
+karena harga sudah menjadi bagian dari nilai preferensi 
+sehingga ukuran ini memberi bobot ganda pada harga 
+dan cenderung menaikkan model termurah. 
+Prinsip tabayyun diwujudkan melalui validasi data dan 
+perhitungan ulang nilai preferensi secara mandiri pada 
+sejumlah alternatif yang menghasilkan selisih praktis 
+nol terhadap hasil perhitungan lembar kerja. Pencegahan 
+gharar 
+diwujudkan 
+melalui 
+keterbukaan 
+matriks 
+keputusan, matriks ternormalisasi, dan peringkat pada 
+Tabel 3 sampai Tabel 5, termasuk pengungkapan 
+pasangan alternatif yang bernilai sama. Temuan ini 
+sejalan dengan studi SAW terdahulu [8], [12], 
+khususnya pada smartphone entry level [9], tetapi 
+penelitian ini mengevaluasi 192 alternatif pada segmen 
+harga yang dinyatakan secara eksplisit dan melaporkan 
+analisis sensitivitas serta uji kekokohan. 
+Keluaran penelitian ini adalah model perankingan yang 
+transparan, bukan prototipe web; integrasi ke antarmuka 
+sistem pendukung keputusan merupakan tahap lanjutan. 
+Keterbatasan meliputi proksi jumlah inti pada kriteria 
+prosesor, harga hasil konversi yang bukan harga pasar 
+Indonesia terkini, bobot yang ditetapkan peneliti tanpa 
+metode pembobotan terstruktur, sampel purposive pada 
+enam merek dominan, dan kepekaan normalisasi 
+maksimum terhadap nilai ekstrem seperti penyimpanan 
+256 GB. Penelitian lanjutan dapat memakai skor 
+benchmark prosesor resmi, harga pasar Indonesia 
+terkini, penentuan bobot terstruktur, dan pengujian 
+konsistensi serta keberlanjutan peringkat. 
+4.  Kesimpulan 
+Penelitian ini menghasilkan model perankingan SAW 
+yang transparan untuk 192 alternatif smartphone segmen 
+Rp2.000.000–Rp3.500.000. Infinix Note 12 Pro menjadi 
+alternatif teratas pada skenario dasar dengan nilai 
+preferensi 0,8774, sedangkan Xiaomi Redmi 10 Power 
+dengan nilai 0,8359 berada pada peringkat kedua. 
+Ketahanan terhadap perubahan bobot pada analisis 
+sensitivitas S0–S6 baik, tetapi ketahanan terhadap 
+pilihan normalisasi dan metode lebih terbatas. Peringkat 
+pertama dapat berpindah antara Infinix Note 12 Pro dan 
+Xiaomi Redmi 10 Power; keduanya lebih tepat disebut 
+kandidat unggulan daripada pemenang tunggal. Xiaomi 
+Redmi 10 Power konsisten berada pada empat peringkat 
+teratas pada seluruh skenario bobot dan layak 
+dipertimbangkan bagi konsumen beranggaran; Infinix 
+Note 12 Pro, Xiaomi Redmi Note 11S, dan Realme 9 4G 
+relevan 
+bagi 
+konsumen 
+yang 
+memprioritaskan 
+penyimpanan dan kamera. Kriteria prosesor memiliki 
+daya pembeda terendah karena hampir seluruh alternatif 
+bernilai delapan inti, dan penggunaan jumlah inti 
+sebagai proksi menjadi keterbatasan. Penelitian lanjutan 
+dapat memakai skor benchmark prosesor resmi, harga 
+pasar Indonesia terkini, pembobotan terstruktur, sampel 
+lebih luas, serta integrasi model ke antarmuka sistem 
+pendukung keputusan. Keluaran penelitian ini adalah 
+model perankingan yang siap diintegrasikan ke sistem 
+pendukung keputusan. 
+SUMBER RUJUKAN 
+[1] Asosiasi Penyelenggara Jasa Internet Indonesia (APJII), 
+"Survei Penetrasi Internet Indonesia 2024," APJII, Jakarta, 
+Indonesia, 2024. [Online]. Tersedia pada: https://apjii.or.id 
+[2] E. Turban, J. E. Aronson, dan T.-P. Liang, Decision 
+Support Systems and Intelligent Systems, 7th ed. Upper 
+Saddle River, NJ, USA: Pearson Prentice Hall, 2005. 
+[3] Y. Djamain dkk., Sistem Pendukung Keputusan: Konsep, 
+Teori dan Terapan Menggunakan Metode MADM. Jakarta, 
+Indonesia: Media Sains Indonesia, 2020. 
+[4] D. Nofriansyah dan S. Defit, Multi Criteria Decision 
+Making (MCDM) pada Sistem Pendukung Keputusan. 
+Yogyakarta, Indonesia: Deepublish, 2017. 
+[5] S. Kusumadewi, S. Hartati, A. Harjoko, dan R. Wardoyo, 
+Fuzzy Multi-Attribute Decision Making (Fuzzy MADM). 
+Yogyakarta, Indonesia: Graha Ilmu, 2006. 
+[6] B. Santoso dan R. Hartono, Sistem Pendukung 
+Keputusan: Teori dan Implementasi dalam Dunia Nyata. 
+Bandung, Indonesia: Informatika, 2018. 
+[7] N. D. Randy dan A. Witanti, "Sistem Pendukung 
+Keputusan Dalam Pemilihan Smartphone dengan 
+Metode SAW," RESOLUSI: Rekayasa Teknik 
+Informatika dan Informasi, vol. 4, no. 5, pp. 455-466, 
+2024. 
+[8] Salamun, Sukri, dan K. Permadi, "Penerapan 
+Metode Simple Additive Pada Sistem Pendukung 
+Keputusan Untuk Pemilihan Handphone," Jurnal Sains 
+dan Teknologi (JSIT), vol. 4, no. 1, pp. 11-19, 2024, 
+doi: 10.47233/jsit.v4i1.1435. 
+[9] M. Susanti, A. Salim, B. O. Lubis, dan I. Carolina, 
+"Sistem Penunjang Keputusan Pemilihan Smartphone Entry 
+Level sebagai Penunjang E-Learning," Jurnal Teknologi 
+Informatika dan Komputer, vol. 8, no. 2, pp. 188-201, 2022, 
+doi: 10.37012/jtik.v8i2.1145. 
+[10] M. H. Al Manan, I. Lazulfa, I. Mufarrihah, dan M. 
+F. Rizal, "Sistem Pengambilan Keputusan Pemilihan 
+Smartphone Terbaik Menggunakan Metode TOPSIS," 
+Journal of Technology and Information System 
+(JUTECHSY), vol. 1, no. 2, pp. 109-117, 2025. 
+[11] D. P. Anggraeni dan Y. L. Prambodo, "Model 
+Analytical 
+Hierarchy 
+Process 
+(AHP) 
+untuk 
+Rekomendasi Smartphone Berdasarkan Preferensi 
+Pengguna Gen Z," Krisnadana Journal, vol. 4, no. 1, 
+pp. 
+17-27, 
+2024. 
+[Daring]. 
+Tersedia 
+pada: 
+https://ejournal.sidyanusa.org/index.php/jkdn/article/v
+iew/769 
+[12] L. Waruwu dkk., "Sistem Pendukung Keputusan 
+Pemilihan Smartphone Terbaik Range Harga 2 Jutaan 
+Menerapkan Metode Simple Additive Weighting," 
+Prosiding Seminar Nasional Sains dan Teknologi 
+Informasi (SENSASI), 2021. [Daring]. Tersedia pada: 
+
+===== PAGE 10 =====
+
+ Penulis1, Penulis2 
+SATESI (Jurnal Sains Teknologi dan Sistem Informasi) Vol. 2 No. 2 (2022) xx – xx  
+ 
+DOI: xxxx 
+Lisensi: Creative Commons Attribution 4.0 International (CC BY 4.0) 
+10 
+https://prosiding.seminar-
+id.com/index.php/sensasi/article/view/569 
+[13] Data sekunder smartphone. Berkas sumber 
+DataSmarthphone.xlsx 
+(980 
+entri); 
+olahan 
+SPK_SAW_Smartphone.xlsx, sampel 192 alternatif 
+segmen Rp2.000.000-Rp3.500.000 pada enam merek 
+dominan. 
+[14] C. Tofallis, “Add or Multiply? A Tutorial on Ranking and 
+Choosing with Multiple Criteria,” INFORMS Transactions on 
+Education, vol. 14, no. 3, pp. 109–119, 2014, doi: 
+10.1287/ited.2013.0124. 
+[15] M. Madanchian dan H. Taherdoost, “A Comprehensive 
+Guide to the TOPSIS Method for Multi-Criteria Decision 
+Making,” Sustainable Social Development, vol. 1, no. 1, art. 
+2220, 2023, doi: 10.54517/ssd.v1i1.2220. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
